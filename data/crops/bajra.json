@@ -1,0 +1,242 @@
+{
+  "id": "bajra",
+  "icon": "🌾",
+  "category": "Cereals",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Bajra",
+    "hi": "बाजरा"
+  },
+  "mandi": {
+    "modal": 2545,
+    "min": 2200,
+    "max": 2750,
+    "delta": -15,
+    "msp": 2900,
+    "mspSeason": "KMS 2026-27",
+    "yldRange": [
+      6,
+      12
+    ],
+    "comm": "Bajra(Pearl Millet/Cumbu)"
+  },
+  "weatherTriggers": {
+    "rhMin": 82,
+    "tempMin": 20,
+    "tempMax": 31,
+    "alertCardId": "bajra_ergot",
+    "msg": {
+      "en": "Cloudy drizzle during earhead bloom elevates Bajra Ergot risk.",
+      "hi": "फूल अवस्था में बादल व बूंदाबांदी से बाजरा अरगट (चेपा) का जोखिम।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "Pioneer 86M86, 86M90, Proagro 9444, Kaveri Super Boss, HHB-67 Imp, MPMH-17, RHB-233",
+      "win": "Jun – Jul (Monsoon)"
+    },
+    "UP": {
+      "var": "Pioneer 86M86, Kaveri Super Boss, Crystal 9444, HHB-67 Imp",
+      "win": "25 Jun – 20 Jul"
+    },
+    "GJ": {
+      "var": "Pioneer 86M86, Nirmal NPH-5423, GHB-558, GHB-905 (Summer & Kharif)",
+      "win": "Jun–Jul & Feb (Summer)"
+    },
+    "PB": {
+      "var": "HHB-67 Imp, HHB-299 (HAU Hisar)",
+      "win": "25 Jun – 15 Jul"
+    },
+    "HR": {
+      "var": "Pioneer 86M90, HHB-67 Imp, HHB-299 (HAU), Proagro 9444",
+      "win": "25 Jun – 15 Jul"
+    },
+    "MH": {
+      "var": "Nirmal NPH-5423, Mahyco MHB-11, Pioneer 86M86, Dhanshakti",
+      "win": "15 Jun – 15 Jul"
+    }
+  },
+  "info": {
+    "win": "Jun – Jul (Monsoon)",
+    "seed": 1.6,
+    "spc": "45 × 12 cm",
+    "var": "Pioneer 86M86 / 86M90, Kaveri Super Boss, Nirmal NPH-5423, Proagro 9444, MPMH-17, HHB-67 Imp",
+    "yld": {
+      "en": "6–12 Q/ac",
+      "hi": "6–12 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Metalaxyl 35% WS 6g/kg [Metal-D] + Imidacloprid 600 FS 5ml/kg [Gaucho]; 20% salt wash for ergot",
+      "hi": "जोगिया हेतु [Metal-D] 6g/kg + तना मक्खी हेतु [Gaucho]; अरगट हेतु 20% नमक घोल सफाई"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 25,
+      "bag": 50,
+      "w": {
+        "en": "Basal at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea",
+        "hi": "यूरिया"
+      },
+      "kg": 30,
+      "bag": 45,
+      "w": {
+        "en": "25–30 DAS in moist soil",
+        "hi": "25–30 दिन (बारिश नमी में)"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "bajra_shootfly",
+      "kind": "pest",
+      "stg": "7–35 DAS",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Central Shoot",
+        "hi": "मध्य गोभ"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Shoot Fly & Stem Borer (Dead-Heart)",
+        "hi": "तना मक्खी व तना छेदक"
+      },
+      "sym": {
+        "en": "Central whorl dries into an easily pullable foul-smelling 'dead-heart'. ETL: 5–10% seedlings in late July sowing.",
+        "hi": "बीच की कोंपल सूखकर 'डेड-हार्ट' बनती है जो खींचने पर आसानी से निकलती है। सीमा: 5–10% पौधे।"
+      },
+      "ipm": {
+        "en": "Sow promptly with first monsoon shower; pull out & destroy dead-hearts during 20 DAS thinning; spray Neem 1500ppm.",
+        "hi": "मानसून की पहली बारिश पर बुवाई करें व 20 दिन थिनिंग में सूखी गोभ वाले पौधे नष्ट करें।"
+      },
+      "look": {
+        "en": "Not drought/grub wilt (where whole plant dries, not just central shoot).",
+        "hi": "सूखा/सफेद लट में पूरा पौधा सूखता है, केवल बीच की गोभ नहीं।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC (Stem Borer)",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)",
+            "Shenzi (UPL)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL (Seedling Shoot Fly)",
+          "grp": "IRAC 4A",
+          "acre": 60,
+          "unit": "ml",
+          "water": 160,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)",
+            "Media (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bajra_downy_mildew",
+      "kind": "disease",
+      "stg": "20–50 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Earhead",
+        "hi": "बाली व पत्ती"
+      },
+      "phi": "21d",
+      "assetBase": "bajra-downy-mildew",
+      "t": {
+        "en": "Downy Mildew (Green Ear / Jogiya)",
+        "hi": "जोगिया / हरित बाली रोग"
+      },
+      "sym": {
+        "en": "Pale leaf streaks with white fuzz underneath; earhead turns into leafy green broom. ETL: Rogue infected plants <30 DAS.",
+        "hi": "पत्तियों पर पीली धारियां व बाली दानों की जगह हरी पत्तियों का गुच्छा बनना। 30 दिन पूर्व रोगी पौधे उखाड़ें।"
+      },
+      "ipm": {
+        "en": "Sow Metalaxyl-coated hybrid seed; avoid saving seed from affected plot; rotate Bajra with Guar or Moong.",
+        "hi": "प्रमाणित उपचारित संकर बीज ही बोएं व ग्वार/मूंग के साथ फसल चक्र अपनाएं।"
+      },
+      "look": {
+        "en": "Not Smut (black powder sacs) or Ergot (pink sticky droplets).",
+        "hi": "कांगियारी (काला पाउडर) व अरगट (गुलाबी चिपचिपा रस) से अलग।"
+      },
+      "meds": [
+        {
+          "tech": "Metalaxyl 8% + Mancozeb 64% WP",
+          "grp": "FRAC 4+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Ridomil Gold (Syngenta)",
+            "Matco (Indofil)",
+            "Unilax (UPL)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bajra_ergot",
+      "kind": "disease",
+      "stg": "45–65 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Blooming Ear",
+        "hi": "फूलती बाली"
+      },
+      "phi": "21d",
+      "assetBase": "bajra-ergot",
+      "t": {
+        "en": "Ergot (Chepa / Honeydew)",
+        "hi": "अरगट (चेपा) रोग"
+      },
+      "sym": {
+        "en": "Pink sticky honeydew oozing from florets, hardening into toxic black pegs. ETL: Boot/early bloom in >3d cloudy drizzle.",
+        "hi": "बाली से गुलाबी चिपचिपा रस निकलकर काले जहरीले दानों में बदलना। बादल-बूंदाबांदी में बचाव स्प्रे।"
+      },
+      "ipm": {
+        "en": "SAFETY ALERT: Keep ergot grain out of human food & cattle feed! Skim black sclerotia in 20% salt water before sowing.",
+        "hi": "सावधानी: अरगट दाने खाने या पशु चारे में न दें! बुवाई पूर्व 20% नमक घोल से बीज साफ करें।"
+      },
+      "look": {
+        "en": "Not morning dew or yellow pollen (neither is sticky pink).",
+        "hi": "सुबह की ओस या पीला पराग चिपचिपा गुलाबी नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Mancozeb 75% WP (Early Bloom Preventive)",
+          "grp": "FRAC M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45",
+            "Dithane M-45"
+          ]
+        }
+      ]
+    }
+  ]
+}

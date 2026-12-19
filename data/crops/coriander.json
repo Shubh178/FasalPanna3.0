@@ -1,0 +1,210 @@
+{
+  "id": "coriander",
+  "icon": "🌿",
+  "category": "Spices",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Coriander (Dhaniya)",
+    "hi": "धनिया"
+  },
+  "mandi": {
+    "modal": 7650,
+    "min": 6850,
+    "max": 8950,
+    "delta": 95,
+    "msp": 0,
+    "mspSeason": "Ramganjmandi/Guna Spot",
+    "yldRange": [
+      5,
+      8
+    ],
+    "comm": "Corriander seed"
+  },
+  "weatherTriggers": {
+    "rhMin": 78,
+    "tempMin": 8,
+    "tempMax": 22,
+    "alertCardId": "coriander_gall_pm",
+    "msg": {
+      "en": "Foggy dewy nights (>78% RH) & <4°C frost risk trigger Coriander Stem Gall ('Laungia') & Powdery Mildew.",
+      "hi": "कोहरे-ओस वाली रातें (>78% RH) व पाला धनिया में लौंगिया रोग (स्टेम गॉल) व छाछ्या को तेजी से बढ़ाती हैं।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "RCr-435, RCr-436, RCr-728, Ajmer Coriander-1 (ACr-1) — Kota Ramganjmandi/Baran/Jhalawar/Bundi Hub",
+      "win": "15 Oct – 15 Nov"
+    },
+    "MP": {
+      "var": "Jawahar Dhaniya-1, Jawahar Dhaniya-2, ACr-1, RCr-436 (Guna/Kumbhraj/Rajgarh/Mandsaur/Neemuch)",
+      "win": "15 Oct – 15 Nov"
+    },
+    "GJ": {
+      "var": "Gujarat Coriander-2 (GC-2), GC-3, ACr-1 (Gondal/Junagadh/Rajkot/Jamnagar)",
+      "win": "25 Oct – 20 Nov"
+    },
+    "UP": {
+      "var": "Pant Haritima, Hisar Anand, ACr-1",
+      "win": "20 Oct – 15 Nov"
+    }
+  },
+  "info": {
+    "win": "15 Oct – 15 Nov",
+    "seed": 7.0,
+    "spc": "30 × 10 cm",
+    "var": "ACr-1 (Ajmer-1), RCr-436, RCr-728, Eagle / Ruchi Green Aroma, Jawahar Dhaniya-2, GC-3",
+    "yld": {
+      "en": "5–8 Q/ac",
+      "hi": "5–8 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Gently rub whole coriander fruits into 2 split halves (mericarps) without crushing embryo; coat 7 kg seed with Carboxin+Thiram 2.5g/kg [Vitavax Power] + Trichoderma 10g/kg against Stem Gall & Wilt",
+      "hi": "बुवाई पूर्व साबुत धनिये को हल्के हाथ से रगड़कर दो दाल कर लें; लौंगिया व उकठा बचाव हेतु [Vitavax Power] 2.5g/kg + ट्राइकोडर्मा से उपचारित करें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + Bentonite Sulphur",
+        "hi": "DAP + सल्फर"
+      },
+      "kg": 50,
+      "bag": 50,
+      "w": {
+        "en": "40kg DAP + 10kg Sulphur basal for essential oil aroma",
+        "hi": "सुगंध व दाना भराव हेतु बुवाई पर 40kg DAP + 10kg सल्फर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (1–2 Splits)",
+        "hi": "यूरिया"
+      },
+      "kg": 30,
+      "bag": 45,
+      "w": {
+        "en": "At 35–40 DAS 1st irrigation",
+        "hi": "35–40 दिन पहली सिंचाई पर"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "coriander_gall_pm",
+      "kind": "disease",
+      "stg": "40–95 DAS",
+      "organ": "stem",
+      "organLbl": {
+        "en": "Stems & Umbel Seeds",
+        "hi": "तना व धनिया दाना"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Stem Gall ('Laungia' / लौंगिया) & Powdery Mildew",
+        "hi": "लौंगिया रोग (स्टेम गॉल) व छाछ्या (पाउडरी मिल्ड्यू)"
+      },
+      "sym": {
+        "en": "Swollen tumor-like ridges along stems/petioles & fruits elongating into thick deformed clove-like galls ('Laungia'); white chalky powder covering umbels at bloom causing seed drop.",
+        "hi": "तने व डंठल पर फूली गांठें तथा धनिया दाना फूलकर लौंग जैसा विकृत बनना ('लौंगिया' रोग); फूल छतरियों पर सफेद आटे जैसा पाउडर (छाछ्या)।"
+      },
+      "ipm": {
+        "en": "Sow gall-tolerant ACr-1 / RCr-436 with Vitavax seed coat; avoid excess late irrigation in heavy Hadoti/Malwa clay; give light evening irrigation when night frost (<4°C) is forecast.",
+        "hi": "लौंगिया रोधी ACr-1 / RCr-436 उपचारित कर बोएं; भारी काली मिट्टी में जलभराव न करें व पाले (<4°C) की रात हल्की सिंचाई/सल्फर स्प्रे करें।"
+      },
+      "look": {
+        "en": "Frost-bitten flowers turn papery dark brown-black overnight without swollen stem galls.",
+        "hi": "पाले से जले फूल काले-भूरे होकर सूखते हैं, तने पर फूली गांठें नहीं बनतीं।"
+      },
+      "meds": [
+        {
+          "tech": "Hexaconazole 5% EC (Stem Gall & Powdery Mildew)",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Contaf Plus (Tata)",
+            "Sitara (Indofil)"
+          ]
+        },
+        {
+          "tech": "Propiconazole 25% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tilt (Crystal)",
+            "Bumper (Adama)"
+          ]
+        },
+        {
+          "tech": "Wettable Sulphur 80% WDG (Preventive Bloom + Frost Shield)",
+          "grp": "FRAC M02",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Thiovit (Syngenta)",
+            "Sulfex (UPL)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coriander_aphid",
+      "kind": "pest",
+      "stg": "55–90 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Flowering Umbels",
+        "hi": "फूल छतरी"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Coriander Aphid (Mahoo / चेपा) & Mites",
+        "hi": "धनिया माहू (चेपा) व माइट"
+      },
+      "sym": {
+        "en": "Dense yellowish-green aphid colonies sucking sap from tender flower stalks & young green fruits leaving sticky honeydew & hollow shrivelled seeds. ETL: 15–20 aphids/umbel.",
+        "hi": "फूल की छतरियों व कोमल हरे दानों पर माहू का घना जमाव जिससे दाने खोखले व काले पड़ जाते हैं। सीमा: 15–20 माहू/छतरी।"
+      },
+      "ipm": {
+        "en": "BEE SAFETY: Coriander depends heavily on honeybees for seed set—NEVER spray before 4:00 PM during flowering! Set 10 yellow sticky traps/ac.",
+        "hi": "मधुमक्खी सुरक्षा: धनिये में परागण बिना दाना नहीं बनता—फूल अवस्था में शाम 4 बजे से पहले कभी कीटनाशक स्प्रे न करें!"
+      },
+      "look": {
+        "en": "Natural purplish-pink flower tint in varieties like RCr-436 is normal genetics, not insect damage.",
+        "hi": "कई किस्मों के फूलों में हल्का गुलाबी-बैंगनी रंग प्राकृतिक होता है।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG (Evening Spray >4 PM)",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Flonicamid 50% WG",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Ulala (UPL)"
+          ]
+        }
+      ]
+    }
+  ]
+}

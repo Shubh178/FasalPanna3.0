@@ -1,0 +1,245 @@
+{
+  "id": "soybean",
+  "icon": "🫘",
+  "category": "Oilseeds",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Soybean",
+    "hi": "सोयाबीन"
+  },
+  "mandi": {
+    "modal": 7350,
+    "min": 7260,
+    "max": 7460,
+    "delta": 55,
+    "msp": 5708,
+    "mspSeason": "KMS 2026-27",
+    "yldRange": [
+      6,
+      10
+    ],
+    "comm": "Soyabean"
+  },
+  "weatherTriggers": {
+    "rhMin": 82,
+    "tempMin": 22,
+    "tempMax": 32,
+    "alertCardId": "soybean_anthracnose",
+    "msg": {
+      "en": "Heavy rain & high humidity at pod stage drive Soybean Anthracnose.",
+      "hi": "फली अवस्था में भारी बारिश व नमी से सोयाबीन एन्थ्रेक्नोज (फली झुलसा) बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "JS-2069, JS-2034, RKS-113, NRC-138, KDS-726 (Kota/Jhalawar/Baran/Pratapgarh)",
+      "win": "25 Jun – 10 Jul"
+    },
+    "MP": {
+      "var": "RVSM 2011-35, JS-2098, JS-2069, NRC-150, NRC-152, KDS-726 (IISR Indore)",
+      "win": "20 Jun – 10 Jul"
+    },
+    "MH": {
+      "var": "KDS-726 (Phule Sangam), KDS-753 (Phule Kimaya), MAUS-158, MAUS-162, Eagle Seeds, JS-335",
+      "win": "15 Jun – 10 Jul"
+    },
+    "KA": {
+      "var": "DSb-21, DSb-34 (UAS Dharwad), KDS-726, JS-335",
+      "win": "Jun – Early Jul"
+    },
+    "TG": {
+      "var": "ASb-22 (Adilabad), KDS-726, JS-335",
+      "win": "15 Jun – 5 Jul"
+    }
+  },
+  "info": {
+    "win": "25 Jun – 10 Jul",
+    "seed": 30,
+    "spc": "30–45 × 6 cm",
+    "var": "KDS-726 (Phule Sangam), KDS-753 (Phule Kimaya), RVSM 2011-35, JS-2098, JS-2069, NRC-150",
+    "yld": {
+      "en": "6–10 Q/ac",
+      "hi": "6–10 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Penflufen+Trifloxystrobin 1ml/kg [EverGol Xtend] + Thiamethoxam 30% FS 10ml/kg [Cruiser] + Rhizobium",
+      "hi": "[EverGol Xtend] या [Vitavax Power] + [Cruiser] 10ml/kg + राइजोबियम"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 35,
+      "bag": 50,
+      "w": {
+        "en": "Basal at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Bentonite Sulphur",
+        "hi": "सल्फर 90%"
+      },
+      "kg": 8,
+      "bag": 10,
+      "w": {
+        "en": "Basal in Hadoti clay",
+        "hi": "काली मिट्टी में बुवाई पर"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "soybean_pod_bug",
+      "kind": "pest",
+      "stg": "25–75 DAS",
+      "organ": "stem",
+      "organLbl": {
+        "en": "Petiole & Pods",
+        "hi": "डंठल व फली"
+      },
+      "phi": "20d",
+      "assetBase": "soybean-pod-bug",
+      "t": {
+        "en": "Girdle Beetle & Semilooper",
+        "hi": "गर्डल बीटल (चक्र भृंग) व इल्ली"
+      },
+      "sym": {
+        "en": "Two parallel ring cuts on stem/petiole making top leaf hang dry; defoliation & flat pods. ETL: 5% girdled plants.",
+        "hi": "डंठल पर दो समानांतर गोल छल्ले जिससे ऊपरी पत्ती लटककर सूखती है। सीमा: 5% पौधे प्रभावित।"
+      },
+      "ipm": {
+        "en": "Pinch off freshly girdled drooping shoots below the lower ring weekly before grub bores down; set 10 bird perches/ac.",
+        "hi": "लटकी डंठल को निचले छल्ले के नीचे से तोड़कर हर सप्ताह नष्ट करें; 10 पक्षी अड्डे लगाएं।"
+      },
+      "look": {
+        "en": "Not Yellow Mosaic Virus (bright yellow mottling, no ring cut on stem).",
+        "hi": "पीला मोज़ेक वायरस में तने पर कट का छल्ला नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Voliam (Syngenta)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Thiacloprid 21.7% SC",
+          "grp": "IRAC 4A",
+          "acre": 250,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Alanto (Bayer)",
+            "Splendour (FMC)"
+          ]
+        },
+        {
+          "tech": "Tetraniliprole 18.18% (200 g/L) SC",
+          "grp": "IRAC 28",
+          "acre": 110,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Vayego (Bayer)"
+          ]
+        },
+        {
+          "tech": "Broflanilide 300 g/L SC",
+          "grp": "IRAC 30",
+          "acre": 20,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Exponus (BASF)"
+          ]
+        },
+        {
+          "tech": "Isocycloseram 9.2% w/w DC",
+          "grp": "IRAC 30",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Simodis (Syngenta)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soybean_anthracnose",
+      "kind": "disease",
+      "stg": "45–85 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Veins & Pods",
+        "hi": "नसें व फलियां"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Anthracnose & Pod Blight",
+        "hi": "एन्थ्रेक्नोज (फली झुलसा)"
+      },
+      "sym": {
+        "en": "Reddish-brown sunken blotches with black dots on veins, stems & twisted seedless pods. ETL: Early pod (R3) in heavy rain.",
+        "hi": "नसों, तने व फलियों पर लाल-भूरे धब्बे व काले बिंदु; बिना दाने की मुड़ी फलियां।"
+      },
+      "ipm": {
+        "en": "Sow on Broad-Bed Furrow (BBF) in Hadoti black clay to prevent waterlogging; test seed germination (>70%).",
+        "hi": "हाड़ौती की काली मिट्टी में BBF (चौड़ी क्यारी-नाली) से जल निकासी रखें।"
+      },
+      "look": {
+        "en": "Not bug punctures (pin-pricks lack sunken red-brown vein streaks).",
+        "hi": "फली कीट डंक में नसों पर लाल-भूरे धंसे धब्बे नहीं होते।"
+      },
+      "meds": [
+        {
+          "tech": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+          "grp": "FRAC 3+11",
+          "acre": 140,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Nativo (Bayer)",
+            "Tivona"
+          ]
+        },
+        {
+          "tech": "Tebuconazole 25.9% EC",
+          "grp": "FRAC 3",
+          "acre": 250,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Folicur (Bayer)",
+            "Orius (Adama)"
+          ]
+        },
+        {
+          "tech": "Fluxapyroxad 167 g/L + Pyraclostrobin 333 g/L SC",
+          "grp": "FRAC 7+11",
+          "acre": 120,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Priaxor (BASF)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "kinnow",
+  "icon": "🍊",
+  "category": "Fruits",
+  "season": {
+    "en": "Perennial Orchard",
+    "hi": "बागवानी (सदाबहार)"
+  },
+  "name": {
+    "en": "Kinnow, Orange & Lime",
+    "hi": "किन्नू, संतरा व नींबू"
+  },
+  "mandi": {
+    "modal": 3450,
+    "min": 2400,
+    "max": 4900,
+    "delta": 115,
+    "msp": 0,
+    "mspSeason": "Abohar/Nagpur/Jhalawar Spot",
+    "yldRange": [
+      75,
+      130
+    ],
+    "comm": "Kinnow / Orange / Mousambi / Lime"
+  },
+  "weatherTriggers": {
+    "rhMin": 76,
+    "tempMin": 20,
+    "tempMax": 33,
+    "alertCardId": "citrus_phytophthora_canker",
+    "msg": {
+      "en": "Monsoon rain splashes & wet trunk collars trigger Citrus Gummosis (Phytophthora) & Canker.",
+      "hi": "मानसून बारिश व तने के पास पानी भरने से नींबूवर्गीय बागों में गोंदिया रोग (फाइटोफ्थोरा) व कैंकर फैलता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "PAU Kinnow-1 (Ganganagar/Hanumangarh); Nagpur Mandarin (Jhalawar); Kagzi Lime (Bharatpur/Jaipur)",
+      "win": "Jul–Aug & Feb–Mar Planting"
+    },
+    "PB": {
+      "var": "Kinnow, PAU Kinnow-1 (Low-seed), Daisy (Abohar/Fazilka/Hoshiarpur Belt)",
+      "win": "Feb–Mar & Aug–Sep"
+    },
+    "HR": {
+      "var": "Kinnow, Sweet Orange, Baramasi Lemon (Sirsa/Hisar/Bhiwani)",
+      "win": "Feb–Mar & Aug"
+    },
+    "MH": {
+      "var": "Nagpur Santra (Amravati/Nagpur Vidarbha); Phule Mosambi, Sai Sharbati Lime (Jalna/Sambhajinagar)",
+      "win": "Ambe & Mrig Bahar"
+    },
+    "MP": {
+      "var": "Nagpur Mandarin (Chhindwara Pandhurna/Agar-Malwa/Shajapur)",
+      "win": "Jul–Aug Planting"
+    },
+    "TG": {
+      "var": "Sathgudi Sweet Orange, Balaji Acid Lime (Nalgonda)",
+      "win": "Jul–Sep"
+    }
+  },
+  "info": {
+    "win": "Feb–Mar & Jul–Sep (Orchard Planting)",
+    "seed": 110,
+    "seedUnit": "plants",
+    "spc": "6.0 × 6.0 m (Lime: 4.5×4.5m)",
+    "var": "PAU Kinnow-1, Nagpur Mandarin, Phule Mosambi, Sai Sharbati",
+    "yld": {
+      "en": "75–130 Q/ac (Yr 5+ Orchard)",
+      "hi": "75–130 क्विं./एकड़ (5+ वर्ष बाग)"
+    },
+    "treat": {
+      "en": "Plant 110 certified virus-free Rough-Lemon/Rangpur-lime budded grafts/ac keeping bud-union strictly 22–25 cm ABOVE soil level to prevent Collar Gummosis!",
+      "hi": "110 प्रमाणित चश्मा चढ़े (बडेड) पौधे प्रति एकड़ लगाएं; गोंदिया रोग रोकने हेतु चश्मे का जोड़ (Bud-union) जमीन से 22–25 सेमी ऊपर रखें!"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "SSP/DAP + SOP Tree Ring",
+        "hi": "DAP/SSP + पोटाश (रिंग खाद)"
+      },
+      "kg": 160,
+      "bag": 50,
+      "w": {
+        "en": "Feb & Jul feeder-root ring under canopy drip-line",
+        "hi": "फरवरी व जुलाई में छतरी के बाहरी घेरे में"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea + Zn-Mn-Fe Foliar",
+        "hi": "यूरिया + जिंक-सूक्ष्म तत्व"
+      },
+      "kg": 90,
+      "bag": 45,
+      "w": {
+        "en": "2–3 splits + Citrus Micronutrient foliar on spring/summer flush",
+        "hi": "नई पत्तियां निकलने पर जिंक-मैंगनीज स्प्रे (फल झड़ना रोके)"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "citrus_psylla_miner",
+      "kind": "pest",
+      "stg": "Feb–Apr & Jul–Oct",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Tender New Leaf Flush",
+        "hi": "नई कोमल कोंपल"
+      },
+      "phi": "14–21d",
+      "assetBase": "",
+      "t": {
+        "en": "Citrus Psylla (Greening Vector), Leaf Miner & Sucking Moth",
+        "hi": "सिट्रस सिला (ग्रीनिंग वाहक), लीफ माइनर व फल चूसक पतंगा"
+      },
+      "sym": {
+        "en": "Tiny brownish psylla insects resting at 45° angle on tender spring/monsoon flush (spreads fatal Citrus Greening decline!); silvery serpentine leaf mines curling young leaves; pin-prick rotting drop of ripening Oct–Nov fruits.",
+        "hi": "नई कोमल पत्तियों पर 45° कोण पर बैठे सूक्ष्म भूरे 'सिला' कीट (लाइलाज ग्रीनिंग रोग वाहक) व चांदी जैसी टेढ़ी लकीरें; पकते फलों में रात के पतंगे का डंक।"
+      },
+      "ipm": {
+        "en": "Time sprays strictly when tiny new flush buds break (Feb–Mar & Jul–Aug); prune water-shoots; smoke orchards & bury fallen fruits daily during Sept–Oct fruit colour-break.",
+        "hi": "फरवरी-मार्च व जुलाई-अगस्त में नई कोंपल फूटते ही सुरक्षा स्प्रे करें; अनावश्यक वाटर-शूट काटें व गिरे फल रोज मिट्टी में दबाएं।"
+      },
+      "look": {
+        "en": "Zinc deficiency ('Mottle Leaf') creates symmetric yellow blotches between green veins on both sides without leaf mines.",
+        "hi": "जिंक कमी में पत्ती की नसों के बीच पीलापन आता है, चांदी जैसी सुरंग नहीं होती।"
+      },
+      "meds": [
+        {
+          "tech": "Imidacloprid 17.8% SL (New Flush Psylla & Leaf Miner)",
+          "grp": "IRAC 4A",
+          "acre": 100,
+          "unit": "ml",
+          "water": 300,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        },
+        {
+          "tech": "Thiamethoxam 25% WG",
+          "grp": "IRAC 4A",
+          "acre": 80,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Abamectin 1.9% EC (Leaf Miner & Rust Mite)",
+          "grp": "IRAC 6",
+          "acre": 120,
+          "unit": "ml",
+          "water": 300,
+          "brands": [
+            "Vertimec (Syngenta)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citrus_phytophthora_canker",
+      "kind": "disease",
+      "stg": "Monsoon & Post-Prune",
+      "organ": "stem",
+      "organLbl": {
+        "en": "Trunk Collar & Rind",
+        "hi": "तना जड़ व फल छिलका"
+      },
+      "phi": "15–20d",
+      "assetBase": "",
+      "t": {
+        "en": "Phytophthora Gummosis (Gondiya) & Citrus Canker",
+        "hi": "गोंदिया रोग (फाइटोफ्थोरा) व नींबू कैंकर (कोढ़)"
+      },
+      "sym": {
+        "en": "Reddish-amber gum oozing from vertical bark cracks near trunk base with yellow thinning crown & pre-harvest fruit drop (Gummosis); raised rough corky brown scabs with yellow halo on leaves & lime rind (Canker).",
+        "hi": "जमीन के पास तने की छाल फटकर भूरा गोंद बहना व पेड़ सूखना (गोंदिया); पत्तियों व नींबू पर उभरे खुरदरे कत्थई कोढ़ जैसे दाग (कैंकर)।"
+      },
+      "ipm": {
+        "en": "DOUBLE-RING BASIN: Make an inner dry soil mound around trunk so irrigation water NEVER touches stem bark! Paint trunks up to 60 cm twice a year (Apr & Oct) with Bordeaux Paste (1:1:10).",
+        "hi": "डबल-रिंग थाला: तने के चारों ओर सूखी मिट्टी की रिंग बनाएं ताकि सिंचाई का पानी तने को कभी न छुए! साल में 2 बार तने पर बोर्डो पेस्ट लगाएं।"
+      },
+      "look": {
+        "en": "CitrusThrips ring is smooth superficial grey scar around fruit stem-end, whereas Canker lesions are raised rough craters.",
+        "hi": "थ्रिप्स का निशान चिकना छल्ला होता है, जबकि कैंकर के दाग उंगली पर खुरदरे उभरे लगते हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Fosetyl-Al 80% WP (Gummosis Foliar + Feeder-Root Drench)",
+          "grp": "FRAC 33",
+          "acre": 600,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Aliette (Bayer)"
+          ]
+        },
+        {
+          "tech": "Metalaxyl 8% + Mancozeb 64% WP (Scrape Gum + Paste & Drench)",
+          "grp": "FRAC 4+M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Ridomil Gold (Syngenta)",
+            "Matco"
+          ]
+        },
+        {
+          "tech": "Copper Oxychloride 50% WP (Post-Pruning Canker & Die-Back)",
+          "grp": "FRAC M01",
+          "acre": 750,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Blitox (Tata)",
+            "Blue Copper (Crystal)"
+          ]
+        }
+      ]
+    }
+  ]
+}

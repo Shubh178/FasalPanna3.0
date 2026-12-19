@@ -1,0 +1,224 @@
+{
+  "id": "urad",
+  "icon": "⚫",
+  "category": "Pulses",
+  "season": {
+    "en": "Kharif/Zaid",
+    "hi": "खरीफ/जायद"
+  },
+  "name": {
+    "en": "Urad (Black Gram)",
+    "hi": "उड़द"
+  },
+  "mandi": {
+    "modal": 7680,
+    "min": 7150,
+    "max": 8150,
+    "delta": 50,
+    "msp": 7800,
+    "mspSeason": "KMS 2026-27",
+    "yldRange": [
+      4,
+      7
+    ],
+    "comm": "Black Gram (Urd Beans)(Whole)"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 23,
+    "tempMax": 34,
+    "alertCardId": "urad_cercospora_borer",
+    "msg": {
+      "en": "High monsoon humidity (>80% RH) accelerates Urad Cercospora Leaf Spot & Spodoptera defoliation.",
+      "hi": "अधिक मानसूनी नमी (>80% RH) से उड़द में पत्ती धब्बा रोग व तंबाकू इल्ली का प्रकोप बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "Pratap Urad-1, Mukundra Urad-2, PU-31 (Kota/Bundi/Jhalawar/Banswara/Bhilwara)",
+      "win": "25 Jun – 15 Jul"
+    },
+    "MP": {
+      "var": "PU-31, IPU 2-43, Azad Urad-3, Pratap Urad-1",
+      "win": "20 Jun – 15 Jul"
+    },
+    "UP": {
+      "var": "Pant Urd-31 (PU-31), IPU 2-43, Shekhar-2, Azad Urad-3",
+      "win": "25 Jun – 20 Jul & Mar"
+    },
+    "MH": {
+      "var": "TAU-1, TPU-4, AKU-15, Phule Vasu",
+      "win": "15 Jun – 10 Jul"
+    },
+    "AP": {
+      "var": "TBG-104, LBG-752 (Rice-fallow), PU-31",
+      "win": "Jun–Jul & Nov Rice-fallow"
+    }
+  },
+  "info": {
+    "win": "20 Jun – 15 Jul",
+    "seed": 7,
+    "spc": "30 × 10 cm",
+    "var": "PU-31, Mukundra Urad-2, Pratap Urad-1, IPU 2-43",
+    "yld": {
+      "en": "4–7 Q/ac",
+      "hi": "4–7 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Imidacloprid 70% WS 5g/kg [Gaucho] + Carbendazim+Mancozeb 2.5g/kg [Saaf] + Rhizobium",
+      "hi": "पीला मोज़ेक व जड़ गलन बचाव हेतु [Gaucho] 5g/kg + [Saaf] 2.5g/kg + राइजोबियम बीज उपचार"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 35,
+      "bag": 50,
+      "w": {
+        "en": "Basal drill at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Bentonite Sulphur",
+        "hi": "सल्फर 90%"
+      },
+      "kg": 8,
+      "bag": 10,
+      "w": {
+        "en": "Basal in ridge-furrow",
+        "hi": "बुवाई पर"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "urad_ymv_crinkle",
+      "kind": "pest",
+      "stg": "15–55 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Top Canopy",
+        "hi": "ऊपरी पत्तियां"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Yellow Mosaic, Leaf Crinkle Virus & Whitefly",
+        "hi": "पीला मोज़ेक, पत्ती मरोड़ (क्रिकल) व सफेद मक्खी"
+      },
+      "sym": {
+        "en": "Golden-yellow mosaic patches (YMV) or oversized thick crinkled/puckered leaves with malformed sterile floral buds (Leaf Crinkle); whiteflies/aphids under leaves.",
+        "hi": "चमकीले पीले मोज़ेक धब्बे या मोटी सिकुड़ी भूरी-हरी पत्तियां जिनमें फूल-फली नहीं बनती (लीफ क्रिंकल); नीचे सफेद मक्खी/माहू।"
+      },
+      "ipm": {
+        "en": "Sow certified PU-31 / Mukundra Urad-2 on raised beds (BBF) in black clay; set 12 yellow sticky traps/ac & rogue crinkled/yellow plants <25 DAS.",
+        "hi": "रोधी किस्म (PU-31 / मुकुंदरा उड़द-2) जल निकासी वाली मेड़ (BBF) पर बोएं; 12 पीले ट्रैप लगाएं व शुरुआती रोगी पौधे उखाड़ें।"
+      },
+      "look": {
+        "en": "Not post-waterlogging asphyxiation (whole low-lying patch turns dull yellow with rotting black roots).",
+        "hi": "जलभराव पीलेपन में पूरे निचले हिस्से की जड़ें काली सड़ जाती हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Flonicamid 50% WG",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Ulala (UPL)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL",
+          "grp": "IRAC 4A",
+          "acre": 50,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urad_cercospora_borer",
+      "kind": "disease",
+      "stg": "35–65 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaves & Pods",
+        "hi": "पत्तियां व फली"
+      },
+      "phi": "14d",
+      "assetBase": "",
+      "t": {
+        "en": "Cercospora Leaf Spot, Anthracnose & Spodoptera",
+        "hi": "पत्ती धब्बा, एन्थ्रेक्नोज व तंबाकू इल्ली (स्पॉडोप्टेरा)"
+      },
+      "sym": {
+        "en": "Reddish-brown angular spots & sunken pod blotches during August rains; papery skeletonised leaves chewed by clustered young Spodoptera caterpillars.",
+        "hi": "अगस्त बारिश में लाल-भूरे धब्बे व फली झुलसा; झुंड में बैठी इल्लियों द्वारा पत्ती को जालीदार बनाना।"
+      },
+      "ipm": {
+        "en": "Install 5 Spodolure traps/ac; pluck & crush skeletonised leaves hosting egg masses/young gregarious larvae before they disperse.",
+        "hi": "5 स्पॉडोल्योर फेरोमोन ट्रैप लगाएं तथा शुरुआती जालीदार पत्तियों को झुंड वाली इल्लियों सहित तोड़कर नष्ट करें।"
+      },
+      "look": {
+        "en": "Not Powdery Mildew (superficial white floury growth in dry late-September weather).",
+        "hi": "छाछ्या रोग सूखे मौसम में सफेद आटे जैसे पाउडर के रूप में दिखता है।"
+      },
+      "meds": [
+        {
+          "tech": "Carbendazim 12% + Mancozeb 63% WP (Leaf Spot)",
+          "grp": "FRAC 1+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Saaf (UPL)",
+            "Sixer (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+          "grp": "FRAC 3+11",
+          "acre": 120,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Nativo (Bayer)"
+          ]
+        },
+        {
+          "tech": "Chlorantraniliprole 18.5% SC (Spodoptera & Pod Borer)",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}

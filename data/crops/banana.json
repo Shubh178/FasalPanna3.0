@@ -1,0 +1,235 @@
+{
+  "id": "banana",
+  "icon": "🍌",
+  "category": "Fruits",
+  "season": {
+    "en": "Annual / Ratoon",
+    "hi": "वार्षिक / पेड़ी"
+  },
+  "name": {
+    "en": "Banana (Kela)",
+    "hi": "केला"
+  },
+  "mandi": {
+    "modal": 1750,
+    "min": 1250,
+    "max": 2450,
+    "delta": 75,
+    "msp": 0,
+    "mspSeason": "Jalgaon/Burhanpur Spot",
+    "yldRange": [
+      240,
+      340
+    ],
+    "comm": "Banana"
+  },
+  "weatherTriggers": {
+    "rhMin": 84,
+    "tempMin": 22,
+    "tempMax": 34,
+    "alertCardId": "banana_sigatoka_wilt",
+    "msg": {
+      "en": "Humid monsoon rains (>84% RH) rapidly spread Banana Sigatoka Leaf Spot reducing bunch weight.",
+      "hi": "मानसून की अधिक नमी (>84% RH) केले में सिगाटोका पत्ती धब्बा रोग फैलाती है जिससे घार का वजन घटता है।"
+    }
+  },
+  "stateOverrides": {
+    "MH": {
+      "var": "Grand Naine (G-9 Tissue Culture), Shrimanti (Jalgaon Raver/Solapur/Nanded Hub!)",
+      "win": "Jun–Jul (Mrig) & Oct (Kande Bag)"
+    },
+    "GJ": {
+      "var": "Grand Naine (G-9 TC) — Bharuch/Narmada/Anand/Surat",
+      "win": "Jun–Jul"
+    },
+    "MP": {
+      "var": "Grand Naine (G-9 TC) — Burhanpur Banana Hub / Barwani / Dhar",
+      "win": "Jun–Jul & Feb"
+    },
+    "UP": {
+      "var": "Grand Naine (G-9 TC) — Kushinagar/Gorakhpur/Barabanki/Maharajganj",
+      "win": "15 Jun – 31 Jul"
+    },
+    "BR": {
+      "var": "Grand Naine (G-9 TC), Malbhog, Chinia (Vaishali Hajipur/Katihar/Naugachia)",
+      "win": "Jun–Jul"
+    },
+    "TN": {
+      "var": "Grand Naine, Poovan, Nendran, Red Banana (Theni/Trichy/Tuticorin)",
+      "win": "Apr–May & Sep–Oct"
+    },
+    "AP": {
+      "var": "Grand Naine (G-9), Karpura Chakkarakeli (Anantapur/Kadapa)",
+      "win": "Jun–Aug"
+    }
+  },
+  "info": {
+    "win": "Jun–Jul (Main) & Sep–Oct",
+    "seed": 1200,
+    "seedUnit": "plants",
+    "spc": "1.8 × 1.8 m (or 1.5×1.5m)",
+    "var": "Grand Naine (G-9 Tissue Culture), Nendran, Poovan",
+    "yld": {
+      "en": "240–340 Q/ac (22–30 kg/Bunch)",
+      "hi": "240–340 क्विं./एकड़ (22–30 किग्रा/घार)"
+    },
+    "treat": {
+      "en": "Plant 1,200 virus-indexed hardened G-9 Tissue Culture plants/ac in 45 cm pits with 10 kg FYM + 250g Neem Cake + 25g Trichoderma/Pseudomonas; drench collar at Day 15 against Erwinia soft rot",
+      "hi": "1,200 प्रमाणित G-9 टिश्यू-कल्चर पौधे प्रति एकड़ गोबर खाद, नीम खली व ट्राइकोडर्मा सहित लगाएं; 15 दिन पर एरविनिया सड़न बचाव ड्रेंचिंग करें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + High-MOP Splits",
+        "hi": "DAP + उच्च पोटाश (MOP)"
+      },
+      "kg": 380,
+      "bag": 50,
+      "w": {
+        "en": "Banana loves Potash! ~200g N + 60g P + 300g K/plant across 5–6 splits",
+        "hi": "केले को पोटाश सर्वाधिक चाहिए (~300g K/पौधा 5–6 किस्तों में)"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea / 0:0:50 Drip Fertigation",
+        "hi": "यूरिया + 0:0:50 ड्रिप"
+      },
+      "kg": 180,
+      "bag": 45,
+      "w": {
+        "en": "Weekly drip fertigation Months 2–8 + 0:0:50 spray on bunch",
+        "hi": "माह 2 से 8 तक साप्ताहिक ड्रिप + घार पर 0:0:50 स्प्रे"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "banana_sigatoka_wilt",
+      "kind": "disease",
+      "stg": "Month 3 – Harvest",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Lower Leaves & Corm",
+        "hi": "चौड़ी पत्ती व तना कंद"
+      },
+      "phi": "14d",
+      "assetBase": "",
+      "t": {
+        "en": "Sigatoka Leaf Spot & Panama Wilt (FOC / TR4) / Erwinia",
+        "hi": "सिगाटोका पत्ती धब्बा, पनामा विल्ट व एरविनिया सड़न"
+      },
+      "sym": {
+        "en": "Yellow-rusty streaks along leaf veins coalescing into scorched grey-black dead margins (Sigatoka); older leaves yellowing abruptly & hanging folded around pseudostem with reddish-brown vascular ring inside corm (Panama Wilt).",
+        "hi": "पत्तियों पर पीली-कत्थई धारियां जो किनारों को जलाकर सुखा देती हैं (सिगाटोका); पुरानी पत्तियां पीली पड़कर तने के चारों ओर लटकना व कंद अंदर से लाल-भूरा दिखना (पनामा विल्ट)।"
+      },
+      "ipm": {
+        "en": "Maintain ≥10 green leaves at bunch shooting! Cut & remove ONLY dead spotted leaf blades (not green stalks) for airflow; restrict entry from Panama-Wilt sick fields, ensure drainage & rotate with Paddy/Sugarcane.",
+        "hi": "घार निकलते समय कम से कम 10 हरी पत्तियां बचाएं; केवल सूखे धब्बेदार हिस्से काटकर हटाएं; पनामा विल्ट ग्रस्त खेत से मिट्टी/पानी न आने दें व धान/गन्ना फसल चक्र अपनाएं।"
+      },
+      "look": {
+        "en": "Erwinia Head/Rhizome Rot causes foul-smelling watery toppling of young 1–3 month plants in hot wet soil (drench Copper Oxychloride 3g/L / Bleaching check).",
+        "hi": "एरविनिया सड़न में 1–3 माह का युवा पौधा बदबूदार गीली सड़न से जड़ से लुढ़क जाता है।"
+      },
+      "meds": [
+        {
+          "tech": "Propiconazole 25% EC (+ Sticker for Waxy Leaf)",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 250,
+          "brands": [
+            "Tilt (Crystal)",
+            "Bumper (Adama)"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 250,
+          "brands": [
+            "Amistar Top (Syngenta)",
+            "Godewa Super"
+          ]
+        },
+        {
+          "tech": "Carbendazim 50% WP (Panama Wilt Basin Drench 2g/L)",
+          "grp": "FRAC 1",
+          "acre": 600,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Bavistin (Crystal)",
+            "Dhanustin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banana_thrips_weevil",
+      "kind": "pest",
+      "stg": "Shooting – Bunch Fill",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Flower Bell & Fingers",
+        "hi": "केला कमल व घार"
+      },
+      "phi": "10–14d",
+      "assetBase": "",
+      "t": {
+        "en": "Fruit Rust Thrips, Pseudostem Weevil & Bunchy Top (BBTV)",
+        "hi": "फल रस्ट थ्रिप्स (लाल दाग), तना घुन व बंची-टॉप वायरस"
+      },
+      "sym": {
+        "en": "Smoky reddish-brown rough patches between touching banana fingers spoiling market look (Rust Thrips); jelly gum oozing from pin-holes on pseudostem (Weevil); upright narrow bunched dark-green crown leaves (Aphid-spread BBTV).",
+        "hi": "केले की फलियों के बीच लाल-भूरा खुरदरा दाग पड़ना (थ्रिप्स); तने में सुराख से पारदर्शी गोंद निकलना (तना घुन); ऊपरी पत्तियां संकरी खड़ी गुच्छेदार रह जाना (बंची-टॉप)।"
+      },
+      "ipm": {
+        "en": "BUNCH CARE: Spray emerging flower bell, remove male bud (Denavelling) 7–10 days after last hand opens & slip a perforated blue PP Skirt/Sleeve over every bunch (stops Thrips, Scarring Beetle, Sunscald & winter chill!).",
+        "hi": "घार सुरक्षा: कमल निकलते ही स्प्रे करें, आखिरी पंजा खुलने के 8 दिन बाद नर फूल (कमल) तोड़ें व घार पर नीला छिद्रित फ्रूट-स्लीव कवर पहनाएं!"
+      },
+      "look": {
+        "en": "Winter chilling injury (<10°C) dulls peel into smoky grey-yellow across outer exposed hands—blue bunch cover + evening irrigation protects bunches.",
+        "hi": "सर्दियों (<10°C) में ठंड से छिलका धुंधला पड़ता है—फ्रूट कवर व शाम की सिंचाई से बचाव करें।"
+      },
+      "meds": [
+        {
+          "tech": "Spinetoram 11.7% SC (Targeted Bell/Bunch Spray)",
+          "grp": "IRAC 5",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL (BBTV Aphid Vector & Collar)",
+          "grp": "IRAC 4A",
+          "acre": 100,
+          "unit": "ml",
+          "water": 250,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        },
+        {
+          "tech": "Chlorpyrifos 20% EC (Pseudostem Swab / Trap Drench)",
+          "grp": "IRAC 1B",
+          "acre": 500,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Dursban (Corteva)",
+            "Tricel"
+          ]
+        }
+      ]
+    }
+  ]
+}

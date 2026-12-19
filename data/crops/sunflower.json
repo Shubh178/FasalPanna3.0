@@ -1,0 +1,200 @@
+{
+  "id": "sunflower",
+  "icon": "🌻",
+  "category": "Oilseeds",
+  "season": {
+    "en": "Rabi/Zaid",
+    "hi": "रबी/जायद"
+  },
+  "name": {
+    "en": "Sunflower",
+    "hi": "सूरजमुखी"
+  },
+  "mandi": {
+    "modal": 7180,
+    "min": 6750,
+    "max": 7550,
+    "delta": 75,
+    "msp": 7721,
+    "mspSeason": "KMS 2026-27",
+    "yldRange": [
+      7,
+      11
+    ],
+    "comm": "Sunflower"
+  },
+  "weatherTriggers": {
+    "rhMin": 78,
+    "tempMin": 18,
+    "tempMax": 30,
+    "alertCardId": "sunflower_necrosis",
+    "msg": {
+      "en": "Warm dry weather increases Thrips vector spreading Sunflower Necrosis; dew spreads Alternaria.",
+      "hi": "गर्म-शुष्क मौसम में थ्रिप्स नेक्रोसिस वायरस फैलाते हैं व ओस से अल्टरनेरिया झुलसा बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "PB": {
+      "var": "PSH-1962, PSH-2080 (PAU), KBSH-44, Pioneer-64A57 (Spring Jan–Feb)",
+      "win": "15 Jan – 20 Feb"
+    },
+    "KA": {
+      "var": "KBSH-44, KBSH-53, KBSH-78, DRSH-1",
+      "win": "Jun–Jul & Oct–Nov"
+    },
+    "MH": {
+      "var": "Phule Bhaskar, LSFH-171, KBSH-44",
+      "win": "Oct–Nov & Jan–Feb"
+    },
+    "RJ": {
+      "var": "KBSH-44, DRSH-1, PSH-1962 (Canal NW / Kota)",
+      "win": "Jan – Feb (Spring)"
+    }
+  },
+  "info": {
+    "win": "Oct–Nov (Rabi) & Jan–Feb (Spring)",
+    "seed": 2.0,
+    "spc": "60 × 30 cm",
+    "var": "Pioneer 64A57, Kaveri Champ, Syngenta NK-Armoni, PSH-1962, KBSH-44",
+    "yld": {
+      "en": "7–11 Q/ac",
+      "hi": "7–11 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Imidacloprid 70% WS 5g/kg [Gaucho] (vital against Thrips Necrosis virus!) + Metalaxyl 35% WS 6g/kg",
+      "hi": "नेक्रोसिस वायरस वाहक थ्रिप्स से बचाव हेतु [Gaucho] 5g/kg + मेटालैक्सिल 6g/kg बीज उपचार अनिवार्य"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP + Sulphur",
+        "hi": "DAP + पोटाश + सल्फर"
+      },
+      "kg": 75,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 20kg MOP + 8kg S basal",
+        "hi": "बुवाई पर DAP, पोटाश व सल्फर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea + Boron 20% Spray",
+        "hi": "यूरिया + बोरॉन स्प्रे"
+      },
+      "kg": 40,
+      "bag": 45,
+      "w": {
+        "en": "30 DAS Urea + 2g/L Boron at ray-floret stage for seed setting",
+        "hi": "30 दिन यूरिया + कली खुलते समय 2g/L बोरॉन (दाना भराव हेतु)"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "sunflower_head_borer",
+      "kind": "pest",
+      "stg": "45–80 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Capitulum Head",
+        "hi": "फूल मुंडक (हेड)"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Capitulum (Head) Borer & Defoliators",
+        "hi": "मुंडक छेदक इल्ली (हेलिकोवर्पा)"
+      },
+      "sym": {
+        "en": "Larvae feeding directly on developing seeds & spongy receptacle inside flower head, inviting secondary rot. ETL: 1 larva/head at star-bud stage.",
+        "hi": "फूल के मुंडक (हेड) में घुसकर बनते दानों को खाना। स्प्रे सीमा: कली अवस्था में 1 इल्ली प्रति मुंडक।"
+      },
+      "ipm": {
+        "en": "Set 5 Helilure traps/ac; NEVER spray insecticides during peak morning bee activity—spray strictly after 4:00 PM so honeybees fill central seeds!",
+        "hi": "5 फेरोमोन ट्रैप लगाएं; मधुमक्खी परागण बिना बीच के दाने खाली रहते हैं—अतः शाम 4 बजे बाद ही सुरक्षित स्प्रे करें!"
+      },
+      "look": {
+        "en": "Not parrot/bird pecking (ragged outer rim damage; tie reflective ribbons along borders).",
+        "hi": "तोता/पक्षी नुकसान से बचाव हेतु खेत किनारे चमकीली रिबन बांधें।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC (Evening Spray)",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG",
+          "grp": "IRAC 6",
+          "acre": 90,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sunflower_necrosis",
+      "kind": "disease",
+      "stg": "20–75 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Top Shoot & Leaves",
+        "hi": "ऊपरी पत्ती व कली"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Sunflower Necrosis Virus (SND) & Alternaria Blight",
+        "hi": "नेक्रोसिस वायरस व अल्टरनेरिया झुलसा"
+      },
+      "sym": {
+        "en": "Sudden blackening/twisting of top leaf lamina, petiole & flower bud (Thrips-transmitted virus); dark brown yellow-halo leaf & stem spots (Alternaria).",
+        "hi": "ऊपरी पत्ती व कली का अचानक काला पड़कर मुड़ना व सूखना (नेक्रोसिस वायरस); पीले घेरे वाले गहरे भूरे धब्बे (झुलसा)।"
+      },
+      "ipm": {
+        "en": "Remove Parthenium (Gajar Ghas) weeds around field bunds (hosts Necrosis virus pollen!); sow 3 border rows of tall Sorghum/Maize barrier & Gaucho-treated seed.",
+        "hi": "खेत की मेड़ों से गाजर घास (पार्थेनियम) नष्ट करें (नेक्रोसिस वायरस का मुख्य स्रोत!); चारों ओर 3 कतार मक्का/ज्वार बॉर्डर बोएं।"
+      },
+      "look": {
+        "en": "Not Boron deficiency (deformed head with hollow empty centre seeds, no black viral streak).",
+        "hi": "बोरॉन कमी में मुंडक के बीच के दाने खाली रहते हैं पर काला वायरल धब्बा नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Imidacloprid 17.8% SL (20–30 DAS Thrips Vector)",
+          "grp": "IRAC 4A",
+          "acre": 60,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        },
+        {
+          "tech": "Propiconazole 25% EC (Alternaria Blight)",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tilt (Crystal)",
+            "Bumper (Adama)"
+          ]
+        }
+      ]
+    }
+  ]
+}

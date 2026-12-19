@@ -1,0 +1,211 @@
+{
+  "id": "masoor",
+  "icon": "🟤",
+  "category": "Pulses",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Masoor (Lentil)",
+    "hi": "मसूर"
+  },
+  "mandi": {
+    "modal": 6950,
+    "min": 6550,
+    "max": 7380,
+    "delta": 60,
+    "msp": 7000,
+    "mspSeason": "RMS 2027-28",
+    "yldRange": [
+      5,
+      8
+    ],
+    "comm": "Lentil (Masur)(Whole)"
+  },
+  "weatherTriggers": {
+    "rhMin": 82,
+    "tempMin": 10,
+    "tempMax": 21,
+    "alertCardId": "masoor_wilt_rust",
+    "msg": {
+      "en": "Dense Jan–Feb fog (>82% RH, 12–20°C) triggers Masoor Rust & Stemphylium Blight.",
+      "hi": "जनवरी-फरवरी कोहरे व नमी में मसूर रतुआ (रस्ट) व झुलसा रोग तेजी से फैलता है।"
+    }
+  },
+  "stateOverrides": {
+    "MP": {
+      "var": "RVL-31, JL-3, IPL-316, Pusa Ageti Masoor (Sagar/Vidisha/Narmadapuram/Rewa)",
+      "win": "20 Oct – 15 Nov"
+    },
+    "UP": {
+      "var": "IPL-316, IPL-526, KLS-218, Pant Lentil-8, HUL-57",
+      "win": "25 Oct – 20 Nov"
+    },
+    "BR": {
+      "var": "HUL-57, IPL-316, Pusa Vaibhav, Arun (Tal & Rice-utera belt)",
+      "win": "25 Oct – 25 Nov"
+    },
+    "RJ": {
+      "var": "Kota Masoor-1, Kota Masoor-2, IPL-316 (Kota/Bundi/Baran/Bharatpur/Bhilwara)",
+      "win": "20 Oct – 15 Nov"
+    }
+  },
+  "info": {
+    "win": "20 Oct – 20 Nov",
+    "seed": 16,
+    "spc": "22.5–30 × 5–8 cm",
+    "var": "IPL-316, RVL-31, Kota Masoor-2, HUL-57, Pant Lentil-8",
+    "yld": {
+      "en": "5–8 Q/ac",
+      "hi": "5–8 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Carboxin+Thiram 2.5g/kg [Vitavax Power] or Trichoderma 10g/kg [Bioderma] + Rhizobium + PSB",
+      "hi": "उकठा बचाव हेतु [Vitavax Power] 2.5g/kg या ट्राइकोडर्मा 10g/kg + राइजोबियम बीज उपचार"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 35,
+      "bag": 50,
+      "w": {
+        "en": "Basal drill at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Bentonite Sulphur",
+        "hi": "सल्फर 90%"
+      },
+      "kg": 8,
+      "bag": 10,
+      "w": {
+        "en": "Basal in conserved moisture",
+        "hi": "बुवाई पर"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "masoor_wilt_rust",
+      "kind": "disease",
+      "stg": "25–90 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Root & Foliage",
+        "hi": "जड़ व पत्तियां"
+      },
+      "phi": "20d",
+      "assetBase": "",
+      "t": {
+        "en": "Fusarium Wilt & Lentil Rust (Gerua)",
+        "hi": "उकठा (विल्ट) व मसूर रतुआ (गेरुआ)"
+      },
+      "sym": {
+        "en": "Stunted yellowing & sudden drying of seedlings/flowering plants with brown taproot (Wilt); yellowish-orange to dark brown powdery pustules on leaves, stems & pods in Jan–Feb fog (Rust).",
+        "hi": "पौधों का पीला पड़कर सूखना व जड़ भूरा होना (उकठा); जनवरी-फरवरी कोहरे में पत्तियों व तने पर पीले-कत्थई उभरे रतुआ दाने।"
+      },
+      "ipm": {
+        "en": "Sow rust/wilt-tolerant IPL-316 / HUL-57 / Kota Masoor-2; avoid heavy flood irrigation (causes root asphyxiation & Wilt flare-up in heavy soils).",
+        "hi": "रोधी किस्म (IPL-316 / HUL-57) बोएं; भारी मिट्टी में भराव सिंचाई न करें (अधिक पानी से उकठा तुरंत बढ़ता है)।"
+      },
+      "look": {
+        "en": "Not frost tip-scorch (whitish dry upper leaflets without raised rusty pustules).",
+        "hi": "पाला नुकसान में बिना उभरे दानों के ऊपरी पत्तियां सफेद सूखती हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Propiconazole 25% EC (Rust & Blight)",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tilt (Crystal)",
+            "Bumper (Adama)"
+          ]
+        },
+        {
+          "tech": "Mancozeb 75% WP (Preventive in Fog)",
+          "grp": "FRAC M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45"
+          ]
+        },
+        {
+          "tech": "Carbendazim 12% + Mancozeb 63% WP (Wilt Spot Drench)",
+          "grp": "FRAC 1+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 220,
+          "brands": [
+            "Saaf (UPL)",
+            "Sixer (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "masoor_aphid_borer",
+      "kind": "pest",
+      "stg": "45–85 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Shoots & Flat Pods",
+        "hi": "टहनी व फलियां"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Black/Green Aphid (Chepa) & Pod Borer",
+        "hi": "माहू (चेपा) व फली छेदक इल्ली"
+      },
+      "sym": {
+        "en": "Dense aphid colonies sucking sap from tender terminal twigs & flower stalks causing curling & sticky honeydew; green larvae boring flat pods. ETL: 15–20 aphids/10cm shoot.",
+        "hi": "कोमल टहनियों व फूलों पर माहू का घना जमाव तथा छोटी फलियों में छेद। स्प्रे सीमा: 15–20 माहू/10 सेमी टहनी।"
+      },
+      "ipm": {
+        "en": "Install 10 yellow sticky traps/ac; spray after 3:30 PM during flowering to conserve ladybirds & bees.",
+        "hi": "10 पीले चिपचिपे ट्रैप लगाएं तथा फूल अवस्था में मित्र कीट बचाने हेतु शाम 3:30 बाद स्प्रे करें।"
+      },
+      "look": {
+        "en": "Not physiological flower drop during sudden temperature swings.",
+        "hi": "अचानक तापमान बदलाव से झड़ने वाले फूलों पर माहू कॉलोनी नहीं होती।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG (Aphids)",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG (Pod Borer)",
+          "grp": "IRAC 6",
+          "acre": 80,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}

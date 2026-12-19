@@ -1,0 +1,1045 @@
+{
+  "version": "2026.12-v12.4-complete-40",
+  "crops": [
+    {
+      "id": "wheat",
+      "icon": "🌾",
+      "category": "Cereals",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Wheat",
+        "hi": "गेहूं"
+      },
+      "mandi": {
+        "modal": 2884,
+        "min": 2750,
+        "max": 2944,
+        "delta": 42,
+        "msp": 2610,
+        "mspSeason": "RMS 2027-28",
+        "yldRange": [
+          16,
+          22
+        ],
+        "comm": "Wheat"
+      }
+    },
+    {
+      "id": "paddy",
+      "icon": "🍚",
+      "category": "Cereals",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Paddy (Rice)",
+        "hi": "धान"
+      },
+      "mandi": {
+        "modal": 2480,
+        "min": 2350,
+        "max": 3450,
+        "delta": 35,
+        "msp": 2369,
+        "mspSeason": "KMS 2026-27 (Common)",
+        "yldRange": [
+          18,
+          28
+        ],
+        "comm": "Paddy(Dhan)(Common)"
+      }
+    },
+    {
+      "id": "maize",
+      "icon": "🌽",
+      "category": "Cereals",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Maize",
+        "hi": "मक्का"
+      },
+      "mandi": {
+        "modal": 2835,
+        "min": 2750,
+        "max": 2980,
+        "delta": 28,
+        "msp": 2410,
+        "mspSeason": "KMS 2026-27",
+        "yldRange": [
+          15,
+          24
+        ],
+        "comm": "Maize"
+      }
+    },
+    {
+      "id": "bajra",
+      "icon": "🌾",
+      "category": "Cereals",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Bajra",
+        "hi": "बाजरा"
+      },
+      "mandi": {
+        "modal": 2545,
+        "min": 2200,
+        "max": 2750,
+        "delta": -15,
+        "msp": 2900,
+        "mspSeason": "KMS 2026-27",
+        "yldRange": [
+          6,
+          12
+        ],
+        "comm": "Bajra(Pearl Millet/Cumbu)"
+      }
+    },
+    {
+      "id": "jowar",
+      "icon": "🌾",
+      "category": "Cereals",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Jowar (Sorghum)",
+        "hi": "ज्वार"
+      },
+      "mandi": {
+        "modal": 3520,
+        "min": 3250,
+        "max": 3950,
+        "delta": 40,
+        "msp": 3699,
+        "mspSeason": "KMS 2026-27 (Hybrid)",
+        "yldRange": [
+          8,
+          14
+        ],
+        "comm": "Jowar(Sorghum)"
+      }
+    },
+    {
+      "id": "barley",
+      "icon": "🌾",
+      "category": "Cereals",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Barley (Jau)",
+        "hi": "जौ"
+      },
+      "mandi": {
+        "modal": 2360,
+        "min": 2180,
+        "max": 2580,
+        "delta": 30,
+        "msp": 2180,
+        "mspSeason": "RMS 2027-28",
+        "yldRange": [
+          15,
+          21
+        ],
+        "comm": "Barley (Jau)"
+      }
+    },
+    {
+      "id": "mustard",
+      "icon": "🌼",
+      "category": "Oilseeds",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Mustard",
+        "hi": "सरसों"
+      },
+      "mandi": {
+        "modal": 9135,
+        "min": 9050,
+        "max": 9550,
+        "delta": 115,
+        "msp": 6613,
+        "mspSeason": "RMS 2027-28",
+        "yldRange": [
+          7,
+          11
+        ],
+        "comm": "Mustard"
+      }
+    },
+    {
+      "id": "soybean",
+      "icon": "🫘",
+      "category": "Oilseeds",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Soybean",
+        "hi": "सोयाबीन"
+      },
+      "mandi": {
+        "modal": 7350,
+        "min": 7260,
+        "max": 7460,
+        "delta": 55,
+        "msp": 5708,
+        "mspSeason": "KMS 2026-27",
+        "yldRange": [
+          6,
+          10
+        ],
+        "comm": "Soyabean"
+      }
+    },
+    {
+      "id": "groundnut",
+      "icon": "🥜",
+      "category": "Oilseeds",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Groundnut",
+        "hi": "मूंगफली"
+      },
+      "mandi": {
+        "modal": 7590,
+        "min": 6950,
+        "max": 8250,
+        "delta": 80,
+        "msp": 7517,
+        "mspSeason": "KMS 2026-27",
+        "yldRange": [
+          8,
+          14
+        ],
+        "comm": "Groundnut"
+      }
+    },
+    {
+      "id": "sesame",
+      "icon": "⚪",
+      "category": "Oilseeds",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Sesame (Til)",
+        "hi": "तिल"
+      },
+      "mandi": {
+        "modal": 12450,
+        "min": 11200,
+        "max": 13800,
+        "delta": 160,
+        "msp": 9846,
+        "mspSeason": "KMS 2026-27",
+        "yldRange": [
+          3,
+          5
+        ],
+        "comm": "Sesamum(Sesame,Gingelly,Til)"
+      }
+    },
+    {
+      "id": "castor",
+      "icon": "🌿",
+      "category": "Oilseeds",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Castor (Arandi)",
+        "hi": "अरंडी"
+      },
+      "mandi": {
+        "modal": 6680,
+        "min": 6350,
+        "max": 6980,
+        "delta": 55,
+        "msp": 0,
+        "mspSeason": "NCDEX Spot",
+        "yldRange": [
+          8,
+          15
+        ],
+        "comm": "Castor Seed"
+      }
+    },
+    {
+      "id": "sunflower",
+      "icon": "🌻",
+      "category": "Oilseeds",
+      "season": {
+        "en": "Rabi/Zaid",
+        "hi": "रबी/जायद"
+      },
+      "name": {
+        "en": "Sunflower",
+        "hi": "सूरजमुखी"
+      },
+      "mandi": {
+        "modal": 7180,
+        "min": 6750,
+        "max": 7550,
+        "delta": 75,
+        "msp": 7721,
+        "mspSeason": "KMS 2026-27",
+        "yldRange": [
+          7,
+          11
+        ],
+        "comm": "Sunflower"
+      }
+    },
+    {
+      "id": "gram",
+      "icon": "🟡",
+      "category": "Pulses",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Gram",
+        "hi": "चना"
+      },
+      "mandi": {
+        "modal": 7460,
+        "min": 7180,
+        "max": 7680,
+        "delta": 65,
+        "msp": 5958,
+        "mspSeason": "RMS 2027-28",
+        "yldRange": [
+          6,
+          10
+        ],
+        "comm": "Bengal Gram(Gram)(Whole)"
+      }
+    },
+    {
+      "id": "tur",
+      "icon": "🟠",
+      "category": "Pulses",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Tur / Arhar",
+        "hi": "अरहर (तूर)"
+      },
+      "mandi": {
+        "modal": 7920,
+        "min": 7450,
+        "max": 8450,
+        "delta": 85,
+        "msp": 8000,
+        "mspSeason": "KMS 2026-27",
+        "yldRange": [
+          6,
+          10
+        ],
+        "comm": "Arhar (Tur/Red Gram)(Whole)"
+      }
+    },
+    {
+      "id": "moong",
+      "icon": "🟢",
+      "category": "Pulses",
+      "season": {
+        "en": "Kharif/Zaid",
+        "hi": "खरीफ/जायद"
+      },
+      "name": {
+        "en": "Moong (Green Gram)",
+        "hi": "मूंग"
+      },
+      "mandi": {
+        "modal": 8350,
+        "min": 7850,
+        "max": 8950,
+        "delta": 75,
+        "msp": 8768,
+        "mspSeason": "KMS 2026-27",
+        "yldRange": [
+          4,
+          7
+        ],
+        "comm": "Green Gram (Moong)(Whole)"
+      }
+    },
+    {
+      "id": "urad",
+      "icon": "⚫",
+      "category": "Pulses",
+      "season": {
+        "en": "Kharif/Zaid",
+        "hi": "खरीफ/जायद"
+      },
+      "name": {
+        "en": "Urad (Black Gram)",
+        "hi": "उड़द"
+      },
+      "mandi": {
+        "modal": 7680,
+        "min": 7150,
+        "max": 8150,
+        "delta": 50,
+        "msp": 7800,
+        "mspSeason": "KMS 2026-27",
+        "yldRange": [
+          4,
+          7
+        ],
+        "comm": "Black Gram (Urd Beans)(Whole)"
+      }
+    },
+    {
+      "id": "masoor",
+      "icon": "🟤",
+      "category": "Pulses",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Masoor (Lentil)",
+        "hi": "मसूर"
+      },
+      "mandi": {
+        "modal": 6950,
+        "min": 6550,
+        "max": 7380,
+        "delta": 60,
+        "msp": 7000,
+        "mspSeason": "RMS 2027-28",
+        "yldRange": [
+          5,
+          8
+        ],
+        "comm": "Lentil (Masur)(Whole)"
+      }
+    },
+    {
+      "id": "guar",
+      "icon": "🫛",
+      "category": "Pulses",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Guar",
+        "hi": "ग्वार"
+      },
+      "mandi": {
+        "modal": 7740,
+        "min": 7385,
+        "max": 8000,
+        "delta": -45,
+        "msp": 0,
+        "mspSeason": "NCDEX Spot",
+        "yldRange": [
+          4,
+          8
+        ],
+        "comm": "Guar Seed(Cluster Beans Seed)"
+      }
+    },
+    {
+      "id": "cotton",
+      "icon": "☁️",
+      "category": "Cash Crops",
+      "season": {
+        "en": "Kharif",
+        "hi": "खरीफ"
+      },
+      "name": {
+        "en": "Cotton (Narma)",
+        "hi": "कपास (नरमा)"
+      },
+      "mandi": {
+        "modal": 7980,
+        "min": 7550,
+        "max": 8350,
+        "delta": 90,
+        "msp": 8110,
+        "mspSeason": "KMS 2026-27 (Long/Med)",
+        "yldRange": [
+          8,
+          14
+        ],
+        "comm": "Cotton"
+      }
+    },
+    {
+      "id": "sugarcane",
+      "icon": "🎋",
+      "category": "Cash Crops",
+      "season": {
+        "en": "Annual",
+        "hi": "वार्षिक"
+      },
+      "name": {
+        "en": "Sugarcane",
+        "hi": "गन्ना"
+      },
+      "mandi": {
+        "modal": 380,
+        "min": 355,
+        "max": 405,
+        "delta": 15,
+        "msp": 355,
+        "mspSeason": "FRP/SAP 2026-27",
+        "yldRange": [
+          320,
+          440
+        ],
+        "comm": "Sugarcane"
+      }
+    },
+    {
+      "id": "tomato",
+      "icon": "🍅",
+      "category": "Vegetables",
+      "season": {
+        "en": "Rabi/Kharif",
+        "hi": "रबी/खरीफ"
+      },
+      "name": {
+        "en": "Tomato",
+        "hi": "टमाटर"
+      },
+      "mandi": {
+        "modal": 2150,
+        "min": 1550,
+        "max": 2780,
+        "delta": 140,
+        "msp": 0,
+        "mspSeason": "Horticulture Spot",
+        "yldRange": [
+          110,
+          190
+        ],
+        "comm": "Tomato"
+      }
+    },
+    {
+      "id": "onion",
+      "icon": "🧅",
+      "category": "Vegetables",
+      "season": {
+        "en": "Rabi/Kharif",
+        "hi": "रबी/खरीफ"
+      },
+      "name": {
+        "en": "Onion",
+        "hi": "प्याज"
+      },
+      "mandi": {
+        "modal": 2420,
+        "min": 1750,
+        "max": 3150,
+        "delta": 110,
+        "msp": 0,
+        "mspSeason": "Horticulture Spot",
+        "yldRange": [
+          85,
+          140
+        ],
+        "comm": "Onion"
+      }
+    },
+    {
+      "id": "potato",
+      "icon": "🥔",
+      "category": "Vegetables",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Potato",
+        "hi": "आलू"
+      },
+      "mandi": {
+        "modal": 1680,
+        "min": 1250,
+        "max": 2150,
+        "delta": 65,
+        "msp": 0,
+        "mspSeason": "Horticulture Spot",
+        "yldRange": [
+          100,
+          160
+        ],
+        "comm": "Potato"
+      }
+    },
+    {
+      "id": "chilli",
+      "icon": "🌶️",
+      "category": "Vegetables",
+      "season": {
+        "en": "Kharif/Rabi",
+        "hi": "खरीफ/रबी"
+      },
+      "name": {
+        "en": "Chilli",
+        "hi": "मिर्च"
+      },
+      "mandi": {
+        "modal": 13800,
+        "min": 10500,
+        "max": 17500,
+        "delta": 220,
+        "msp": 0,
+        "mspSeason": "Dry/Green Spot",
+        "yldRange": [
+          18,
+          32
+        ],
+        "comm": "Dry Chillies / Green Chilli"
+      }
+    },
+    {
+      "id": "brinjal",
+      "icon": "🍆",
+      "category": "Vegetables",
+      "season": {
+        "en": "Kharif/Rabi",
+        "hi": "खरीफ/रबी"
+      },
+      "name": {
+        "en": "Brinjal (Eggplant)",
+        "hi": "बैंगन"
+      },
+      "mandi": {
+        "modal": 1950,
+        "min": 1400,
+        "max": 2550,
+        "delta": 80,
+        "msp": 0,
+        "mspSeason": "Horticulture Spot",
+        "yldRange": [
+          100,
+          170
+        ],
+        "comm": "Brinjal"
+      }
+    },
+    {
+      "id": "okra",
+      "icon": "🟢",
+      "category": "Vegetables",
+      "season": {
+        "en": "Zaid/Kharif",
+        "hi": "जायद/खरीफ"
+      },
+      "name": {
+        "en": "Okra (Bhindi)",
+        "hi": "भिंडी"
+      },
+      "mandi": {
+        "modal": 2750,
+        "min": 2100,
+        "max": 3600,
+        "delta": 95,
+        "msp": 0,
+        "mspSeason": "Horticulture Spot",
+        "yldRange": [
+          45,
+          75
+        ],
+        "comm": "Bhindi(Ladies Finger)"
+      }
+    },
+    {
+      "id": "cauliflower",
+      "icon": "🥦",
+      "category": "Vegetables",
+      "season": {
+        "en": "Rabi/Early",
+        "hi": "रबी/अगेती"
+      },
+      "name": {
+        "en": "Cauliflower & Cabbage",
+        "hi": "फूलगोभी व पत्तागोभी"
+      },
+      "mandi": {
+        "modal": 1850,
+        "min": 1250,
+        "max": 2650,
+        "delta": 70,
+        "msp": 0,
+        "mspSeason": "Horticulture Spot",
+        "yldRange": [
+          80,
+          130
+        ],
+        "comm": "Cauliflower / Cabbage"
+      }
+    },
+    {
+      "id": "pea",
+      "icon": "🫛",
+      "category": "Vegetables",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Green Pea (Matar)",
+        "hi": "हरी मटर"
+      },
+      "mandi": {
+        "modal": 3450,
+        "min": 2400,
+        "max": 4800,
+        "delta": 125,
+        "msp": 0,
+        "mspSeason": "Green Pod Spot",
+        "yldRange": [
+          35,
+          55
+        ],
+        "comm": "Peas Wet / Green Pea"
+      }
+    },
+    {
+      "id": "cucurbits",
+      "icon": "🥒",
+      "category": "Vegetables",
+      "season": {
+        "en": "Zaid/Kharif",
+        "hi": "जायद/खरीफ"
+      },
+      "name": {
+        "en": "Gourds & Cucurbits",
+        "hi": "लौकी, करेला व बेलदार सब्जी"
+      },
+      "mandi": {
+        "modal": 2100,
+        "min": 1450,
+        "max": 2850,
+        "delta": 60,
+        "msp": 0,
+        "mspSeason": "Horticulture Spot",
+        "yldRange": [
+          90,
+          160
+        ],
+        "comm": "Bottle Gourd / Bitter Gourd"
+      }
+    },
+    {
+      "id": "melon",
+      "icon": "🍉",
+      "category": "Vegetables",
+      "season": {
+        "en": "Zaid",
+        "hi": "जायद"
+      },
+      "name": {
+        "en": "Watermelon & Muskmelon",
+        "hi": "तरबूज व खरबूजा"
+      },
+      "mandi": {
+        "modal": 1580,
+        "min": 1100,
+        "max": 2350,
+        "delta": 55,
+        "msp": 0,
+        "mspSeason": "Summer Spot",
+        "yldRange": [
+          120,
+          210
+        ],
+        "comm": "Water Melon / Karbuja(Musk Melon)"
+      }
+    },
+    {
+      "id": "jeera",
+      "icon": "🌿",
+      "category": "Spices",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Jeera (Cumin)",
+        "hi": "जीरा"
+      },
+      "mandi": {
+        "modal": 24600,
+        "min": 21800,
+        "max": 27400,
+        "delta": 310,
+        "msp": 0,
+        "mspSeason": "Unjha/Jodhpur Spot",
+        "yldRange": [
+          3,
+          5
+        ],
+        "comm": "Cummin Seed(Jeera)"
+      }
+    },
+    {
+      "id": "coriander",
+      "icon": "🌿",
+      "category": "Spices",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Coriander (Dhaniya)",
+        "hi": "धनिया"
+      },
+      "mandi": {
+        "modal": 7650,
+        "min": 6850,
+        "max": 8950,
+        "delta": 95,
+        "msp": 0,
+        "mspSeason": "Ramganjmandi/Guna Spot",
+        "yldRange": [
+          5,
+          8
+        ],
+        "comm": "Corriander seed"
+      }
+    },
+    {
+      "id": "garlic",
+      "icon": "🧄",
+      "category": "Spices",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Garlic (Lahsun)",
+        "hi": "लहसुन"
+      },
+      "mandi": {
+        "modal": 11400,
+        "min": 8800,
+        "max": 15200,
+        "delta": 240,
+        "msp": 0,
+        "mspSeason": "Mandsaur/Chhipabarod Spot",
+        "yldRange": [
+          40,
+          65
+        ],
+        "comm": "Garlic"
+      }
+    },
+    {
+      "id": "turmeric",
+      "icon": "🟡",
+      "category": "Spices",
+      "season": {
+        "en": "Kharif/Annual",
+        "hi": "खरीफ (8–9 माह)"
+      },
+      "name": {
+        "en": "Turmeric (Haldi)",
+        "hi": "हल्दी"
+      },
+      "mandi": {
+        "modal": 14200,
+        "min": 12400,
+        "max": 16800,
+        "delta": 190,
+        "msp": 0,
+        "mspSeason": "Sangli/Nizamabad Spot",
+        "yldRange": [
+          20,
+          32
+        ],
+        "comm": "Turmeric"
+      }
+    },
+    {
+      "id": "methi",
+      "icon": "🌿",
+      "category": "Spices",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Fenugreek (Methi)",
+        "hi": "मेथी (दाना)"
+      },
+      "mandi": {
+        "modal": 6150,
+        "min": 5650,
+        "max": 6850,
+        "delta": 55,
+        "msp": 0,
+        "mspSeason": "Sikar/Mandsaur Spot",
+        "yldRange": [
+          6,
+          9
+        ],
+        "comm": "Methi(Seeds)"
+      }
+    },
+    {
+      "id": "isabgol",
+      "icon": "🌾",
+      "category": "Spices",
+      "season": {
+        "en": "Rabi",
+        "hi": "रबी"
+      },
+      "name": {
+        "en": "Isabgol (Psyllium)",
+        "hi": "ईसबगोल"
+      },
+      "mandi": {
+        "modal": 13400,
+        "min": 11900,
+        "max": 14900,
+        "delta": 145,
+        "msp": 0,
+        "mspSeason": "Unjha/Bhinmal/Nagaur Spot",
+        "yldRange": [
+          4,
+          6
+        ],
+        "comm": "Isabgul (Psyllium)"
+      }
+    },
+    {
+      "id": "pomegranate",
+      "icon": "🍎",
+      "category": "Fruits",
+      "season": {
+        "en": "Orchard (Bahar)",
+        "hi": "बागवानी (बहार)"
+      },
+      "name": {
+        "en": "Pomegranate (Anar)",
+        "hi": "अनार"
+      },
+      "mandi": {
+        "modal": 8800,
+        "min": 6400,
+        "max": 12500,
+        "delta": 180,
+        "msp": 0,
+        "mspSeason": "Solapur/Jivana/Bhuj Spot",
+        "yldRange": [
+          45,
+          80
+        ],
+        "comm": "Pomegranate"
+      }
+    },
+    {
+      "id": "kinnow",
+      "icon": "🍊",
+      "category": "Fruits",
+      "season": {
+        "en": "Perennial Orchard",
+        "hi": "बागवानी (सदाबहार)"
+      },
+      "name": {
+        "en": "Kinnow, Orange & Lime",
+        "hi": "किन्नू, संतरा व नींबू"
+      },
+      "mandi": {
+        "modal": 3450,
+        "min": 2400,
+        "max": 4900,
+        "delta": 115,
+        "msp": 0,
+        "mspSeason": "Abohar/Nagpur/Jhalawar Spot",
+        "yldRange": [
+          75,
+          130
+        ],
+        "comm": "Kinnow / Orange / Mousambi / Lime"
+      }
+    },
+    {
+      "id": "mango",
+      "icon": "🥭",
+      "category": "Fruits",
+      "season": {
+        "en": "Perennial (Jan–Jul)",
+        "hi": "बागवानी (बौर–तुड़ाई)"
+      },
+      "name": {
+        "en": "Mango (Aam)",
+        "hi": "आम"
+      },
+      "mandi": {
+        "modal": 4850,
+        "min": 3200,
+        "max": 7800,
+        "delta": 150,
+        "msp": 0,
+        "mspSeason": "Orchard Wholesale Ref",
+        "yldRange": [
+          45,
+          85
+        ],
+        "comm": "Mango"
+      }
+    },
+    {
+      "id": "banana",
+      "icon": "🍌",
+      "category": "Fruits",
+      "season": {
+        "en": "Annual / Ratoon",
+        "hi": "वार्षिक / पेड़ी"
+      },
+      "name": {
+        "en": "Banana (Kela)",
+        "hi": "केला"
+      },
+      "mandi": {
+        "modal": 1750,
+        "min": 1250,
+        "max": 2450,
+        "delta": 75,
+        "msp": 0,
+        "mspSeason": "Jalgaon/Burhanpur Spot",
+        "yldRange": [
+          240,
+          340
+        ],
+        "comm": "Banana"
+      }
+    }
+  ]
+}

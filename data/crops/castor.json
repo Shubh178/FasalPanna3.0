@@ -1,0 +1,206 @@
+{
+  "id": "castor",
+  "icon": "🌿",
+  "category": "Oilseeds",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Castor (Arandi)",
+    "hi": "अरंडी"
+  },
+  "mandi": {
+    "modal": 6680,
+    "min": 6350,
+    "max": 6980,
+    "delta": 55,
+    "msp": 0,
+    "mspSeason": "NCDEX Spot",
+    "yldRange": [
+      8,
+      15
+    ],
+    "comm": "Castor Seed"
+  },
+  "weatherTriggers": {
+    "rhMin": 84,
+    "tempMin": 20,
+    "tempMax": 30,
+    "alertCardId": "castor_wilt_mold",
+    "msg": {
+      "en": "Cloudy drizzle (>84% RH) during spike development triggers Castor Gray Mold.",
+      "hi": "माल (स्पाइक) बनते समय बादल व रिमझिम बारिश से अरंडी ग्रे-मोल्ड का खतरा।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "GCH-7, GCH-8, GCH-9,YRCH-1 (Jalore/Sirohi/Barmer/Jodhpur/Pali)",
+      "win": "15 Jul – 15 Aug"
+    },
+    "GJ": {
+      "var": "GCH-7, GCH-8, GCH-9, GNCH-1 (SDAU — Banaskantha/Mehsana/Kutch)",
+      "win": "15 Jul – 20 Aug"
+    },
+    "TG": {
+      "var": "ICH-66, DCH-519, GCH-7",
+      "win": "Jul – Early Aug"
+    }
+  },
+  "info": {
+    "win": "15 Jul – 15 Aug",
+    "seed": 2.2,
+    "spc": "120 × 60–90 cm",
+    "var": "GCH-7, GCH-8, GCH-9, GCH-4, Western / Avani Hybrids, Hari Rani, DCH-519",
+    "yld": {
+      "en": "8–15 Q/ac",
+      "hi": "8–15 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Carbendazim 2g/kg or Trichoderma viride 10g/kg seed coat + 2 kg Trichoderma in 100 kg moist FYM in furrows",
+      "hi": "विल्ट बचाव हेतु ट्राइकोडर्मा 10g/kg से बीज उपचार + 2 किग्रा ट्राइकोडर्मा गोबर खाद में मिलाकर कतार में दें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + Gypsum Basal",
+        "hi": "DAP + जिप्सम"
+      },
+      "kg": 85,
+      "bag": 50,
+      "w": {
+        "en": "35kg DAP + 50kg Gypsum at sowing",
+        "hi": "बुवाई पर 35kg DAP + 50kg जिप्सम"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (3 Splits)",
+        "hi": "यूरिया (3 किस्त)"
+      },
+      "kg": 75,
+      "bag": 45,
+      "w": {
+        "en": "35, 65 & 95 DAS after irrigations",
+        "hi": "35, 65 व 95 दिन सिंचाई पर"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "castor_semilooper",
+      "kind": "pest",
+      "stg": "35–110 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaves & Spikes",
+        "hi": "बड़ी पत्तियां व माल"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Castor Semilooper & Capsule Borer",
+        "hi": "अरंडी सेमीलूपर इल्ली व कैप्सूल छेदक"
+      },
+      "sym": {
+        "en": "Looping grey-black caterpillars skeletonising large leaves leaving only bare veins; webbed capsules bored with frass. ETL: 4–5 semiloopers/plant or >15% defoliation.",
+        "hi": "लूप बनाकर चलने वाली काली-स्लेटी इल्ली पत्तियां खाकर केवल नसें छोड़ती है; माल (कैप्सूल) में जाला व छेद। सीमा: 4–5 इल्ली/पौधा।"
+      },
+      "ipm": {
+        "en": "Install 10 T-bird perches/ac (birds heavily predate large exposed semiloopers!); hand-collect egg masses & spray Neem 1500ppm early.",
+        "hi": "10 पक्षी अड्डे/एकड़ लगाएं (चिड़ियां बड़ी सेमीलूपर इल्लियों को तेजी से खाती हैं); शुरुआत में नीम तेल स्प्रे करें।"
+      },
+      "look": {
+        "en": "Not Leafhopper burn (yellowing & downward curling margins without chewed leaf blades).",
+        "hi": "हरा तेला नुकसान में पत्ती किनारे पीले होकर मुड़ते हैं, कटी पत्तियां नहीं होतीं।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG",
+          "grp": "IRAC 6",
+          "acre": 90,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Novaluron 10% EC",
+          "grp": "IRAC 15",
+          "acre": 150,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Rimon (Adama)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "castor_wilt_mold",
+      "kind": "disease",
+      "stg": "45–130 DAS",
+      "organ": "root",
+      "organLbl": {
+        "en": "Taproot & Spikes",
+        "hi": "मुख्य जड़ व माल"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Fusarium Wilt & Spike Gray Mold",
+        "hi": "उकठा (विल्ट) व स्पाइक ग्रे-मोल्ड"
+      },
+      "sym": {
+        "en": "Yellowing, drooping & blackening of lower stem/xylem (Wilt); fluffy grey fungal rot destroying developing capsules during cloudy wet spells (Gray Mold).",
+        "hi": "पौधा मुरझाना व तना चीरने पर कालापन (उकठा); बादल-बारिश में माल (स्पाइक) पर राख जैसी फफूंद लगकर सड़ना।"
+      },
+      "ipm": {
+        "en": "Sow wilt-resistant GCH-7 / GCH-8; rotate Castor for 2–3 years in sick plots; avoid low-lying waterlogged patches.",
+        "hi": "उकठा रोधी संकर (GCH-7 / GCH-8) ही बोएं; रोगग्रस्त खेत में 2–3 वर्ष फसल चक्र अपनाएं व जलभराव न होने दें।"
+      },
+      "look": {
+        "en": "Not Macrophomina root rot (shredded bark with tiny black charcoal sclerotia under dry heat).",
+        "hi": "सूखा जड़ गलन में छाल रेशेदार होकर काले कोयले जैसे बारीक दाने दिखते हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Propiconazole 25% EC (Spike Gray Mold)",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tilt (Crystal)",
+            "Bumper (Adama)"
+          ]
+        },
+        {
+          "tech": "Carbendazim 50% WP (Spot Root Drench 1.5g/L)",
+          "grp": "FRAC 1",
+          "acre": 400,
+          "unit": "g",
+          "water": 250,
+          "brands": [
+            "Bavistin (Crystal)",
+            "Dhanustin (Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}

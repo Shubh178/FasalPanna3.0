@@ -1,0 +1,278 @@
+{
+  "code": "GJ",
+  "name": {
+    "en": "Gujarat",
+    "hi": "गुजरात"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Belts",
+      "hi": "सभी क्षेत्र"
+    },
+    {
+      "id": "saur",
+      "en": "🥜 Saurashtra/Kutch",
+      "hi": "🥜 सौराष्ट्र/कच्छ"
+    },
+    {
+      "id": "ngj",
+      "en": "🌿 North/Central GJ",
+      "hi": "🌿 उत्तर/मध्य गुजरात"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.4,
+      "en": "GJ Vigha",
+      "hi": "वीघा (गुजरात)"
+    },
+    {
+      "val": 0.025,
+      "en": "Guntha",
+      "hi": "गुंठा"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "GJ_SAUR": {
+      "n": "GJ-6/7 Saurashtra",
+      "r": "550–750 mm",
+      "soil": "Medium Black Calcareous",
+      "sau": "JAU Junagadh / Rajkot-Gondal Belt",
+      "c": [
+        "groundnut",
+        "cotton",
+        "sesame",
+        "castor",
+        "gram",
+        "wheat",
+        "bajra",
+        "tur",
+        "moong",
+        "urad",
+        "sugarcane",
+        "onion",
+        "tomato",
+        "chilli",
+        "okra",
+        "brinjal",
+        "cucurbits",
+        "coriander",
+        "garlic",
+        "mango",
+        "jeera",
+        "pomegranate"
+      ],
+      "monthlyRainMm": [
+        1,
+        1,
+        2,
+        2,
+        8,
+        112,
+        235,
+        165,
+        95,
+        22,
+        6,
+        2
+      ],
+      "rabi": {
+        "en": "Saurashtra Rabi & Summer Sesame/Groundnut: watch GW-496 Wheat, GG-5 Gram Pod Borer & white export Sesame.",
+        "hi": "सौराष्ट्र रबी: गेहूं (GW-496) व चने में फली छेदक की निगरानी रखें व संतुलित सिंचाई करें।"
+      },
+      "kharif": {
+        "en": "Groundnut & Sesame Hub: apply 100 kg Gypsum at Groundnut pegging & scout Tikka / White Grub.",
+        "hi": "मूंगफली व तिल प्रमुख क्षेत्र: मूंगफली में जिप्सम दें तथा टिक्का व सफेद लट की निगरानी रखें।"
+      },
+      "tip": {
+        "en": "Gypsum + Sulphur in calcareous Saurashtra soils prevents hollow Groundnut pods.",
+        "hi": "चूना युक्त मिट्टी में जिप्सम व सल्फर मूंगफली के दानों को ठोस भरने में मदद करते हैं।"
+      }
+    },
+    "GJ_NORTH": {
+      "n": "GJ-4/5 North & Middle GJ",
+      "r": "500–800 mm",
+      "soil": "Sandy Loam / Goradu",
+      "sau": "SDAU Dantiwada / AAU Anand Belt",
+      "c": [
+        "castor",
+        "jeera",
+        "isabgol",
+        "mustard",
+        "potato",
+        "groundnut",
+        "wheat",
+        "bajra",
+        "guar",
+        "paddy",
+        "cotton",
+        "moong",
+        "tur",
+        "urad",
+        "tomato",
+        "chilli",
+        "okra",
+        "cauliflower",
+        "cucurbits",
+        "melon",
+        "pomegranate",
+        "banana",
+        "methi"
+      ],
+      "monthlyRainMm": [
+        2,
+        2,
+        2,
+        2,
+        7,
+        78,
+        255,
+        215,
+        92,
+        14,
+        4,
+        2
+      ],
+      "rabi": {
+        "en": "India's #1 Castor (GCH-7/8) & North GJ Mustard Belt: watch Castor Semilooper/Gray Mold & Mustard Aphids.",
+        "hi": "अरंडी (GCH-7/8) व उत्तर गुजरात सरसों क्षेत्र: अरंडी सेमीलूपर व सरसों माहू की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Sandy-loam Castor, Groundnut, Bajra & Guar belt: coat seed against Wilt & White Grub.",
+        "hi": "रेतीली दोमट अरंडी, मूंगफली व ग्वार क्षेत्र: उकठा व सफेद लट हेतु बीज उपचार अवश्य करें।"
+      },
+      "tip": {
+        "en": "Sow wilt-resistant GCH-7 / GCH-8 Castor with Trichoderma-enriched furrow FYM.",
+        "hi": "अरंडी में उकठा बचाव हेतु GCH-7/8 किस्म ट्राइकोडर्मा मिश्रित खाद के साथ बोएं।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Rajkot",
+      "hi": "राजकोट",
+      "z": "GJ_SAUR",
+      "b": "saur",
+      "lat": 22.3039,
+      "lon": 70.8022
+    },
+    {
+      "en": "Junagadh",
+      "hi": "जूनागढ़",
+      "z": "GJ_SAUR",
+      "b": "saur",
+      "lat": 21.5222,
+      "lon": 70.4579
+    },
+    {
+      "en": "Amreli",
+      "hi": "अमरेली",
+      "z": "GJ_SAUR",
+      "b": "saur",
+      "lat": 21.6032,
+      "lon": 71.2221
+    },
+    {
+      "en": "Bhuj (Kutch)",
+      "hi": "भुज (कच्छ)",
+      "z": "GJ_SAUR",
+      "b": "saur",
+      "lat": 23.242,
+      "lon": 69.6669
+    },
+    {
+      "en": "Banaskantha",
+      "hi": "बनासकांठा",
+      "z": "GJ_NORTH",
+      "b": "ngj",
+      "lat": 24.174,
+      "lon": 72.4346
+    },
+    {
+      "en": "Mehsana",
+      "hi": "मेहसाणा",
+      "z": "GJ_NORTH",
+      "b": "ngj",
+      "lat": 23.588,
+      "lon": 72.3693
+    },
+    {
+      "en": "Patan",
+      "hi": "पाटन",
+      "z": "GJ_NORTH",
+      "b": "ngj",
+      "lat": 23.8493,
+      "lon": 72.1266
+    },
+    {
+      "en": "Ahmedabad",
+      "hi": "अहमदाबाद",
+      "z": "GJ_NORTH",
+      "b": "ngj",
+      "lat": 23.0225,
+      "lon": 72.5714
+    }
+  ],
+  "apmc": {
+    "Rajkot": {
+      "en": "Gondal / Rajkot APMC",
+      "hi": "गोंडल / राजकोट मंडी",
+      "off": {
+        "groundnut": 220,
+        "sesame": 310,
+        "castor": 95,
+        "cotton": 165,
+        "tur": 95,
+        "moong": 80,
+        "onion": 230,
+        "chilli": 290,
+        "tomato": 100,
+        "coriander": 340,
+        "garlic": 290,
+        "jeera": 410,
+        "mango": 520
+      }
+    },
+    "Banaskantha": {
+      "en": "Palanpur / Deesa Castor APMC",
+      "hi": "पालनपुर / डीसा मंडी",
+      "off": {
+        "castor": 145,
+        "mustard": 135,
+        "groundnut": 140,
+        "cotton": 115,
+        "moong": 70,
+        "potato": 225,
+        "tomato": 95,
+        "melon": 85,
+        "jeera": 540,
+        "isabgol": 320,
+        "pomegranate": 360
+      }
+    },
+    "Mehsana": {
+      "en": "Unjha / Kadi APMC",
+      "hi": "ऊंझा / कड़ी मंडी",
+      "off": {
+        "castor": 160,
+        "sesame": 280,
+        "mustard": 125,
+        "jeera": 680,
+        "isabgol": 390,
+        "methi": 175,
+        "coriander": 180
+      }
+    }
+  }
+}

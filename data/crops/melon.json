@@ -1,0 +1,212 @@
+{
+  "id": "melon",
+  "icon": "🍉",
+  "category": "Vegetables",
+  "season": {
+    "en": "Zaid",
+    "hi": "जायद"
+  },
+  "name": {
+    "en": "Watermelon & Muskmelon",
+    "hi": "तरबूज व खरबूजा"
+  },
+  "mandi": {
+    "modal": 1580,
+    "min": 1100,
+    "max": 2350,
+    "delta": 55,
+    "msp": 0,
+    "mspSeason": "Summer Spot",
+    "yldRange": [
+      120,
+      210
+    ],
+    "comm": "Water Melon / Karbuja(Musk Melon)"
+  },
+  "weatherTriggers": {
+    "rhMin": 65,
+    "tempMin": 24,
+    "tempMax": 39,
+    "alertCardId": "melon_thrips_wbnv",
+    "msg": {
+      "en": "Warm dry Feb–Apr weather spikes Thrips spreading Watermelon Bud Necrosis Virus (WBNV).",
+      "hi": "फरवरी-अप्रैल के गर्म मौसम में थ्रिप्स तेजी से बढ़कर तरबूज में बड नेक्रोसिस वायरस (कोंपल सूखना) फैलाते हैं।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "Kiran, Saraswati, Max, Sugar Queen (Watermelon); Durgapura Madhu, Bobby, Kundan (Muskmelon) — Jaipur/Tonk Banas/Sikar/Jodhpur",
+      "win": "15 Jan – 28 Feb (Mulch + Crop Cover)"
+    },
+    "UP": {
+      "var": "Kiran, Bahubali; Kashi Madhu, Bobby (Ganga/Yamuna Belt & Drip Farms)",
+      "win": "15 Jan – 28 Feb"
+    },
+    "MP": {
+      "var": "Kiran, Max, Saraswati; Bobby, Kundan (Narmada/Malwa Drip Belt)",
+      "win": "Jan – Feb"
+    },
+    "MH": {
+      "var": "Kiran, Sugar Queen, Melody; Kundan, Bobby (Solapur/Pune/Nashik)",
+      "win": "Dec – Feb"
+    },
+    "KA": {
+      "var": "Arka Muthu, Kiran, Sugar Queen",
+      "win": "Dec – Feb"
+    }
+  },
+  "info": {
+    "win": "Jan – Feb (Early Low-Tunnel / Drip Mulch)",
+    "seed": 0.35,
+    "spc": "2.0 m Bed × 45–60 cm",
+    "var": "Known-You Kiran / Melody / Max, Nunhems Sugar Queen / Bahubali (Watermelon); Known-You Bobby / Kundan (Muskmelon)",
+    "yld": {
+      "en": "120–210 Q/ac",
+      "hi": "120–210 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Sow 350g hybrid seed in pro-trays or silver-black mulch holes; cover Jan–Feb vines with 20–25 GSM non-woven crop cover (shields frost & Thrips/Whitefly!) and remove cover at 1st female bloom",
+      "hi": "350g संकर बीज सिल्वर-ब्लैक मल्च बेड पर लगाएं; जनवरी-फरवरी में पाले व थ्रिप्स बचाव हेतु क्रॉप-कवर लगाएं व फूल आने पर हटाएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + SOP Basal",
+        "hi": "DAP + सल्फेट पोटाश"
+      },
+      "kg": 80,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 30kg SOP in drip raised bed",
+        "hi": "मल्च बेड में 50kg DAP + 30kg पोटाश"
+      }
+    },
+    {
+      "n": {
+        "en": "13:0:45 + 0:0:50 + Ca-B",
+        "hi": "0:0:50 + कैल्शियम-बोरॉन ड्रिप"
+      },
+      "kg": 35,
+      "bag": 25,
+      "w": {
+        "en": "Fruit swell drip splits for sweetness & crack prevention",
+        "hi": "मिठास व फल फटने से रोकने हेतु फल फुलाव पर"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "melon_thrips_wbnv",
+      "kind": "pest",
+      "stg": "12–55 DAS",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Runner Vine Tips",
+        "hi": "बेल की अग्र कोंपल"
+      },
+      "phi": "5–7d",
+      "assetBase": "",
+      "t": {
+        "en": "Thrips, Bud Necrosis Virus (WBNV) & Leaf Miner",
+        "hi": "थ्रिप्स, बड नेक्रोसिस वायरस (कोंपल जलन) व लीफ माइनर"
+      },
+      "sym": {
+        "en": "Runner vine tips stand upright, bronze-stiff & die back with blackened floral buds & concentric rings on fruits (Thrips-spread WBNV!); white zig-zag serpentine leaf tunnels.",
+        "hi": "बेल के आगे के सिरे कड़े होकर सीधे खड़े होना, कलियां काली पड़कर सूखना (थ्रिप्स जनित बड नेक्रोसिस वायरस!) तथा पत्तियों पर सफेद सांप जैसी लकीरें।"
+      },
+      "ipm": {
+        "en": "Non-woven crop cover for first 25–30 days blocks early Thrips/Whitefly completely! Set 15 blue + 10 yellow sticky traps/ac immediately upon removing cover & rogue necrotic vines.",
+        "hi": "शुरुआती 25–30 दिन क्रॉप-कवर रखने से थ्रिप्स व वायरस से 90% बचाव होता है! कवर हटाते ही 15 नीले व 10 पीले चिपचिपे ट्रैप लगाएं।"
+      },
+      "look": {
+        "en": "Boron/Calcium shortage causes cracked hollow fruits without stiff upright bronzed vine tips.",
+        "hi": "कैल्शियम-बोरॉन कमी में फल फटता है पर बेल की कोंपल काली पड़कर खड़ी नहीं होती।"
+      },
+      "meds": [
+        {
+          "tech": "Cyantraniliprole 10.26% OD (Thrips, Leaf Miner & Whitefly)",
+          "grp": "IRAC 28",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Benevia (FMC)"
+          ]
+        },
+        {
+          "tech": "Spinetoram 11.7% SC (Thrips Vector)",
+          "grp": "IRAC 5",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Flonicamid 50% WG (Whitefly & Aphids)",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Ulala (UPL)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melon_wilt_gummy",
+      "kind": "disease",
+      "stg": "30–75 DAS",
+      "organ": "root",
+      "organLbl": {
+        "en": "Crown Neck & Vines",
+        "hi": "मुख्य जड़ गर्दन व बेल"
+      },
+      "phi": "7d",
+      "assetBase": "",
+      "t": {
+        "en": "Fusarium Vine Wilt, Gummy Stem Blight & Fruit Fly",
+        "hi": "बेल उकठा (विल्ट), गमी स्टेम ब्लाइट व फल मक्खी"
+      },
+      "sym": {
+        "en": "Fruit-loaded vines suddenly collapse & dry in afternoon heat with brown vascular streak inside collar (Fusarium Wilt); reddish-amber gummy ooze & cracks at crown neck (Gummy Stem Blight).",
+        "hi": "फल लगी हरी बेलों का दोपहर में अचानक मुरझाकर सूखना (उकठा); जड़ के पास तना फटकर लाल-भूरा गोंद निकलना (गमी स्टेम ब्लाइट)।"
+      },
+      "ipm": {
+        "en": "Keep drip emitter 8–10 cm away from main stem collar so crown stays dry; drench Trichoderma + Pseudomonas via drip at 15 & 30 DAS; hang 10 Cue-Lure fruit fly traps/ac.",
+        "hi": "ड्रिप छेद को मुख्य तने से 8–10 सेमी दूर रखें ताकि जड़ की गर्दन गीली न रहे; 15 व 30 दिन पर ट्राइकोडर्मा ड्रिप में चलाएं व 10 फल मक्खी ट्रैप लगाएं।"
+      },
+      "look": {
+        "en": "Sudden wilting from Root-Knot Nematode shows beaded swollen galls along fibrous roots.",
+        "hi": "सूत्रकृमि (निमेटोड) में जड़ उखाड़ने पर माला जैसी गांठें दिखती हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC (Gummy Stem & Blight)",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Amistar Top (Syngenta)",
+            "Godewa Super"
+          ]
+        },
+        {
+          "tech": "Thiophanate Methyl 70% WP (Collar Root Drench 1.5g/L)",
+          "grp": "FRAC 1",
+          "acre": 400,
+          "unit": "g",
+          "water": 250,
+          "brands": [
+            "Roko (Biostadt)"
+          ]
+        }
+      ]
+    }
+  ]
+}

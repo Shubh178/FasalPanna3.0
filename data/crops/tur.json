@@ -1,0 +1,261 @@
+{
+  "id": "tur",
+  "icon": "🟠",
+  "category": "Pulses",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Tur / Arhar",
+    "hi": "अरहर (तूर)"
+  },
+  "mandi": {
+    "modal": 7920,
+    "min": 7450,
+    "max": 8450,
+    "delta": 85,
+    "msp": 8000,
+    "mspSeason": "KMS 2026-27",
+    "yldRange": [
+      6,
+      10
+    ],
+    "comm": "Arhar (Tur/Red Gram)(Whole)"
+  },
+  "weatherTriggers": {
+    "rhMin": 78,
+    "tempMin": 18,
+    "tempMax": 30,
+    "alertCardId": "tur_pod_borer",
+    "msg": {
+      "en": "Cloudy humid spells during bud/flowering trigger Tur Maruca Webworm & Helicoverpa Pod Borer.",
+      "hi": "फूल व फली बनते समय बादल व नमी रहने पर अरहर में मारुका जाला इल्ली व फली छेदक का प्रकोप बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "MH": {
+      "var": "BDN-711, BDN-716, PKV Tara, Vipula, Phule Rajeshwari (Latur/Vidarbha)",
+      "win": "15 Jun – 10 Jul"
+    },
+    "MP": {
+      "var": "TJT-501, JKM-189, Asha (ICPL-87119), Rajiv Lochan",
+      "win": "20 Jun – 10 Jul"
+    },
+    "UP": {
+      "var": "Narendra Arhar-1, Narendra Arhar-2, Bahar, IPA-203",
+      "win": "15 Jun – 15 Jul"
+    },
+    "GJ": {
+      "var": "GT-101, GT-102, Vaishali, BDN-2",
+      "win": "20 Jun – 15 Jul"
+    },
+    "RJ": {
+      "var": "UPAS-120, Pusa-992, ICPL-88039 (Banswara/Udaipur/Kota/Alwar)",
+      "win": "20 Jun – 10 Jul"
+    },
+    "KA": {
+      "var": "TS-3R (Wilt Resistant), GRG-811, BRG-5 (Kalaburagi Belt)",
+      "win": "Jun – Early Jul"
+    }
+  },
+  "info": {
+    "win": "15 Jun – 15 Jul",
+    "seed": 6,
+    "spc": "90–120 × 20–30 cm",
+    "var": "BDN-716, TJT-501, PKV Tara, IPA-203, TS-3R",
+    "yld": {
+      "en": "6–10 Q/ac",
+      "hi": "6–10 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Trichoderma viride 10g/kg [Bioderma] or Carboxin+Thiram 2.5g/kg [Vitavax Power] + Rhizobium + PSB culture",
+      "hi": "उकठा बचाव हेतु ट्राइकोडर्मा 10g/kg या [Vitavax Power] 2.5g/kg + राइजोबियम व PSB कल्चर बीज उपचार"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 40,
+      "bag": 50,
+      "w": {
+        "en": "Basal drill at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Bentonite Sulphur",
+        "hi": "सल्फर 90%"
+      },
+      "kg": 10,
+      "bag": 10,
+      "w": {
+        "en": "Basal in ridge-furrow bed",
+        "hi": "बुवाई पर मेड़-नाली में"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "tur_pod_borer",
+      "kind": "pest",
+      "stg": "95–155 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Buds & Pods",
+        "hi": "कलियां व फलियां"
+      },
+      "phi": "14d",
+      "assetBase": "",
+      "t": {
+        "en": "Pod Borer (Helicoverpa), Maruca Webworm & Pod Fly",
+        "hi": "फली छेदक इल्ली, मारुका जाला कीट व फली मक्खी"
+      },
+      "sym": {
+        "en": "Webbed flower clusters with dark frass (Maruca); clean circular bore holes on pods (Helicoverpa) & tiny pin-sized exit holes with shrivelled grains (Pod Fly). ETL: 1 larva/plant or 5% bored buds.",
+        "hi": "फूलों का जाले में बंधना (मारुका); फलियों पर गोल छेद (हेलिकोवर्पा) व दाने पिचककर बारीक सुई छेद (फली मक्खी)। सीमा: 1 इल्ली/पौधा।"
+      },
+      "ipm": {
+        "en": "Nip terminal shoots at 45–50 DAS to induce branching; install 5 Helilure traps + 15 T-bird perches/ac; spray Azadirachtin 1500ppm at 50% bud initiation.",
+        "hi": "45–50 दिन पर ऊपरी कोंपल तुड़ाई करें; 5 फेरोमोन ट्रैप व 15 पक्षी अड्डे/एकड़ लगाएं तथा कली बनते समय नीम तेल 1500ppm छिड़कें।"
+      },
+      "look": {
+        "en": "Not Plume Moth (spiny green caterpillar scraping pod surface near flower buds).",
+        "hi": "प्लूम मॉथ में कांटेदार छोटी हरी इल्ली फलियों के बाहर चिपकी दिखती है।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)",
+            "Voliam (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Indoxacarb 14.5% SC",
+          "grp": "IRAC 22A",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Avaunt (FMC)",
+            "Fego (UPL)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG",
+          "grp": "IRAC 6",
+          "acre": 90,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Broflanilide 300 g/L SC",
+          "grp": "IRAC 30",
+          "acre": 20,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Exponus (BASF)"
+          ]
+        },
+        {
+          "tech": "Fluxametamide 10% w/w EC",
+          "grp": "IRAC 30",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Gracia (Godrej Agrovet)",
+            "Shinwa (IIL)"
+          ]
+        },
+        {
+          "tech": "Isocycloseram 9.2% w/w DC",
+          "grp": "IRAC 30",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Simodis (Syngenta)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tur_wilt_smd",
+      "kind": "disease",
+      "stg": "35–140 DAS",
+      "organ": "root",
+      "organLbl": {
+        "en": "Taproot & Canopy",
+        "hi": "जड़ व ऊपरी पत्तियां"
+      },
+      "phi": "20d",
+      "assetBase": "",
+      "t": {
+        "en": "Fusarium Wilt & Sterility Mosaic (SMD / Banjhpan)",
+        "hi": "उकठा (विल्ट) व बांझपन मोज़ेक (SMD)"
+      },
+      "sym": {
+        "en": "Gradual yellowing & drying with purple-black band up stem bark/xylem (Wilt); bushy pale-green mosaic plants bearing zero flowers ('Green Plague' spread by microscopic mites).",
+        "hi": "तना चीरने पर काली धारी व पौधा सूखना (उकठा); पौधा झाड़ीदार हल्का हरा रहकर एक भी फूल-फली न लगना (माइट से फैलने वाला बांझपन रोग)।"
+      },
+      "ipm": {
+        "en": "Sow on raised ridge-furrows; destroy off-season volunteer/ratoon Arhar plants on bunds (harbours SMD mites!); intercrop Tur + Sorghum/Soybean (1:2) to cut Wilt.",
+        "hi": "मेड़ पर बुवाई करें; खेत के आसपास पुराने स्वैच्छिक अरहर पौधे उखाड़ें (बांझपन माइट का स्रोत) व ज्वार/सोयाबीन अंतराशस्य अपनाएं।"
+      },
+      "look": {
+        "en": "Not Phytophthora stem blight (water-soaked girdling lesions on stem above soil after waterlogging).",
+        "hi": "फाइटोफ्थोरा झुलसा में जलभराव बाद जमीन के ऊपर तने पर भूरे धंसे घाव बनते हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Fenazaquin 10% EC (Early SMD Mite Vector)",
+          "grp": "IRAC 21A",
+          "acre": 400,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Magister (Corteva)"
+          ]
+        },
+        {
+          "tech": "Propargite 57% EC (SMD Mite Vector)",
+          "grp": "IRAC 12C",
+          "acre": 400,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Omite (UPL)",
+            "Simbaa (PI)"
+          ]
+        },
+        {
+          "tech": "Carbendazim 12% + Mancozeb 63% WP (Wilt Spot Drench 2.5g/L)",
+          "grp": "FRAC 1+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 250,
+          "brands": [
+            "Saaf (UPL)",
+            "Sixer (Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}

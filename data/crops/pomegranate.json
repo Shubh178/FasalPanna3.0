@@ -1,0 +1,221 @@
+{
+  "id": "pomegranate",
+  "icon": "🍎",
+  "category": "Fruits",
+  "season": {
+    "en": "Orchard (Bahar)",
+    "hi": "बागवानी (बहार)"
+  },
+  "name": {
+    "en": "Pomegranate (Anar)",
+    "hi": "अनार"
+  },
+  "mandi": {
+    "modal": 8800,
+    "min": 6400,
+    "max": 12500,
+    "delta": 180,
+    "msp": 0,
+    "mspSeason": "Solapur/Jivana/Bhuj Spot",
+    "yldRange": [
+      45,
+      80
+    ],
+    "comm": "Pomegranate"
+  },
+  "weatherTriggers": {
+    "rhMin": 78,
+    "tempMin": 24,
+    "tempMax": 35,
+    "alertCardId": "anar_telya_wilt",
+    "msg": {
+      "en": "Cloudy humid showers (25–34°C, RH >78%) rapidly spread Pomegranate Bacterial Blight ('Telya').",
+      "hi": "बारिश व उमस भरा मौसम (25–34°C, नमी >78%) अनार में तेल्या रोग (जीवाणु झुलसा) को तेजी से फैलाता है।"
+    }
+  },
+  "stateOverrides": {
+    "MH": {
+      "var": "Bhagwa (Sinduri), Super Bhagwa, Phule Bhagwa Super, Arakta (Solapur Sangola/Nashik/Ahilyanagar/Pune)",
+      "win": "Hast (Sep–Oct) & Ambe (Jan–Feb) Bahar"
+    },
+    "RJ": {
+      "var": "Bhagwa (Sinduri), Super Bhagwa, Jalore Seedless (Barmer Balotra/Jalore Jivana/Jodhpur/Sirohi Arid Belt!)",
+      "win": "Hast / Late Mrig (Aug–Oct Bahar)"
+    },
+    "GJ": {
+      "var": "Bhagwa, Super Bhagwa, Ganesh (Kutch Bhuj/Banaskantha Lakhani/Tharad)",
+      "win": "Aug–Oct Bahar"
+    },
+    "KA": {
+      "var": "Bhagwa, Ruby (Vijayapura/Bagalkot/Koppal/Chitradurga)",
+      "win": "Hast & Ambe Bahar"
+    }
+  },
+  "info": {
+    "win": "Bahar Regulation (Hast Sep–Oct / Ambe Jan–Feb)",
+    "seed": 300,
+    "seedUnit": "plants",
+    "spc": "4.5 × 3.0 m (Drip Pit)",
+    "var": "Bhagwa (Sinduri), Super Bhagwa, Phule Bhagwa Super",
+    "yld": {
+      "en": "45–80 Q/ac (Yr 4+ Orchard)",
+      "hi": "45–80 क्विं./एकड़ (4+ वर्ष बाग)"
+    },
+    "treat": {
+      "en": "Plant 300 disease-free tissue-culture/air-layered saplings/ac in sun-solarised 60×60×60 cm pits enriched with 20 kg FYM + 1 kg Neem Cake + Trichoderma + Paecilomyces (against Root-Knot Nematodes!)",
+      "hi": "300 रोगमुक्त टिश्यू-कल्चर/गूटी पौधे प्रति एकड़ धूप-तपे गड्ढों में नीम खली + ट्राइकोडर्मा + पेसिलोमाइसीज (निमेटोड बचाव!) के साथ लगाएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "SSP/DAP + SOP Bahar Basal",
+        "hi": "DAP/SSP + पोटाश (बहार खाद)"
+      },
+      "kg": 150,
+      "bag": 50,
+      "w": {
+        "en": "Ring application + FYM/Neem Cake at Bahar break",
+        "hi": "बहार छूटने पर पहली सिंचाई पूर्व रिंग में"
+      }
+    },
+    {
+      "n": {
+        "en": "0:52:34 + 0:0:50 + Ca-B Drip",
+        "hi": "0:52:34 + 0:0:50 + कैल्शियम"
+      },
+      "kg": 50,
+      "bag": 25,
+      "w": {
+        "en": "Drip fertigation during fruit size, colour & crack control",
+        "hi": "फल आकार, लाल रंग व फटने से बचाव हेतु ड्रिप से"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "anar_telya_wilt",
+      "kind": "disease",
+      "stg": "Bloom – Harvest",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Fruit Rind, Twigs & Root",
+        "hi": "फल छिलका, टहनी व जड़"
+      },
+      "phi": "14d",
+      "assetBase": "",
+      "t": {
+        "en": "Bacterial Blight ('Telya' / तेल्या) & Ceratocystis Wilt",
+        "hi": "तेल्या रोग (जीवाणु झुलसा), फल धब्बा व उकठा (विल्ट)"
+      },
+      "sym": {
+        "en": "Water-soaked oily translucent spots turning dark brown-black with L- or Y-shaped cracks splitting pomegranates ('Telya')! Yellowing of one branch spreading to whole-tree wilt with pinhole bark beetles & grey-black wood stain.",
+        "hi": "फल व पत्ती पर तेल जैसे धब्बे जो काले पड़कर 'L' या 'Y' आकार में अनार को फाड़ देते हैं ('तेल्या')! एक शाखा से शुरू होकर पूरे पेड़ का सूखना (उकठा)।"
+      },
+      "ipm": {
+        "en": "Take Hast/Ambe Bahar instead of rainy Mrig Bahar in Telya-sick orchards; dip pruning shears in 1% Sodium Hypochlorite between trees; burn fallen Telya fruits & drench Wilt trees (Propiconazole 2ml/L + Chlorpyrifos 2ml/L, 5–8 L/tree).",
+        "hi": "तेल्या ग्रस्त बागों में बारिश वाली मृग बहार की जगह हस्त/अंबे बहार लें; कटाई कैंची हर पेड़ बाद सैनिटाइज करें व उकठा ग्रस्त पेड़ की जड़ों में ड्रेंचिंग करें।"
+      },
+      "look": {
+        "en": "Physiological fruit cracking from erratic irrigation/Boron shortage splits clean rind without black oily bacterial lesions.",
+        "hi": "पानी के उतार-चढ़ाव/बोरॉन कमी से फल सीधा फटता है, उस पर काले तेलीय धब्बे नहीं होते।"
+      },
+      "meds": [
+        {
+          "tech": "Copper Hydroxide 53.8% DF (or COC 50% WP + Bronopol)",
+          "grp": "FRAC M01",
+          "acre": 500,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Kocide 2000 (Corteva)",
+            "Blitox (Tata)"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC (Fungal Spot/Rot)",
+          "grp": "FRAC 11+3",
+          "acre": 250,
+          "unit": "ml",
+          "water": 250,
+          "brands": [
+            "Amistar Top (Syngenta)",
+            "Godewa Super"
+          ]
+        },
+        {
+          "tech": "Propiconazole 25% EC (Wilt Basin Root Drench 2ml/L)",
+          "grp": "FRAC 3",
+          "acre": 500,
+          "unit": "ml",
+          "water": 300,
+          "brands": [
+            "Tilt (Crystal)",
+            "Bumper (Adama)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anar_thrips_borer",
+      "kind": "pest",
+      "stg": "Flush – Fruiting",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Buds & Developing Fruits",
+        "hi": "कली व बढ़ता अनार"
+      },
+      "phi": "10–14d",
+      "assetBase": "",
+      "t": {
+        "en": "Fruit Thrips (Scratch Ring), Anar Butterfly & Nematodes",
+        "hi": "थ्रिप्स (खरोंच निशान), अनार तितली छेदक व निमेटोड"
+      },
+      "sym": {
+        "en": "Corky brown rough scratch rings on tender fruit skin slashing A-grade price (Thrips); round hole on fruit oozing foul pulp from dark caterpillar inside (Deudorix); beaded galls on feeder roots (Nematodes).",
+        "hi": "फल के छिलके पर भूरे खुरदरे छल्ले/खरोंच (थ्रिप्स); अनार में गोल छेद जिससे बदबूदार रस बहता है (अनार तितली इल्ली); जड़ों में माला जैसी गांठें (सूत्रकृमि)।"
+      },
+      "ipm": {
+        "en": "Cover developing fruits at 45d post-set with non-woven white/red crop-protection bags (prevents Butterfly borer, Bird pecking & Sunburn!); hang 12 blue sticky traps/ac & apply Fluensulfone/Velum or Neem cake for nematodes.",
+        "hi": "फल सेट होने के 45 दिन बाद नॉन-वोवन फ्रूट बैग पहनाएं (छेदक, पक्षी व धूप जलन तीनों से बचाव!); 12 नीले ट्रैप लगाएं।"
+      },
+      "look": {
+        "en": "Spray-scorch russeting collects as a drop mark exclusively at bottom crown end of fruit.",
+        "hi": "दवा की तेज मात्रा से होने वाला दाग केवल फल के निचले सिरे पर बूंद के रूप में बनता है।"
+      },
+      "meds": [
+        {
+          "tech": "Spinetoram 11.7% SC (Thrips & Fruit Borer)",
+          "grp": "IRAC 5",
+          "acre": 200,
+          "unit": "ml",
+          "water": 250,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Cyantraniliprole 10.26% OD",
+          "grp": "IRAC 28",
+          "acre": 240,
+          "unit": "ml",
+          "water": 250,
+          "brands": [
+            "Benevia (FMC)"
+          ]
+        },
+        {
+          "tech": "Fluopyram 34.48% SC (Drip Root-Knot Nematode Control)",
+          "grp": "FRAC 7 / Nematicide",
+          "acre": 250,
+          "unit": "ml",
+          "water": 0,
+          "brands": [
+            "Velum Prime (Bayer)"
+          ]
+        }
+      ]
+    }
+  ]
+}

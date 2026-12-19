@@ -1,0 +1,317 @@
+{
+  "id": "cotton",
+  "icon": "☁️",
+  "category": "Cash Crops",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Cotton (Narma)",
+    "hi": "कपास (नरमा)"
+  },
+  "mandi": {
+    "modal": 7980,
+    "min": 7550,
+    "max": 8350,
+    "delta": 90,
+    "msp": 8110,
+    "mspSeason": "KMS 2026-27 (Long/Med)",
+    "yldRange": [
+      8,
+      14
+    ],
+    "comm": "Cotton"
+  },
+  "weatherTriggers": {
+    "rhMin": 72,
+    "tempMin": 24,
+    "tempMax": 36,
+    "alertCardId": "cotton_pbw",
+    "msg": {
+      "en": "Warm humid boll-formation spells accelerate Cotton Pink Bollworm & Whitefly.",
+      "hi": "टिंडे बनते समय गर्म व नमी वाले मौसम में गुलाबी सुंडी व सफेद मक्खी का प्रकोप बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "Rasi RCH-773, RCH-776 BG-II, US-51, Crystal CCH-369 (Ganganagar/Hanumangarh/Bhilwara)",
+      "win": "1 May – 25 May"
+    },
+    "MH": {
+      "var": "Rasi RCH-659 BG-II, Ajeet-155, Kaveri ATM / Jadoo, Mahyco Bouncer MRC-7391, Mallika",
+      "win": "1 Jun – 25 Jun"
+    },
+    "GJ": {
+      "var": "Kaveri ATM, Rasi-659, Ajeet-155, G.Cot Hy-12 BG-II, Solar-76",
+      "win": "25 May – 25 Jun"
+    },
+    "MP": {
+      "var": "Rashi-659, Ajeet-155, Jaadoo BG-II (Khargone/Khandwa Nimar Belt)",
+      "win": "20 May – 20 Jun"
+    },
+    "PB": {
+      "var": "Rasi RCH-773, RCH-776, US-51, PAU Bt-3",
+      "win": "15 Apr – 15 May"
+    },
+    "HR": {
+      "var": "Rasi RCH-773, RCH-776, US-51, Bioseed 6588",
+      "win": "20 Apr – 20 May"
+    },
+    "TG": {
+      "var": "Kaveri Jadoo, Rasi RCH-659, Nuziveedu Bhakti / Mallika, US-7067 BG-II",
+      "win": "Jun"
+    },
+    "AP": {
+      "var": "Kaveri Jadoo, Rasi-659, Nuziveedu Mallika, ATM BG-II",
+      "win": "Jun – Jul"
+    },
+    "KA": {
+      "var": "Rasi RCH-659, Kaveri Jadoo, Ajeet-155 BG-II",
+      "win": "Jun"
+    },
+    "OD": {
+      "var": "Rasi RCH-659, Nuziveedu Mallika, Ajeet-155 (Kalahandi/Rayagada)",
+      "win": "15 Jun – 5 Jul"
+    }
+  },
+  "info": {
+    "win": "May (North) / Jun (Central-West)",
+    "seed": 0.9,
+    "spc": "90–108 × 45–60 cm",
+    "var": "Rasi RCH-659 / RCH-773 BG-II, Kaveri Jadoo / ATM BG-II, Ajeet-155, Nuziveedu Mallika, US-51",
+    "yld": {
+      "en": "8–14 Q/ac",
+      "hi": "8–14 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "2 packets (450g × 2) factory Imidacloprid-treated BG-II seed/ac; dress with Trichoderma 10g/kg against root rot",
+      "hi": "2 पैकेट (450g × 2) उपचारित BG-II बीज/एकड़; जड़ गलन बचाव हेतु ट्राइकोडर्मा 10g/kg मिलाएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP Basal",
+        "hi": "DAP + पोटाश"
+      },
+      "kg": 75,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 25kg MOP at sowing",
+        "hi": "बुवाई पर 50kg DAP + 25kg पोटाश"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (2 Splits) + MgSO4",
+        "hi": "यूरिया + मैग्नीशियम"
+      },
+      "kg": 75,
+      "bag": 45,
+      "w": {
+        "en": "Square & bloom + 1% MgSO4 + 13:0:45 foliar",
+        "hi": "फूल व टिंडे पर + 1% मैग्नीशियम सल्फेट स्प्रे"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "cotton_pbw",
+      "kind": "pest",
+      "stg": "45–130 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Flowers & Bolls",
+        "hi": "फूल व हरे टिंडे"
+      },
+      "phi": "14d",
+      "assetBase": "",
+      "t": {
+        "en": "Pink Bollworm (Gulabi Sundi)",
+        "hi": "गुलाबी सुंडी (पिंक बॉलवर्म)"
+      },
+      "sym": {
+        "en": "Rosette-shaped twisted petals that fail to open & pink larvae feeding inside green bolls causing stained lint & bad opening. ETL: 8 moths/trap over 3 nights or 10% rosette flowers.",
+        "hi": "गुलाब की तरह मुड़े बंद फूल (रोसेट फ्लावर) तथा हरे टिंडों के अंदर बीज खाती गुलाबी सुंडी। सीमा: 8 पतंगे/ट्रैप या 10% मुड़े फूल।"
+      },
+      "ipm": {
+        "en": "Install 5 Pectinolure pheromone traps/ac at 45 DAS; pluck & destroy rosette flowers; terminate crop timely by Nov–Dec (avoid ratoon extension!).",
+        "hi": "45 दिन पर 5 फेरोमोन ट्रैप/एकड़ लगाएं; मुड़े रोसेट फूल तोड़कर नष्ट करें व दिसंबर बाद फरदड़ (रटून) कपास न रखें।"
+      },
+      "look": {
+        "en": "Not American Bollworm (large circular outer hole on boll with green/brown larva half outside).",
+        "hi": "अमेरिकन सुंडी में टिंडे पर बाहर से बड़ा गोल छेद दिखता है।"
+      },
+      "meds": [
+        {
+          "tech": "Emamectin Benzoate 5% SG",
+          "grp": "IRAC 6",
+          "acre": 100,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Profenofos 50% EC",
+          "grp": "IRAC 1B",
+          "acre": 400,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Curacron (Syngenta)",
+            "Carina (PI)"
+          ]
+        },
+        {
+          "tech": "Spinetoram 11.7% SC",
+          "grp": "IRAC 5",
+          "acre": 170,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cotton_sucking",
+      "kind": "pest",
+      "stg": "25–105 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaf Underside",
+        "hi": "पत्ती निचली सतह"
+      },
+      "phi": "15–21d",
+      "assetBase": "",
+      "t": {
+        "en": "Whitefly, Jassids & Thrips Complex",
+        "hi": "सफेद मक्खी, हरा तेला व थ्रिप्स"
+      },
+      "sym": {
+        "en": "Downward curling reddened leaf edges (hopperburn), sticky black sooty mould on lower canopy & whitefly swarms (spreads Leaf Curl Virus in North). ETL: 6 whiteflies or 2 jassids/leaf.",
+        "hi": "पत्तियों के किनारे लाल होकर नीचे मुड़ना, चिपचिपा कालापन और हिलाने पर सफेद मक्खी उड़ना। सीमा: 6 सफेद मक्खी या 2 तेला/पत्ती।"
+      },
+      "ipm": {
+        "en": "Avoid early synthetic pyrethroids or acephate tank-mixes (causes severe whitefly flare-up!); set 12 yellow sticky traps/ac & start with Neem 1500ppm.",
+        "hi": "शुरुआत में तेज सिंथेटिक पाइरेथ्रॉइड स्प्रे न करें (सफेद मक्खी भड़कती है); 12 पीले ट्रैप लगाएं व नीम तेल 1500ppm छिड़कें।"
+      },
+      "look": {
+        "en": "Not Magnesium deficiency (reddening of older leaves with green veins, no live insects underneath).",
+        "hi": "मैग्नीशियम कमी में पुरानी पत्तियां लाल होती हैं पर नसें हरी रहती हैं व नीचे कीट नहीं होते।"
+      },
+      "meds": [
+        {
+          "tech": "Flonicamid 50% WG",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Ulala (UPL)",
+            "Panama"
+          ]
+        },
+        {
+          "tech": "Diafenthiuron 50% WP",
+          "grp": "IRAC 12A",
+          "acre": 240,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Polo (Syngenta)",
+            "Pegasus"
+          ]
+        },
+        {
+          "tech": "Afidopyropen 50 g/L DC (Whitefly/Jassid)",
+          "grp": "IRAC 9D",
+          "acre": 400,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Sefina (BASF)"
+          ]
+        },
+        {
+          "tech": "Isocycloseram 9.2% w/w DC (Thrips/Jassids/Bollworm)",
+          "grp": "IRAC 30",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Simodis (Syngenta) — 80ml Jassid / 240ml Thrips"
+          ]
+        },
+        {
+          "tech": "Pyriproxyfen 10% + Bifenthrin 10% EC (Whitefly Nymphs)",
+          "grp": "IRAC 7C+3A",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Lano / Polo Mix Alt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cotton_parawilt_blight",
+      "kind": "disease",
+      "stg": "55–115 DAS",
+      "organ": "root",
+      "organLbl": {
+        "en": "Root & Bolls",
+        "hi": "जड़ व टिंडे"
+      },
+      "phi": "20d",
+      "assetBase": "",
+      "t": {
+        "en": "Root Rot, Sudden Parawilt & Angular Boll Blight",
+        "hi": "जड़ गलन, पैराविल्ट व जीवाणु झुलसा"
+      },
+      "sym": {
+        "en": "Sudden drooping of heavy boll-bearing plants when bright sun follows rain/irrigation (Parawilt); shredded bark root rot; angular dark vein spots & black boll rot.",
+        "hi": "तेज बारिश/सिंचाई के तुरंत बाद धूप निकलने पर टिंडों से लदे पौधे अचानक मुरझाना (पैराविल्ट); छाल रेशेदार होकर जड़ गलन व टिंडा सड़न।"
+      },
+      "ipm": {
+        "en": "Drain standing rainwater immediately! For physiological Parawilt, drench root zone within 24h using 1.5% KNO3 (13:0:45) or Cobalt Chloride (10mg/L) solution.",
+        "hi": "खेत से वर्षा जल तुरंत निकालें! पैराविल्ट दिखने के 24 घंटे के भीतर जड़ों में 1.5% KNO3 (13:0:45) घोल की ड्रेंचिंग पौधों को बचाती है।"
+      },
+      "look": {
+        "en": "Parawilt roots remain intact white inside (unlike fungal Root Rot where bark shreds & rots).",
+        "hi": "पैराविल्ट में जड़ स्वस्थ सफेद रहती है, जबकि जड़ गलन में छाल सड़कर अलग हो जाती है।"
+      },
+      "meds": [
+        {
+          "tech": "Carbendazim 50% WP (Root Rot Drench 2g/L)",
+          "grp": "FRAC 1",
+          "acre": 400,
+          "unit": "g",
+          "water": 250,
+          "brands": [
+            "Bavistin (Crystal)",
+            "Dhanustin (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Copper Oxychloride 50% WP (Angular Blight / Boll Rot)",
+          "grp": "FRAC M01",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Blitox (Tata)",
+            "Blue Copper (Crystal)"
+          ]
+        }
+      ]
+    }
+  ]
+}

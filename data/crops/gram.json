@@ -1,0 +1,220 @@
+{
+  "id": "gram",
+  "icon": "🟡",
+  "category": "Pulses",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Gram",
+    "hi": "चना"
+  },
+  "mandi": {
+    "modal": 7460,
+    "min": 7180,
+    "max": 7680,
+    "delta": 65,
+    "msp": 5958,
+    "mspSeason": "RMS 2027-28",
+    "yldRange": [
+      6,
+      10
+    ],
+    "comm": "Bengal Gram(Gram)(Whole)"
+  },
+  "weatherTriggers": {
+    "rhMin": 78,
+    "tempMin": 12,
+    "tempMax": 26,
+    "alertCardId": "gram_pod_borer",
+    "msg": {
+      "en": "Cloudy winter spells trigger Gram Pod Borer moth emergence at bloom.",
+      "hi": "बादल छाए रहने पर फूल अवस्था में चना फली छेदक (इल्ली) का प्रकोप बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "GNG-1581, GNG-2171, CSJ-515",
+      "win": "15 Oct – 15 Nov"
+    },
+    "MP": {
+      "var": "JG-14, RVG-202, RVG-203, JAKI-9218",
+      "win": "20 Oct – 15 Nov"
+    },
+    "MH": {
+      "var": "Digvijay, Vijay, Phule Vikram, JAKI-9218",
+      "win": "15 Oct – 15 Nov"
+    },
+    "UP": {
+      "var": "Pusa-362, KWR-108, RVG-202",
+      "win": "20 Oct – 15 Nov"
+    },
+    "GJ": {
+      "var": "GG-5, GJG-3, GJG-6 (JAU)",
+      "win": "20 Oct – 15 Nov"
+    }
+  },
+  "info": {
+    "win": "15 Oct – 15 Nov",
+    "seed": 28,
+    "spc": "30 × 10 cm",
+    "var": "GNG-1581, GNG-2171, CSJ-515",
+    "yld": {
+      "en": "6–10 Q/ac",
+      "hi": "6–10 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Carboxin+Thiram 2.5g/kg [Vitavax Power] or Trichoderma 10g/kg [Bioderma] + Rhizobium",
+      "hi": "कार्बोक्सिन+थायरम 2.5g/kg [Vitavax Power] या ट्राइकोडर्मा 10g/kg + राइजोबियम"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 35,
+      "bag": 50,
+      "w": {
+        "en": "Basal drill at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Gypsum / S",
+        "hi": "जिप्सम"
+      },
+      "kg": 80,
+      "bag": 50,
+      "w": {
+        "en": "Pre-sowing basal",
+        "hi": "बुवाई पूर्व"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "gram_wilt",
+      "kind": "disease",
+      "stg": "15–85 DAS",
+      "organ": "root",
+      "organLbl": {
+        "en": "Taproot",
+        "hi": "मुख्य जड़"
+      },
+      "phi": "Seed/Soil",
+      "assetBase": "gram-wilt",
+      "t": {
+        "en": "Fusarium Wilt & Root Rot",
+        "hi": "उकठा (विल्ट) व जड़ सड़न"
+      },
+      "sym": {
+        "en": "Sudden patchy drooping & drying; split taproot shows dark brown-black internal xylem streak. ETL: Rogue & spot-drench initial patch.",
+        "hi": "टुकड़ों में पौधों का अचानक सूखना; जड़ चीरने पर अंदर काली-भूरी धारी। शुरुआती पैच पर तुरंत ड्रेंचिंग करें।"
+      },
+      "ipm": {
+        "en": "May deep ploughing; avoid hot Oct sowing (>25°C); mix 2 kg Trichoderma in 100 kg moist FYM along furrows.",
+        "hi": "मई की गहरी जुताई; >25°C में अगेती बुवाई से बचें; 2 किग्रा ट्राइकोडर्मा गोबर खाद में दें।"
+      },
+      "look": {
+        "en": "Not Collar Rot (white mycelium at soil line) or Termites (chewed root bark).",
+        "hi": "कॉलर रॉट (सफेद फफूंद) या दीमक (कटी जड़) से अलग।"
+      },
+      "meds": [
+        {
+          "tech": "Carbendazim 12% + Mancozeb 63% WP",
+          "grp": "FRAC 1+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Saaf (UPL)",
+            "Sixer (Dhanuka)",
+            "Companion (Indofil)"
+          ]
+        },
+        {
+          "tech": "Trichoderma viride 1.5% WP (FYM mix)",
+          "grp": "Bio-IPM",
+          "acre": 2000,
+          "unit": "g",
+          "water": 0,
+          "brands": [
+            "Bioderma (IPL)",
+            "Eco-Fit",
+            "Nisarga"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram_pod_borer",
+      "kind": "pest",
+      "stg": "50–95 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Green Pods",
+        "hi": "हरी फलियां"
+      },
+      "phi": "11–14d",
+      "assetBase": "gram-pod-borer",
+      "t": {
+        "en": "Gram Pod Borer (Helicoverpa)",
+        "hi": "चना फली छेदक (इल्ली)"
+      },
+      "sym": {
+        "en": "Clean round bore holes on pods with larva head inside & hollowed seeds. ETL: 1–2 larvae/m row or 5 moths/trap.",
+        "hi": "हरी फलियों में गोल छेद व खोखले दाने। स्प्रे सीमा (ETL): 1–2 इल्ली/मीटर या 5 पतंगे/ट्रैप।"
+      },
+      "ipm": {
+        "en": "Nipping at 35 DAS; 20 T-bird perches + 5 Helilure traps/ac; spray Azadirachtin 1500ppm (Nimbecidine) or HaNPV at bloom.",
+        "hi": "35 दिन पर कोंपल तुड़ाई; 20 पक्षी अड्डे + 5 फेरोमोन ट्रैप; फूल पर नीम तेल 1500ppm या HaNPV।"
+      },
+      "look": {
+        "en": "Not Spodoptera (ragged leaf chewing without clean circular pod holes).",
+        "hi": "स्पॉडोप्टेरा (केवल पत्ती कटाव, गोल फली छेद नहीं) से अलग।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 50,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Voliam (Syngenta)",
+            "Cover (Dhanuka)",
+            "Shenzi (UPL)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG",
+          "grp": "IRAC 6",
+          "acre": 90,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)",
+            "Xplode (IIL)"
+          ]
+        },
+        {
+          "tech": "Indoxacarb 14.5% SC",
+          "grp": "IRAC 22A",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Avaunt (FMC)",
+            "Fego (UPL)"
+          ]
+        }
+      ]
+    }
+  ]
+}

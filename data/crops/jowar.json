@@ -1,0 +1,200 @@
+{
+  "id": "jowar",
+  "icon": "🌾",
+  "category": "Cereals",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Jowar (Sorghum)",
+    "hi": "ज्वार"
+  },
+  "mandi": {
+    "modal": 3520,
+    "min": 3250,
+    "max": 3950,
+    "delta": 40,
+    "msp": 3699,
+    "mspSeason": "KMS 2026-27 (Hybrid)",
+    "yldRange": [
+      8,
+      14
+    ],
+    "comm": "Jowar(Sorghum)"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 22,
+    "tempMax": 32,
+    "alertCardId": "jowar_grain_mold",
+    "msg": {
+      "en": "Late monsoon rain at earhead maturity triggers Jowar Grain Mold.",
+      "hi": "भुट्टा पकते समय बारिश होने पर ज्वार दाना फफूंद (ग्रेन मोल्ड) का जोखिम।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "CSV-23, CSV-27, Pratap Jowar-1430, CSH-25 (Ajmer/Bhilwara/Pali/Tonk)",
+      "win": "25 Jun – 15 Jul"
+    },
+    "MH": {
+      "var": "Phule Vasudha, Phule Revati (Rabi Maldandi), CSH-25, CSV-27",
+      "win": "Jun–Jul & Sep–Oct (Rabi)"
+    },
+    "MP": {
+      "var": "RVJ-1862, CSH-25, CSV-20",
+      "win": "20 Jun – 10 Jul"
+    },
+    "KA": {
+      "var": "M-35-1 (Maldandi), CSV-29R, CSH-16",
+      "win": "Jun–Jul & Sep–Oct"
+    }
+  },
+  "info": {
+    "win": "20 Jun – 15 Jul (or Sep–Oct Rabi)",
+    "seed": 4,
+    "spc": "45 × 12–15 cm",
+    "var": "CSV-27, Pratap Jowar-1430, CSH-25, Phule Vasudha",
+    "yld": {
+      "en": "8–14 Q/ac",
+      "hi": "8–14 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Imidacloprid 70% WS 5g/kg [Gaucho] (crucial for Shoot Fly) + Thiram/Carbendazim 2g/kg",
+      "hi": "तना मक्खी बचाव हेतु इमिडाक्लोप्रिड 70% WS 5g/kg [Gaucho] + थायरम/कार्बेंडाजिम 2g/kg बीज उपचार"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP Basal",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 35,
+      "bag": 50,
+      "w": {
+        "en": "Basal drill at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea Top-Dress",
+        "hi": "यूरिया"
+      },
+      "kg": 40,
+      "bag": 45,
+      "w": {
+        "en": "At 25–30 DAS in moist soil",
+        "hi": "25–30 दिन नमी रहने पर"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "jowar_shootfly",
+      "kind": "pest",
+      "stg": "7–45 DAS",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Central Whorl",
+        "hi": "मध्य गोभ"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Shoot Fly & Spotted Stem Borer",
+        "hi": "तना मक्खी व तना छेदक"
+      },
+      "sym": {
+        "en": "Central shoot wilts into foul-smelling 'dead-heart' (<28 DAS Shoot Fly); shot-hole rows across unfolded leaves (>30 DAS Stem Borer). ETL: 10% dead-hearts.",
+        "hi": "शुरुआती 28 दिन में बीच की कोंपल सूखना (तना मक्खी) व बाद में पत्तियों पर सीधी कतार में बारीक छेद (तना छेदक)। सीमा: 10% पौधे।"
+      },
+      "ipm": {
+        "en": "Sow immediately with monsoon onset (late July crops suffer heavy Shoot Fly); use 10% higher seed rate & uproot dead-heart seedlings at thinning.",
+        "hi": "मानसून आते ही समय पर बुवाई करें; थिनिंग (विरलीकरण) के समय सूखी गोभ वाले पौधे उखाड़कर नष्ट करें।"
+      },
+      "look": {
+        "en": "Not HCN prussic toxicity warning (never graze drought-stressed young Jowar <45 DAS to cattle!).",
+        "hi": "पशु सावधानी: 45 दिन से छोटी या सूखाग्रस्त ज्वार पशुओं को कभी न चराएं (HCN जहर खतरा)!"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC (Whorl Spray)",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL (Seedling Shoot Fly)",
+          "grp": "IRAC 4A",
+          "acre": 60,
+          "unit": "ml",
+          "water": 160,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jowar_grain_mold",
+      "kind": "disease",
+      "stg": "55–95 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Earhead & Leaves",
+        "hi": "भुट्टा व पत्ती"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Grain Mold & Anthracnose Leaf Blight",
+        "hi": "दाना फफूंद (ग्रेन मोल्ड) व पत्ती झुलसा"
+      },
+      "sym": {
+        "en": "Pink, black or white fungal coating on maturing grains during September rains; reddish-purple elongated leaf spots with black dots.",
+        "hi": "पकते भुट्टे पर बारिश से गुलाबी-काली फफूंद जमना तथा पत्तियों पर लाल-बैंगनी धब्बे।"
+      },
+      "ipm": {
+        "en": "Harvest physiological-mature earheads promptly at 20% grain moisture and sun-dry on tarpaulin; rotate with pulses.",
+        "hi": "दाना पकते ही धूप वाले दिन कटाई कर तिरपाल पर सुखाएं; दलहन के साथ फसल चक्र अपनाएं।"
+      },
+      "look": {
+        "en": "Not Smut (individual grains converted into grey-black powder sacs).",
+        "hi": "कंडुआ (स्मट) में दाने राख जैसी काली थैली में बदल जाते हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Mancozeb 75% WP",
+          "grp": "FRAC M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45"
+          ]
+        },
+        {
+          "tech": "Propiconazole 25% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tilt (Crystal)",
+            "Bumper (Adama)"
+          ]
+        }
+      ]
+    }
+  ]
+}

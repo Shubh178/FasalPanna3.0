@@ -1,0 +1,250 @@
+{
+  "code": "WB",
+  "name": {
+    "en": "West Bengal",
+    "hi": "पश्चिम बंगाल"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Bengal",
+      "hi": "संपूर्ण बंगाल"
+    },
+    {
+      "id": "gang",
+      "en": "🥔 Gangetic Rice-Potato",
+      "hi": "🥔 गांगेय धान-आलू"
+    },
+    {
+      "id": "north",
+      "en": "🌧️ North Bengal / Terai",
+      "hi": "🌧️ उत्तर बंगाल / तराई"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.3333,
+      "en": "WB Bigha (3=1Ac)",
+      "hi": "बीघा (बंगाल 3=1Ac)"
+    },
+    {
+      "val": 0.01667,
+      "en": "Katha (WB)",
+      "hi": "कट्ठा"
+    },
+    {
+      "val": 0.01,
+      "en": "Satak / Decimal",
+      "hi": "शतक / डिसमिल"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "WB_GANG": {
+      "n": "WB-3/4 New & Old Alluvial Plains",
+      "r": "1350–1600 mm",
+      "soil": "Deep Gangetic Alluvial",
+      "sau": "BCKV Mohanpur / Burdwan-Hooghly Belt",
+      "c": [
+        "paddy",
+        "potato",
+        "mustard",
+        "brinjal",
+        "cauliflower",
+        "tomato",
+        "okra",
+        "cucurbits",
+        "mango",
+        "sesame"
+      ],
+      "monthlyRainMm": [
+        12,
+        20,
+        28,
+        52,
+        118,
+        255,
+        335,
+        310,
+        255,
+        112,
+        18,
+        6
+      ],
+      "rabi": {
+        "en": "Hooghly-Bardhaman Potato, Boro Paddy & Mustard Bowl: high alert for Potato Late Blight in Dec–Jan fog & Boro Paddy BPH/Stem Borer.",
+        "hi": "हुगली-बर्दवान आलू, बोरो धान व सरसों क्षेत्र: दिसंबर-जनवरी कोहरे में आलू झुलसा (लेट ब्लाइट) से विशेष बचाव करें।"
+      },
+      "kharif": {
+        "en": "Aman Paddy & Round-the-Year Vegetable belt: scout Paddy Sheath Blight/Blast & Brinjal Shoot-Fruit Borer.",
+        "hi": "अमन धान व सब्जी क्षेत्र: धान में शीथ ब्लाइट/झोंका व बैंगन में तना-फल छेदक ट्रैप लगाएं।"
+      },
+      "tip": {
+        "en": "Summer Sesame (Til) after Potato harvest gives fast 80-day cash returns on residual P & K.",
+        "hi": "आलू खुदाई बाद जायद तिल (Sesame) की बुवाई बची हुई खाद में 80 दिन में अतिरिक्त आय देती है।"
+      }
+    },
+    "WB_NORTH": {
+      "n": "WB-2 Terai & Teesta Alluvial",
+      "r": "2200–3000 mm",
+      "soil": "Acidic Sandy-Loam",
+      "sau": "UBKV Pundibari / Cooch Behar-Malda Belt",
+      "c": [
+        "paddy",
+        "maize",
+        "potato",
+        "mustard",
+        "tomato",
+        "cauliflower",
+        "chilli",
+        "banana",
+        "mango"
+      ],
+      "monthlyRainMm": [
+        10,
+        16,
+        35,
+        110,
+        285,
+        560,
+        690,
+        520,
+        410,
+        135,
+        14,
+        6
+      ],
+      "rabi": {
+        "en": "North Bengal Potato, Rabi Maize & Vegetable belt: apply Borax + Dolomite lime in acidic Terai soils to prevent hollow curds.",
+        "hi": "उत्तर बंगाल आलू, मक्का व गोभी क्षेत्र: अम्लीय मिट्टी में बोरेक्स व चूना सुधारक दें तथा झुलसा रोग की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Heavy-rain Aman Paddy & Malda Mango belt: maintain raised vegetable beds & drainage channels.",
+        "hi": "अधिक वर्षा अमन धान व मालदा आम क्षेत्र: सब्जियों के लिए ऊंची मेड़ व जल निकासी रखें।"
+      },
+      "tip": {
+        "en": "Boron & Molybdenum foliar spray prevents Whiptail & Browning in Terai Cauliflower.",
+        "hi": "तराई गोभी में बोरॉन व मॉलिब्डेनम स्प्रे फूल को सफेद व ठोस रखता है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Purba Bardhaman",
+      "hi": "पूर्व बर्दवान",
+      "z": "WB_GANG",
+      "b": "gang",
+      "lat": 23.2324,
+      "lon": 87.8615
+    },
+    {
+      "en": "Hooghly",
+      "hi": "हुगली",
+      "z": "WB_GANG",
+      "b": "gang",
+      "lat": 22.9088,
+      "lon": 88.3967
+    },
+    {
+      "en": "Nadia",
+      "hi": "नदिया",
+      "z": "WB_GANG",
+      "b": "gang",
+      "lat": 23.471,
+      "lon": 88.5565
+    },
+    {
+      "en": "Murshidabad",
+      "hi": "मुर्शिदाबाद",
+      "z": "WB_GANG",
+      "b": "gang",
+      "lat": 24.1759,
+      "lon": 88.2802
+    },
+    {
+      "en": "Paschim Medinipur",
+      "hi": "पश्चिम मेदिनीपुर",
+      "z": "WB_GANG",
+      "b": "gang",
+      "lat": 22.4257,
+      "lon": 87.3199
+    },
+    {
+      "en": "Bankura",
+      "hi": "बांकुड़ा",
+      "z": "WB_GANG",
+      "b": "gang",
+      "lat": 23.2324,
+      "lon": 87.0715
+    },
+    {
+      "en": "North 24 Parganas",
+      "hi": "उत्तर 24 परगना",
+      "z": "WB_GANG",
+      "b": "gang",
+      "lat": 22.722,
+      "lon": 88.48
+    },
+    {
+      "en": "Malda",
+      "hi": "मालदा",
+      "z": "WB_NORTH",
+      "b": "north",
+      "lat": 25.0108,
+      "lon": 88.1411
+    },
+    {
+      "en": "Uttar Dinajpur",
+      "hi": "उत्तर दिनाजपुर",
+      "z": "WB_NORTH",
+      "b": "north",
+      "lat": 25.6185,
+      "lon": 88.1256
+    },
+    {
+      "en": "Cooch Behar",
+      "hi": "कूचबिहार",
+      "z": "WB_NORTH",
+      "b": "north",
+      "lat": 26.3452,
+      "lon": 89.4482
+    }
+  ],
+  "apmc": {
+    "Hooghly": {
+      "en": "Tarakeswar / Champadanga Potato Mandi",
+      "hi": "तारकेश्वर आलू मंडी",
+      "off": {
+        "potato": 220,
+        "paddy": 60,
+        "brinjal": 110
+      }
+    },
+    "Purba Bardhaman": {
+      "en": "Burdwan / Kalna Rice-Potato Mandi",
+      "hi": "बर्दवान धान-आलू मंडी",
+      "off": {
+        "paddy": 95,
+        "potato": 180,
+        "mustard": 85
+      }
+    },
+    "Malda": {
+      "en": "Malda / Samsi Mango-Maize Mandi",
+      "hi": "मालदा आम-मक्का मंडी",
+      "off": {
+        "mango": 360,
+        "maize": 110
+      }
+    }
+  }
+}

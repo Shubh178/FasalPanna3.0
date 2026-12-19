@@ -1,0 +1,163 @@
+{
+  "code": "KL",
+  "name": {
+    "en": "Kerala",
+    "hi": "केरल"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Kerala",
+      "hi": "संपूर्ण केरल"
+    },
+    {
+      "id": "low",
+      "en": "🍌 Palakkad-Kuttanad Rice-Banana",
+      "hi": "🍌 पलक्कड़-कुट्टनाड धान-केला"
+    },
+    {
+      "id": "high",
+      "en": "🌿 Wayanad-Idukki Spice-Horti",
+      "hi": "🌿 वायनाड-इडुक्की मसाला बेल्ट"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.01,
+      "en": "Cent (100=1Ac)",
+      "hi": "सेंट (100=1 एकड़)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "KL_HUMID": {
+      "n": "KL Humid Tropical & High-Range",
+      "r": "2600–3100 mm",
+      "soil": "Lateritic & Kuttanad Acid-Sulphate Clay",
+      "sau": "KAU Thrissur / IISR Kozhikode Belt",
+      "c": [
+        "banana",
+        "paddy",
+        "turmeric",
+        "okra",
+        "cucurbits",
+        "brinjal",
+        "chilli",
+        "mango",
+        "sesame"
+      ],
+      "monthlyRainMm": [
+        12,
+        16,
+        32,
+        110,
+        235,
+        645,
+        680,
+        415,
+        255,
+        295,
+        155,
+        35
+      ],
+      "rabi": {
+        "en": "Punja Paddy (Kuttanad/Palakkad), Nendran Banana & Summer Gourds/Okra: monitor Banana Pseudostem Weevil, Sigatoka & Paddy BPH.",
+        "hi": "पुंजा धान, नेंद्रन केला व बेलदार सब्जियां: केले में तना घुन व सिगाटोका धब्बा तथा धान में BPH जांचें।"
+      },
+      "kharif": {
+        "en": "Heavy SW-Monsoon Virippu Paddy & Wayanad/Idukki Alleppey-Pratibha Turmeric: raised beds + Trichoderma/Ridomil drench vital against Rhizome Rot!",
+        "hi": "भारी मानसून धान, नेंद्रन केला व हल्दी: हल्दी कंद सड़न व केले की एरविनिया सड़न रोकने हेतु जल निकासी व ड्रेंचिंग अनिवार्य।"
+      },
+      "tip": {
+        "en": "Dolomite lime application neutralises lateritic & Kuttanad soil acidity and boosts Nendran Banana potash uptake.",
+        "hi": "लेटेराइट अम्लीय मिट्टी में डोलोमाइट चूना देने से नेंद्रन केले में पोटाश का पूरा लाभ मिलता है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Palakkad",
+      "hi": "पलक्कड़",
+      "z": "KL_HUMID",
+      "b": "low",
+      "lat": 10.7867,
+      "lon": 76.6548
+    },
+    {
+      "en": "Thrissur",
+      "hi": "त्रिशूर",
+      "z": "KL_HUMID",
+      "b": "low",
+      "lat": 10.5276,
+      "lon": 76.2144
+    },
+    {
+      "en": "Alappuzha (Kuttanad)",
+      "hi": "अलप्पुझा (कुट्टनाड)",
+      "z": "KL_HUMID",
+      "b": "low",
+      "lat": 9.4981,
+      "lon": 76.3388
+    },
+    {
+      "en": "Ernakulam",
+      "hi": "एर्नाकुलम",
+      "z": "KL_HUMID",
+      "b": "low",
+      "lat": 9.9816,
+      "lon": 76.2999
+    },
+    {
+      "en": "Wayanad",
+      "hi": "वायनाड",
+      "z": "KL_HUMID",
+      "b": "high",
+      "lat": 11.6854,
+      "lon": 76.132
+    },
+    {
+      "en": "Idukki",
+      "hi": "इडुक्की",
+      "z": "KL_HUMID",
+      "b": "high",
+      "lat": 9.9189,
+      "lon": 77.1025
+    },
+    {
+      "en": "Kozhikode",
+      "hi": "कोझिकोड",
+      "z": "KL_HUMID",
+      "b": "high",
+      "lat": 11.2588,
+      "lon": 75.7804
+    }
+  ],
+  "apmc": {
+    "Palakkad": {
+      "en": "Palakkad Paddy-Nendran Market",
+      "hi": "पलक्कड़ धान-केला मंडी",
+      "off": {
+        "banana": 1450,
+        "paddy": 120,
+        "mango": 280
+      }
+    },
+    "Wayanad": {
+      "en": "Kalpetta / Wayanad Spice-Banana Hub",
+      "hi": "वायनाड मसाला-केला मंडी",
+      "off": {
+        "turmeric": 580,
+        "banana": 1380
+      }
+    }
+  }
+}

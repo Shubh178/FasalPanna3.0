@@ -1,0 +1,226 @@
+{
+  "id": "pea",
+  "icon": "🫛",
+  "category": "Vegetables",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Green Pea (Matar)",
+    "hi": "हरी मटर"
+  },
+  "mandi": {
+    "modal": 3450,
+    "min": 2400,
+    "max": 4800,
+    "delta": 125,
+    "msp": 0,
+    "mspSeason": "Green Pod Spot",
+    "yldRange": [
+      35,
+      55
+    ],
+    "comm": "Peas Wet / Green Pea"
+  },
+  "weatherTriggers": {
+    "rhMin": 78,
+    "tempMin": 10,
+    "tempMax": 24,
+    "alertCardId": "pea_powdery_wilt",
+    "msg": {
+      "en": "Warm daytime + cool dewy Jan–Feb nights trigger Pea Powdery Mildew on pods.",
+      "hi": "दिन में हल्की गर्माहट व रात की ओस से मटर की पत्तियों व फलियों पर छाछ्या (पाउडरी मिल्ड्यू) तेजी से फैलता है।"
+    }
+  },
+  "stateOverrides": {
+    "UP": {
+      "var": "Kashi Nandini, Kashi Udai (IIVR Early), Azad P-3 (AP-3), GS-10 (Jalaun/Varanasi/Mirzapur)",
+      "win": "10 Oct – 20 Nov"
+    },
+    "PB": {
+      "var": "Punjab-89 (PB-89 Sweet 9–10 grain pod!), Matar Ageta-7, AP-3 (Amritsar/Hoshiarpur)",
+      "win": "10 Oct – 20 Nov"
+    },
+    "MP": {
+      "var": "PSM-3, AP-3, PB-89, Arkel (Jabalpur/Patan/Ratlam Hub)",
+      "win": "15 Oct – 15 Nov"
+    },
+    "RJ": {
+      "var": "Arkel, PB-89, AP-3, GS-10 (Jaipur Bassi/Chomu/Sikar/Kota/Bundi)",
+      "win": "15 Oct – 15 Nov"
+    },
+    "UK": {
+      "var": "VL Ageti Matar-7, PB-89, Azad P-1",
+      "win": "Oct–Nov & Hill Summer"
+    }
+  },
+  "info": {
+    "win": "10 Oct – 20 Nov",
+    "seed": 36,
+    "spc": "30 × 8–10 cm",
+    "var": "PB-89 (Punjab-89), AP-3, Kashi Nandini, GS-10, Arkel",
+    "yld": {
+      "en": "35–55 Q Green Pods/ac",
+      "hi": "35–55 क्विं. हरी फली/एकड़"
+    },
+    "treat": {
+      "en": "Coat 36 kg seed with Carboxin+Thiram 2.5g/kg [Vitavax Power] + Imidacloprid 600 FS 3ml/kg [Gaucho] (stops Oct Stem Fly!) + Rhizobium",
+      "hi": "अगेती तना मक्खी व उकठा रोकने हेतु [Vitavax Power] 2.5g/kg + [Gaucho] 3ml/kg + राइजोबियम से बीज उपचार करें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP Basal",
+        "hi": "DAP + पोटाश"
+      },
+      "kg": 60,
+      "bag": 50,
+      "w": {
+        "en": "40kg DAP + 20kg MOP drill at sowing",
+        "hi": "बुवाई पर 40kg DAP + 20kg पोटाश"
+      }
+    },
+    {
+      "n": {
+        "en": "Bentonite S + 13:0:45",
+        "hi": "सल्फर + 13:0:45 स्प्रे"
+      },
+      "kg": 10,
+      "bag": 10,
+      "w": {
+        "en": "8kg S basal + 1% 13:0:45 spray at pod fill for sweet bold grains",
+        "hi": "बुवाई पर सल्फर + फली भराव पर 1% 13:0:45 स्प्रे"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "pea_powdery_wilt",
+      "kind": "disease",
+      "stg": "20–80 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Leaves & Green Pods",
+        "hi": "पत्ती, जड़ व हरी फली"
+      },
+      "phi": "7–10d",
+      "assetBase": "",
+      "t": {
+        "en": "Powdery Mildew (Chhachhiya) & Early Wilt/Root Rot",
+        "hi": "छाछ्या (पाउडरी मिल्ड्यू) व अगेती उकठा/जड़ गलन"
+      },
+      "sym": {
+        "en": "White chalky flour coating leaves, tendrils & pods leaving bitter brown blemishes on pods; patchy seedling drying in warm October sowing (Fusarium Wilt/Root Rot).",
+        "hi": "पत्तियों व हरी फलियों पर सफेद आटे जैसा पाउडर जमना जिससे फली का बाजार भाव गिरता है; अक्टूबर अगेती बुवाई में पौधे पीले पड़कर सूखना।"
+      },
+      "ipm": {
+        "en": "Sow in good pre-sowing palewa moisture & delay 1st irrigation to 25–30 DAS (flooding young 10-day peas triggers massive root rot!); sprinkler-irrigation washes powdery spores.",
+        "hi": "अच्छी पलेवा नमी में बोएं व पहली सिंचाई 25–30 दिन पर हल्की करें (10–12 दिन की मटर में पानी भरने से जड़ गलन तुरंत फैलती है)।"
+      },
+      "look": {
+        "en": "Rust shows raised orange-brown pustules, whereas Powdery Mildew wipes off like white talcum.",
+        "hi": "रतुआ में नारंगी-भूरे दाने उभरते हैं, जबकि छाछ्या सफेद पाउडर जैसा होता है।"
+      },
+      "meds": [
+        {
+          "tech": "Azoxystrobin 11% + Tebuconazole 18.3% SC",
+          "grp": "FRAC 11+3",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Custodia (Adama)"
+          ]
+        },
+        {
+          "tech": "Wettable Sulphur 80% WDG",
+          "grp": "FRAC M02",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Thiovit (Syngenta)",
+            "Sulfex (UPL)",
+            "Cosavet"
+          ]
+        },
+        {
+          "tech": "Hexaconazole 5% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Contaf Plus (Tata)",
+            "Sitara (Indofil)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pea_stemfly_borer",
+      "kind": "pest",
+      "stg": "10–75 DAS",
+      "organ": "stem",
+      "organLbl": {
+        "en": "Collar Stem & Pods",
+        "hi": "जमीन पास तना व फली"
+      },
+      "phi": "5–7d",
+      "assetBase": "",
+      "t": {
+        "en": "Pea Stem Fly (Early Oct), Leaf Miner & Pod Borer",
+        "hi": "तना मक्खी (अगेती मटर), लीफ माइनर व फली छेदक"
+      },
+      "sym": {
+        "en": "Swollen cracked basal stem turning straw-dry at 12–25 DAS in early Oct sowing (Stem Fly maggot inside); white zig-zag tunnels on leaflets; green caterpillars eating peas inside pods.",
+        "hi": "अगेती अक्टूबर मटर में 12–25 दिन पर जमीन के पास तना फूलकर फटना व पौधा सूखना (तना मक्खी); फली के अंदर दाने खाती इल्ली।"
+      },
+      "ipm": {
+        "en": "Gaucho seed treatment is the #1 defence against early Oct Stem Fly; set 5 Helilure traps/ac at flowering & pick green pods BEFORE spraying.",
+        "hi": "अगेती मटर में Gaucho बीज उपचार तना मक्खी से सर्वोत्तम बचाव है; फूल पर 5 फेरोमोन ट्रैप लगाएं व फली तुड़ाई बाद ही स्प्रे करें।"
+      },
+      "look": {
+        "en": "Root Rot blackens underground taproot, whereas Stem Fly splits stem right at soil collar with tiny white puparia.",
+        "hi": "तना मक्खी में जमीन सतह पर तना सूजकर फटता है व अंदर सफेद प्यूपा मिलता है।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG (12–18 DAS Stem Fly & Aphids)",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG (Pod Borer)",
+          "grp": "IRAC 6",
+          "acre": 80,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 50,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}

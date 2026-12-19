@@ -1,0 +1,243 @@
+{
+  "id": "mustard",
+  "icon": "🌼",
+  "category": "Oilseeds",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Mustard",
+    "hi": "सरसों"
+  },
+  "mandi": {
+    "modal": 9135,
+    "min": 9050,
+    "max": 9550,
+    "delta": 115,
+    "msp": 6613,
+    "mspSeason": "RMS 2027-28",
+    "yldRange": [
+      7,
+      11
+    ],
+    "comm": "Mustard"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 10,
+    "tempMax": 22,
+    "alertCardId": "mustard_white_rust",
+    "msg": {
+      "en": "High humidity + cool air favours White Rust & Aphids on Mustard.",
+      "hi": "अधिक नमी व ठंडी हवा से सरसों में सफेद रतुआ व माहू का खतरा।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "Pioneer 45S46, Advanta 414, Coral 432 (PAC 432), Padmavati Gold, Shriram 1666, RH-725, Giriraj (DRMR)",
+      "win": "10 Oct – 30 Oct"
+    },
+    "MP": {
+      "var": "Pioneer 45S46, Advanta 414, Bayer 5222, RVSM-2011-35, Giriraj",
+      "win": "15 Oct – 5 Nov"
+    },
+    "UP": {
+      "var": "Pioneer 45S46, Bayer 5450 / 5222, Coral 432, Giriraj, RH-749",
+      "win": "15 Oct – 5 Nov"
+    },
+    "PB": {
+      "var": "Pioneer 45S46, GSC-7, PBR-357, RLC-3, Giriraj (PAU)",
+      "win": "10 Oct – 30 Oct"
+    },
+    "GJ": {
+      "var": "Pioneer 45S46, Advanta 414, GDM-4, GDM-5 (SDAU)",
+      "win": "15 Oct – 5 Nov"
+    },
+    "HR": {
+      "var": "Pioneer 45S46, RH-725, RH-1975 (HAU), Advanta 414, Coral 432",
+      "win": "10 Oct – 30 Oct"
+    },
+    "BR": {
+      "var": "Pioneer 45S46, Top-44, Rajendra Sufalam, Pusa Bold, Giriraj",
+      "win": "15 Oct – 10 Nov"
+    },
+    "WB": {
+      "var": "Pioneer 45S46, Binoy (B-9), Panchali, Bhagirathi",
+      "win": "20 Oct – 15 Nov"
+    },
+    "AS": {
+      "var": "Pioneer 45S46, TS-36, TS-38 (Toria), PM-28",
+      "win": "15 Oct – 15 Nov"
+    },
+    "CG": {
+      "var": "Pioneer 45S46, Chhattisgarh Sarson-1, Pusa Mustard-28",
+      "win": "15 Oct – 5 Nov"
+    },
+    "JH": {
+      "var": "Pioneer 45S46, Shivani, Pusa Bold, Giriraj",
+      "win": "15 Oct – 5 Nov"
+    }
+  },
+  "info": {
+    "win": "10 Oct – 25 Oct",
+    "seed": 1.5,
+    "spc": "30–45 × 12 cm",
+    "var": "Pioneer 45S46, Advanta 414, Coral 432, Bayer 5222, Padmavati Gold, RH-725, Giriraj",
+    "yld": {
+      "en": "7–11 Q/ac",
+      "hi": "7–11 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Metalaxyl 35% WS 6g/kg [Metal-D] + Imidacloprid 70% WS 5g/kg [Gaucho]",
+      "hi": "मेटालैक्सिल 6g/kg [Metal-D] + इमिडाक्लोप्रिड 5g/kg [Gaucho]"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "SSP (16%P, 11%S)",
+        "hi": "एस.एस.पी."
+      },
+      "kg": 100,
+      "bag": 50,
+      "w": {
+        "en": "Basal for oil % (or 35kg DAP+10kg S)",
+        "hi": "तेल % हेतु बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea",
+        "hi": "यूरिया"
+      },
+      "kg": 45,
+      "bag": 45,
+      "w": {
+        "en": "At 1st irrigation (30–35 DAS)",
+        "hi": "पहली सिंचाई (30–35 दिन)"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "mustard_white_rust",
+      "kind": "disease",
+      "stg": "40–85 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaf Underside",
+        "hi": "पत्ती निचली सतह"
+      },
+      "phi": "25d",
+      "assetBase": "mustard-white-rust",
+      "t": {
+        "en": "White Rust & Alternaria Blight",
+        "hi": "सफेद रतुआ व अल्टरनेरिया झुलसा"
+      },
+      "sym": {
+        "en": "Chalky white blisters under leaves, twisted floral 'stagheads' & dark concentric pod spots. ETL: First lower-leaf pustules in fog.",
+        "hi": "पत्ती के नीचे सफेद फफोले, फूली विकृत टहनी (स्टैगहेड) व काले गोल धब्बे। कोहरे में पहले फफोले पर स्प्रे।"
+      },
+      "ipm": {
+        "en": "Thin plants to 12–15 cm for airflow; clip and bury swollen floral stagheads before spores drop.",
+        "hi": "हवा-धूप हेतु पौधों की थिनिंग करें व विकृत स्टैगहेड टहनियां काटकर दबाएं।"
+      },
+      "look": {
+        "en": "Not Powdery Mildew (dry floury dust on upper surface, not raised blisters below).",
+        "hi": "छाछ्या से अलग (उसमें ऊपरी सतह पर आटे जैसा पाउडर होता है)।"
+      },
+      "meds": [
+        {
+          "tech": "Metalaxyl 8% + Mancozeb 64% WP",
+          "grp": "FRAC 4+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Ridomil Gold (Syngenta)",
+            "Matco (Indofil)",
+            "Unilax (UPL)"
+          ]
+        },
+        {
+          "tech": "Mancozeb 75% WP",
+          "grp": "FRAC M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45",
+            "Dithane M-45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mustard_aphid",
+      "kind": "pest",
+      "stg": "50–85 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Flower Twig",
+        "hi": "फूल टहनी"
+      },
+      "phi": "21–35d",
+      "assetBase": "mustard-aphid",
+      "t": {
+        "en": "Mustard Aphid (Chepa) & Painted Bug",
+        "hi": "माहू (चेपा) व पेंटेड बग"
+      },
+      "sym": {
+        "en": "Dense greenish-grey soft aphids coating shoots/pods with sticky honeydew. ETL: 20–25 aphids/10cm twig or >20% plants.",
+        "hi": "कलियों व फलियों पर माहू का घना जमाव व चिपचिपापन। सीमा: 20–25 माहू/10 सेमी टहनी।"
+      },
+      "ipm": {
+        "en": "Mid-Oct sowing escapes peak wave; 12 yellow sticky traps/ac; spray after 3:30 PM to protect honeybees & ladybirds.",
+        "hi": "अक्टूबर मध्य बुवाई; 12 पीले ट्रैप/एकड़; मधुमक्खी सुरक्षा हेतु शाम 3:30 बजे बाद ही स्प्रे करें।"
+      },
+      "look": {
+        "en": "Not frost burn (blackened pods without live aphid clusters).",
+        "hi": "पाला नुकसान में जीवित माहू कॉलोनी नहीं होती।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)",
+            "Maxima (PI)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL",
+          "grp": "IRAC 4A",
+          "acre": 55,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)",
+            "Media (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Dimethoate 30% EC",
+          "grp": "IRAC 1B",
+          "acre": 250,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tafgor (Tata Rallis)",
+            "Rogor (FMC)"
+          ]
+        }
+      ]
+    }
+  ]
+}

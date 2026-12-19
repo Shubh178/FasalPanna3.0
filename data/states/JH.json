@@ -1,0 +1,215 @@
+{
+  "code": "JH",
+  "name": {
+    "en": "Jharkhand",
+    "hi": "झारखंड"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Jharkhand",
+      "hi": "संपूर्ण झारखंड"
+    },
+    {
+      "id": "plat",
+      "en": "🍅 Ranchi-Hazaribagh Veg",
+      "hi": "🍅 रांची-हजारीबाग सब्जी"
+    },
+    {
+      "id": "west",
+      "en": "🌾 Palamu-Santhal Belt",
+      "hi": "🌾 पलामू-संथाल क्षेत्र"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.01,
+      "en": "Dismil (100=1Ac)",
+      "hi": "डिसमिल (100=1 एकड़)"
+    },
+    {
+      "val": 0.0165,
+      "en": "Katha (JH)",
+      "hi": "कट्ठा"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "JH_CENT": {
+      "n": "JH-IV Central & NE Plateau",
+      "r": "1250–1400 mm",
+      "soil": "Red Upland Acidic Loam",
+      "sau": "BAU Ranchi / ICAR-RCER Plandu Belt",
+      "c": [
+        "paddy",
+        "tomato",
+        "pea",
+        "cauliflower",
+        "potato",
+        "brinjal",
+        "okra",
+        "mustard",
+        "maize",
+        "cucurbits",
+        "mango"
+      ],
+      "monthlyRainMm": [
+        16,
+        18,
+        18,
+        20,
+        48,
+        195,
+        340,
+        320,
+        225,
+        68,
+        10,
+        6
+      ],
+      "rabi": {
+        "en": "Ranchi-Hazaribagh Commercial Vegetable Hub (Green Pea, Cauliflower, Tomato, Potato) & Mustard: watch Potato/Tomato Late Blight & Pea Powdery Mildew.",
+        "hi": "रांची-हजारीबाग व्यावसायिक सब्जी हब (मटर, गोभी, टमाटर, आलू): कोहरे में झुलसा व मटर छाछ्या रोग जांचें।"
+      },
+      "kharif": {
+        "en": "Don (Lowland) Paddy & Tanr (Upland) Maize/Off-season Rainy Vegetables: stake Tomato/Gourds on trellises & drain heavy showers.",
+        "hi": "दोन (निचली भूमि) धान व टांड़ (ऊपरी भूमि) मक्का-सब्जी: बरसाती टमाटर को बांस-तार पर बांधें।"
+      },
+      "tip": {
+        "en": "Furrow application of 1.5–2 Q/ac agricultural lime/dolomite + Borax corrects upland red soil acidity for bumper Cauliflower & Pea.",
+        "hi": "अम्लीय लाल मिट्टी में कतार में चूना/डोलोमाइट व बोरेक्स देने से गोभी और मटर की पैदावार खूब बढ़ती है।"
+      }
+    },
+    "JH_WEST": {
+      "n": "JH-V Western Palamu Plateau",
+      "r": "1050–1200 mm",
+      "soil": "Medium Black & Red Gravelly",
+      "sau": "BAU Chianki Palamu Belt",
+      "c": [
+        "paddy",
+        "tur",
+        "gram",
+        "mustard",
+        "wheat",
+        "maize",
+        "masoor",
+        "sesame",
+        "tomato"
+      ],
+      "monthlyRainMm": [
+        15,
+        16,
+        12,
+        10,
+        24,
+        155,
+        315,
+        305,
+        190,
+        48,
+        8,
+        5
+      ],
+      "rabi": {
+        "en": "Palamu-Garhwa Pulse & Oilseed belt: Gram, Masoor & Mustard on conserved moisture—install Pod Borer traps & scout Aphids.",
+        "hi": "पलामू-गढ़वा दलहन-तिलहन क्षेत्र: चना, मसूर व सरसों में फली छेदक ट्रैप व माहू की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Tur (Arhar), Maize, Sesame & Paddy belt: conserve rainwater across bunds & coat Tur seed with Trichoderma.",
+        "hi": "अरहर, मक्का, तिल व धान क्षेत्र: मेड़बंदी से जल सहेजें व अरहर में ट्राइकोडर्मा बीज उपचार करें।"
+      },
+      "tip": {
+        "en": "Intercropping Tur + Maize/Urad cushions Palamu farmers against erratic monsoon breaks.",
+        "hi": "अरहर के साथ मक्का/उड़द की सहफसली खेती मानसून उतार-चढ़ाव में सुरक्षित आय देती है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Ranchi",
+      "hi": "रांची",
+      "z": "JH_CENT",
+      "b": "plat",
+      "lat": 23.3441,
+      "lon": 85.3096
+    },
+    {
+      "en": "Hazaribagh",
+      "hi": "हजारीबाग",
+      "z": "JH_CENT",
+      "b": "plat",
+      "lat": 23.9925,
+      "lon": 85.3637
+    },
+    {
+      "en": "Ramgarh",
+      "hi": "रामगढ़",
+      "z": "JH_CENT",
+      "b": "plat",
+      "lat": 23.6332,
+      "lon": 85.5149
+    },
+    {
+      "en": "Giridih",
+      "hi": "गिरिडीह",
+      "z": "JH_CENT",
+      "b": "plat",
+      "lat": 24.1913,
+      "lon": 86.2996
+    },
+    {
+      "en": "East Singhbhum",
+      "hi": "पूर्वी सिंहभूम",
+      "z": "JH_CENT",
+      "b": "plat",
+      "lat": 22.8046,
+      "lon": 86.2029
+    },
+    {
+      "en": "Dumka",
+      "hi": "दुमका",
+      "z": "JH_CENT",
+      "b": "west",
+      "lat": 24.2685,
+      "lon": 87.2488
+    },
+    {
+      "en": "Palamu (Medininagar)",
+      "hi": "पलामू",
+      "z": "JH_WEST",
+      "b": "west",
+      "lat": 24.0372,
+      "lon": 84.0719
+    }
+  ],
+  "apmc": {
+    "Ranchi": {
+      "en": "Pandra (Ranchi) Veg-Grain Market",
+      "hi": "पंडरा (रांची) मंडी",
+      "off": {
+        "pea": 230,
+        "cauliflower": 140,
+        "tomato": 165,
+        "potato": 95
+      }
+    },
+    "Hazaribagh": {
+      "en": "Hazaribagh Potato-Veg Market",
+      "hi": "हजारीबाग सब्जी मंडी",
+      "off": {
+        "potato": 130,
+        "pea": 190,
+        "tomato": 140
+      }
+    }
+  }
+}

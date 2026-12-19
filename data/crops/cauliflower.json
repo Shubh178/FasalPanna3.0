@@ -1,0 +1,264 @@
+{
+  "id": "cauliflower",
+  "icon": "🥦",
+  "category": "Vegetables",
+  "season": {
+    "en": "Rabi/Early",
+    "hi": "रबी/अगेती"
+  },
+  "name": {
+    "en": "Cauliflower & Cabbage",
+    "hi": "फूलगोभी व पत्तागोभी"
+  },
+  "mandi": {
+    "modal": 1850,
+    "min": 1250,
+    "max": 2650,
+    "delta": 70,
+    "msp": 0,
+    "mspSeason": "Horticulture Spot",
+    "yldRange": [
+      80,
+      130
+    ],
+    "comm": "Cauliflower / Cabbage"
+  },
+  "weatherTriggers": {
+    "rhMin": 82,
+    "tempMin": 10,
+    "tempMax": 23,
+    "alertCardId": "cole_black_rot",
+    "msg": {
+      "en": "Foggy winter dew (>82% RH) drives Cauliflower Alternaria Curd Spot & Black Rot.",
+      "hi": "कोहरे व ओस (>82% RH) से गोभी के फूल पर काले धब्बे (अल्टरनेरिया) व काला सड़न बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "Syngenta CFL-1522 / Suhasini, Seminis Girija, Pusa Sharad; Seminis Saint & Golden Acre (Cabbage)",
+      "win": "Aug–Nov"
+    },
+    "UP": {
+      "var": "Syngenta Madhuri / Suhasini, Sakata White Marvel, Kashi Kunwari, Pusa Snowball K-1",
+      "win": "Aug–Dec"
+    },
+    "WB": {
+      "var": "Syngenta CFL-1522 / Pushpa, Seminis Barkha / Saint, Sabour Agrim",
+      "win": "Sep–Nov"
+    },
+    "PB": {
+      "var": "Pusa Sharad, Giant Snowball, Golden Acre (PAU)",
+      "win": "Sep–Nov"
+    },
+    "MH": {
+      "var": "Suhasini, Lucky, Saint (Nashik/Pune)",
+      "win": "Aug–Dec"
+    },
+    "MP": {
+      "var": "Pusa Sharad, Girija, Saint",
+      "win": "Sep–Nov"
+    },
+    "JH": {
+      "var": "Syngenta Suhasini / Lucky, Sakata White Marvel, Seminis Saint (Ranchi Hub)",
+      "win": "Jul–Nov"
+    }
+  },
+  "info": {
+    "win": "Aug–Dec (Early/Main/Late Transplant)",
+    "seed": 0.18,
+    "spc": "45–60 × 30–45 cm",
+    "var": "Syngenta Suhasini / CFL-1522 / Lucky, Seminis Girija / Saint (Cabbage), Sakata White Marvel, Pusa Sharad",
+    "yld": {
+      "en": "80–130 Q/ac",
+      "hi": "80–130 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Treat 180g seed with Trichoderma 10g/kg; raise raised-bed pro-tray nursery & drench bed with Copper Oxychloride 2g/L against damping-off",
+      "hi": "180g बीज को ट्राइकोडर्मा 10g/kg से उपचारित करें व आर्द्रगलन (Damping-off) बचाव हेतु नर्सरी में कॉपर ड्रेंचिंग करें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP + Borax Basal",
+        "hi": "DAP + पोटाश + बोरेक्स"
+      },
+      "kg": 85,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 30kg MOP + 5kg Borax (prevents brown hollow curd!)",
+        "hi": "बुवाई पर 5kg बोरेक्स जरूर दें (भूरा फूल/खोखला तना रोकता है)"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea + Boron/Mo Spray",
+        "hi": "यूरिया + बोरॉन स्प्रे"
+      },
+      "kg": 55,
+      "bag": 45,
+      "w": {
+        "en": "20 & 40 DAT + 2g/L Boron foliar before curd initiation",
+        "hi": "20 व 40 दिन + फूल बनने से पूर्व 2g/L बोरॉन स्प्रे"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "cole_dbm",
+      "kind": "pest",
+      "stg": "15–75 DAT",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Inner Leaves & Curd",
+        "hi": "पत्ती व गोभी फूल"
+      },
+      "phi": "5–7d",
+      "assetBase": "",
+      "t": {
+        "en": "Diamondback Moth (DBM), Tobacco Caterpillar & Aphids",
+        "hi": "डायमंडबैक मॉथ (DBM इल्ली), तंबाकू इल्ली व माहू"
+      },
+      "sym": {
+        "en": "Small pale-green wriggling caterpillars scraping papery transparent windows on leaf undersides & spoiling white curds/cabbage heads. ETL: 1–2 DBM larvae/plant.",
+        "hi": "छोटी हरी फुर्तीली इल्लियां पत्ती के नीचे से खुरचकर पारदर्शी झिल्ली बनाती हैं व गोभी के फूल में घुसकर गंदा करती हैं।"
+      },
+      "ipm": {
+        "en": "Plant 2 trap rows of bold-seeded Mustard every 25 rows of Cole crop; set 8 DBM pheromone traps/ac; STRICTLY rotate IRAC groups (DBM develops fast resistance!).",
+        "hi": "हर 25 कतार गोभी पर 2 कतार सरसों (ट्रैप फसल) बोएं; 8 DBM ट्रैप लगाएं व हर स्प्रे में अलग IRAC ग्रुप चुनें।"
+      },
+      "look": {
+        "en": "Whiptail (strap-like narrow leaf blades without curds) is Molybdenum deficiency in acidic soils, not insect chewing.",
+        "hi": "व्हिपटेल (पत्ती केवल मध्य नस जैसी पतली रहना) मॉलिब्डेनम सूक्ष्म-तत्व की कमी है।"
+      },
+      "meds": [
+        {
+          "tech": "Spinetoram 11.7% SC",
+          "grp": "IRAC 5",
+          "acre": 180,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 50,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Indoxacarb 14.5% SC",
+          "grp": "IRAC 22A",
+          "acre": 150,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Avaunt (FMC)",
+            "Fego (UPL)"
+          ]
+        },
+        {
+          "tech": "Broflanilide 20% SC (1d PHI — Resistant DBM)",
+          "grp": "IRAC 30",
+          "acre": 50,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Brofreya (PI Industries)"
+          ]
+        },
+        {
+          "tech": "Isocycloseram 9.2% w/w DC (DBM & Caterpillars)",
+          "grp": "IRAC 30",
+          "acre": 120,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Simodis (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Fluxametamide 10% w/w EC",
+          "grp": "IRAC 30",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Gracia (Godrej Agrovet)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cole_black_rot",
+      "kind": "disease",
+      "stg": "25–80 DAT",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Leaf Margin & Curd",
+        "hi": "पत्ती किनारा व फूल"
+      },
+      "phi": "7d",
+      "assetBase": "",
+      "t": {
+        "en": "Black Rot (V-Lesion) & Alternaria Brown Curd Spot",
+        "hi": "काला सड़न (ब्लैक रॉट) व फूल पर काला धब्बा झुलसा"
+      },
+      "sym": {
+        "en": "Yellow V-shaped blotches widening inward from leaf edges with diagnostic black veins inside (Black Rot); dark brown concentric spots staining white cauliflower curds (Alternaria).",
+        "hi": "पत्ती किनारों से अंदर की ओर पीले 'V' आकार के निशान जिनकी नसें काली पड़ जाती हैं (ब्लैक रॉट); सफेद फूल पर काले-भूरे धब्बे।"
+      },
+      "ipm": {
+        "en": "Rotate away from brassicas (Mustard/Radish/Cabbage) for 2 years; add silicone sticker to sprays; blanch (tie outer leaves over curd) for 4–5 days before harvest for snow-white curds.",
+        "hi": "सरसों/गोभी कुल की फसल के बाद लगातार गोभी न लगाएं; स्प्रे में स्टीकर मिलाएं व कटाई से 4–5 दिन पूर्व बाहरी पत्तियों से फूल ढकें।"
+      },
+      "look": {
+        "en": "Boron deficiency ('Browning') causes water-soaked brown curd centre & hollow stem without V-shaped leaf-edge black veins.",
+        "hi": "बोरॉन कमी में तना अंदर से खोखला होकर फूल भूरा पड़ता है, पत्ती किनारे 'V' निशान नहीं होते।"
+      },
+      "meds": [
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC (Alternaria & Downy)",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Amistar Top (Syngenta)",
+            "Godewa Super"
+          ]
+        },
+        {
+          "tech": "Copper Oxychloride 50% WP (Bacterial Black Rot)",
+          "grp": "FRAC M01",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Blitox (Tata)",
+            "Blue Copper (Crystal)"
+          ]
+        },
+        {
+          "tech": "Mancozeb 75% WP",
+          "grp": "FRAC M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45"
+          ]
+        }
+      ]
+    }
+  ]
+}

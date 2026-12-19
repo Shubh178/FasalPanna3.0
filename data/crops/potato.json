@@ -1,0 +1,252 @@
+{
+  "id": "potato",
+  "icon": "🥔",
+  "category": "Vegetables",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Potato",
+    "hi": "आलू"
+  },
+  "mandi": {
+    "modal": 1680,
+    "min": 1250,
+    "max": 2150,
+    "delta": 65,
+    "msp": 0,
+    "mspSeason": "Horticulture Spot",
+    "yldRange": [
+      100,
+      160
+    ],
+    "comm": "Potato"
+  },
+  "weatherTriggers": {
+    "rhMin": 84,
+    "tempMin": 8,
+    "tempMax": 20,
+    "alertCardId": "potato_late_blight",
+    "msg": {
+      "en": "CRITICAL: Foggy cloudy weather (10–18°C, RH >84%) triggers rapid Potato Late Blight outbreak.",
+      "hi": "गंभीर अलर्ट: घना कोहरा व बादल (10–18°C, नमी >84%) आलू के पछेती झुलसा (लेट ब्लाइट) को 3–4 दिन में फैलाता है।"
+    }
+  },
+  "stateOverrides": {
+    "UP": {
+      "var": "Kufri Bahar (3797), Kufri Pukhraj, Kufri Khyati, Kufri Chipsona-1/3 (Agra/Farrukhabad/Kannauj/Hathras)",
+      "win": "15 Oct – 15 Nov"
+    },
+    "WB": {
+      "var": "Kufri Jyoti, Kufri Pukhraj, Kufri Himalini (Hooghly/Bardhaman)",
+      "win": "1 Nov – 25 Nov"
+    },
+    "PB": {
+      "var": "Kufri Pukhraj, Kufri Jyoti, Lady Rosetta, Kufri Chandramukhi (Jalandhar Seed Hub)",
+      "win": "1 Oct – 30 Oct"
+    },
+    "HR": {
+      "var": "Kufri Bahar, Kufri Pukhraj, Lady Rosetta (Kurukshetra/Karnal)",
+      "win": "10 Oct – 10 Nov"
+    },
+    "GJ": {
+      "var": "Kufri Badshah, Lady Rosetta, Santana (Deesa/Banaskantha Drip Hub)",
+      "win": "25 Oct – 20 Nov"
+    },
+    "MP": {
+      "var": "Kufri Chipsona-1, Kufri Lauvkar, Kufri Jyoti (Indore/Ujjain Processing Belt)",
+      "win": "15 Oct – 15 Nov"
+    },
+    "RJ": {
+      "var": "Kufri Bahar, Kufri Pukhraj, Kufri Badshah (Dholpur/Bharatpur/Kota/Hanumangarh)",
+      "win": "20 Oct – 15 Nov"
+    }
+  },
+  "info": {
+    "win": "15 Oct – 20 Nov",
+    "seed": 1000,
+    "spc": "60 × 20 cm Ridge",
+    "var": "Kufri Pukhraj, Kufri Bahar (3797), Kufri Jyoti, Chipsona-1",
+    "yld": {
+      "en": "100–160 Q/ac",
+      "hi": "100–160 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Use 10 Q (35–45g) sprouted certified tubers; dip 10 min in Penflufen 22.4% FS 0.4ml/L [Emesto Prime] or Mancozeb 2.5g/L against Black Scurf & dry in shade",
+      "hi": "10 क्विं. अंकुरित प्रमाणित बीज कंद को काली पपड़ी (Black Scurf) से बचाव हेतु [Emesto Prime] 0.4ml/L या मैंकोजेब 2.5g/L घोल में उपचारित कर छांव में सुखाएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP High-K Basal",
+        "hi": "DAP + पोटाश"
+      },
+      "kg": 135,
+      "bag": 50,
+      "w": {
+        "en": "75kg DAP + 60kg MOP in ridges at planting",
+        "hi": "बुवाई पर 75kg DAP + 60kg पोटाश (आलू आकार हेतु)"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (Earthing-up)",
+        "hi": "यूरिया (मिट्टी चढ़ाते समय)"
+      },
+      "kg": 65,
+      "bag": 45,
+      "w": {
+        "en": "At 25–30 DAP before ridge earthing-up",
+        "hi": "25–30 दिन मिट्टी चढ़ाने से पूर्व"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "potato_late_blight",
+      "kind": "disease",
+      "stg": "35–80 DAP",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaves, Stems & Tubers",
+        "hi": "पत्ती, तना व कंद"
+      },
+      "phi": "7–14d",
+      "assetBase": "",
+      "t": {
+        "en": "Late Blight (Pacheti Jhulsa) & Early Blight",
+        "hi": "पछेती झुलसा (लेट ब्लाइट) व अगेती झुलसा"
+      },
+      "sym": {
+        "en": "Brown-black water-soaked blotches starting at leaf tips/margins with diagnostic white cottony spore ring underneath in morning dew & rotting field smell! Can destroy foliage in 5 days.",
+        "hi": "कोहरे-ओस में पत्ती किनारों पर काले पानी भरे धब्बे जिनके नीचे सुबह सफेद रुई जैसा घेरा दिखता है व खेत से सड़न की गंध आती है।"
+      },
+      "ipm": {
+        "en": "Keep high soil ridges well-earthed so spores don't wash onto tubers; apply preventive Mancozeb BEFORE Dec fog closes in; stop heavy flood irrigation during outbreak.",
+        "hi": "कंदों पर ऊंची मिट्टी चढ़ाए रखें; दिसंबर कोहरा शुरू होने से पहले बचाव स्प्रे करें व रोग दिखने पर भारी सिंचाई रोकें।"
+      },
+      "look": {
+        "en": "Frost burn blackens only exposed top canopy overnight after <2°C clear sky without white spore ring below.",
+        "hi": "पाला केवल खुली ऊपरी पत्तियों को जलाता है, पत्ती के नीचे सफेद फफूंद का घेरा नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Cymoxanil 8% + Mancozeb 64% WP",
+          "grp": "FRAC 27+M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Curzate M8 (Corteva)",
+            "Moximate (Indofil)"
+          ]
+        },
+        {
+          "tech": "Mandipropamid 23.4% SC",
+          "grp": "FRAC 40",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Revus (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Dimethomorph 50% WP + Mancozeb 75% WP Tank-Mix",
+          "grp": "FRAC 40+M03",
+          "acre": 400,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Acrobat (BASF) 250g + M-45 500g"
+          ]
+        },
+        {
+          "tech": "Oxathiapiprolin + Mandipropamid",
+          "grp": "FRAC 49+40",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Orondis Ultra (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Iprovalicarb 5.5% + Propineb 61.25% WP",
+          "grp": "FRAC 40+M03",
+          "acre": 350,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Melody Duo (Bayer/Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potato_aphid_cutworm",
+      "kind": "pest",
+      "stg": "20–70 DAP",
+      "organ": "stem",
+      "organLbl": {
+        "en": "Foliage & Soil Collar",
+        "hi": "पत्ती व जमीन सतह"
+      },
+      "phi": "14d",
+      "assetBase": "",
+      "t": {
+        "en": "Aphids/Whitefly (Virus Vectors) & Cutworm",
+        "hi": "माहू, सफेद मक्खी व कटुआ इल्ली (कटवर्म)"
+      },
+      "sym": {
+        "en": "Green peach aphids & whiteflies under leaves spreading leaf-roll & mosaic viruses; greasy dark cutworms hiding in soil by day & chopping young stems/boring tubers at night. ETL: 20 aphids/100 leaves.",
+        "hi": "पत्ती के नीचे माहू व सफेद मक्खी (मोज़ेक वायरस वाहक); रात में मिट्टी से निकलकर पौधे काटने व आलू में छेद करने वाली कटुआ इल्ली।"
+      },
+      "ipm": {
+        "en": "Install 12 yellow sticky traps/ac; for seed-potato plots, haulm-cut (dehaulm) vines before peak Jan aphid flight; flood-irrigate lightly to expose cutworms to birds.",
+        "hi": "12 पीले ट्रैप लगाएं; बीज आलू में माहू बढ़ने से पूर्व बेल कटाई करें; हल्की सिंचाई से कटुआ इल्ली बाहर आकर पक्षियों का शिकार बनती है।"
+      },
+      "look": {
+        "en": "Potato Tuber Moth tunnels show pinkish larvae & black frass at exposed un-earthed green tubers.",
+        "hi": "खुले रह गए हरे आलू कंदों को मिट्टी से ढककर रखें।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG (Aphid & Jassid)",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL",
+          "grp": "IRAC 4A",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        },
+        {
+          "tech": "Chlorpyrifos 20% EC (Soil Ridge Drench for Cutworm)",
+          "grp": "IRAC 1B",
+          "acre": 1000,
+          "unit": "ml",
+          "water": 250,
+          "brands": [
+            "Dursban (Corteva)",
+            "Tricel"
+          ]
+        }
+      ]
+    }
+  ]
+}

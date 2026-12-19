@@ -1,0 +1,197 @@
+{
+  "id": "isabgol",
+  "icon": "🌾",
+  "category": "Spices",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Isabgol (Psyllium)",
+    "hi": "ईसबगोल"
+  },
+  "mandi": {
+    "modal": 13400,
+    "min": 11900,
+    "max": 14900,
+    "delta": 145,
+    "msp": 0,
+    "mspSeason": "Unjha/Bhinmal/Nagaur Spot",
+    "yldRange": [
+      4,
+      6
+    ],
+    "comm": "Isabgul (Psyllium)"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 9,
+    "tempMax": 22,
+    "alertCardId": "isabgol_downy",
+    "msg": {
+      "en": "HIGH ALERT: Foggy cloudy spells (>80% RH) drive Isabgol Downy Mildew; unseasonal March rain shatters mature husk!",
+      "hi": "विशेष अलर्ट: कोहरा व बादल (>80% RH) ईसबगोल में तुलासिता (डाउनी मिल्ड्यू) फैलाते हैं; मार्च में पकती फसल पर बारिश से भूसी झड़ जाती है!"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "GI-2, Vallabh Isabgol-1, RI-89, Niharika (Barmer/Jalore Bhinmal/Jodhpur/Nagaur/Jaisalmer/Chittorgarh — Global Hub!)",
+      "win": "10 Nov – 5 Dec"
+    },
+    "GJ": {
+      "var": "Gujarat Isabgol-2 (GI-2), GI-3, Vallabh Isabgol-1 (Banaskantha/Kutch/Patan/Unjha)",
+      "win": "15 Nov – 10 Dec"
+    },
+    "MP": {
+      "var": "Jawahar Isabgol-4 (JI-4), GI-2 (Neemuch/Mandsaur)",
+      "win": "10 Nov – 5 Dec"
+    }
+  },
+  "info": {
+    "win": "10 Nov – 5 Dec",
+    "seed": 3.0,
+    "spc": "22.5–30 cm (Shallow <1.5 cm!)",
+    "var": "Gujarat Isabgol-2 (GI-2), Vallabh Isabgol-1, RI-89, JI-4",
+    "yld": {
+      "en": "4–6 Q/ac",
+      "hi": "4–6 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Coat 3 kg tiny seed with Metalaxyl 35% WS 5g/kg [Metal-D / Apron] against Downy Mildew; mix with dry sand & sow very shallow (<1.5 cm) followed by gentle irrigation",
+      "hi": "तुलासिता रोग बचाव हेतु 3 किग्रा बीज को मेटालैक्सिल 35% WS 5g/kg से उपचारित करें; रेत मिलाकर उथला (<1.5 सेमी) बोएं व धीमे पानी लगाएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP Basal (Low-N Crop)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 25,
+      "bag": 50,
+      "w": {
+        "en": "Basal at bed preparation",
+        "hi": "बुवाई पूर्व"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (Light Single Split)",
+        "hi": "यूरिया (संतुलित)"
+      },
+      "kg": 20,
+      "bag": 45,
+      "w": {
+        "en": "At 30 DAS (excess N causes lodging & Downy Mildew!)",
+        "hi": "30 दिन पर (अधिक यूरिया से फसल गिरती है व रोग बढ़ता है)"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "isabgol_downy",
+      "kind": "disease",
+      "stg": "35–85 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Narrow Leaves & Spikes",
+        "hi": "पत्तियां व बाली"
+      },
+      "phi": "20d",
+      "assetBase": "",
+      "t": {
+        "en": "Downy Mildew (Tuliya / तुलासिता) & Wilt",
+        "hi": "तुलासिता रोग (डाउनी मिल्ड्यू) व उकठा"
+      },
+      "sym": {
+        "en": "Frost-like greyish-white fungal growth on lower leaf surface with chlorotic brown streaks above; leaves curl/dry & spikes blacken producing chaffy huskless grain.",
+        "hi": "पत्तियों के नीचे राख जैसी सफेद फफूंद व ऊपर भूरे धब्बे; पत्तियां मुड़कर सूखना तथा बालियां काली पड़कर बिना भूसी का सिकुड़ा दाना बनना।"
+      },
+      "ipm": {
+        "en": "Keep seed rate ≤3 kg/ac (dense canopy traps dew!); restrict total irrigations to 3–4; HARVEST IMMEDIATELY when spikes turn reddish-brown & thumb-rubbing releases clean grain—before any March rain!",
+        "hi": "बीज 3 किग्रा/एकड़ से अधिक न डालें; कुल 3–4 हल्की सिंचाई ही करें; मार्च में बाली लाल-भूरी होते ही बारिश/ओस से पहले तुरंत कटाई कर थ्रेशिंग करें!"
+      },
+      "look": {
+        "en": "Tip drying from moisture stress lacks greyish fungal growth under leaves.",
+        "hi": "सूखा तनाव में पत्ती के नीचे राख जैसी फफूंद नहीं होती।"
+      },
+      "meds": [
+        {
+          "tech": "Metalaxyl 8% + Mancozeb 64% WP",
+          "grp": "FRAC 4+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Ridomil Gold (Syngenta)",
+            "Matco (Indofil)",
+            "Unilax"
+          ]
+        },
+        {
+          "tech": "Mancozeb 75% WP (Preventive at 35–40 DAS)",
+          "grp": "FRAC M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isabgol_aphid",
+      "kind": "pest",
+      "stg": "50–90 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Emerging Spikes",
+        "hi": "निकलती बालियां"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Isabgol Aphid (Chepa) & Termites",
+        "hi": "ईसबगोल माहू (चेपा) व दीमक"
+      },
+      "sym": {
+        "en": "Pale-green soft aphids coating spikes & flower stalks in Feb, sucking sap & staining white mucilage husk with sticky honeydew/sooty mould. ETL: 15–20 aphids/spike.",
+        "hi": "फरवरी में निकलती बालियों पर हरे माहू का घना जमाव व चिपचिपे रस से सफेद भूसी काली पड़ना। सीमा: 15–20 माहू/बाली।"
+      },
+      "ipm": {
+        "en": "Timely mid-Nov sowing matures before peak late-Feb aphid wave; set 10 yellow sticky traps/ac; use Fipronil/Chlorpyrifos irrigation only if termites sever roots in sandy Barmer/Jalore soils.",
+        "hi": "नवंबर मध्य की समयबद्ध बुवाई से फरवरी अंत के माहू प्रकोप से बचाव होता है; 10 पीले ट्रैप लगाएं।"
+      },
+      "look": {
+        "en": "Natural mucilage stickiness appears only when wet water hits mature open seeds, not on green stems.",
+        "hi": "प्राकृतिक चिपचिपापन केवल पके दाने भीगने पर होता है, हरी डंडी पर नहीं।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL",
+          "grp": "IRAC 4A",
+          "acre": 50,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        }
+      ]
+    }
+  ]
+}

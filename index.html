@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#0b2218">
+<meta name="description" content="Fasal Panna v12 — Pan-India All-Crop Visual Pest, IPM, Live Weather Phenomena, 30-Day Rainfall, Mandi Bhav & Regional Spray Dose PWA.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Fasal Panna">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./css/main.css">
+<title>Fasal Panna — All-Crop, Weather &amp; Mandi Field Guide</title>
+</head>
+<body>
+
+<div class="app">
+  <!-- MODERN v13.5 UPPER CHROME: Spacious 4-Icon App Bar + Editorial Crop Rail + Seamless Market/Weather Bar -->
+  <header class="chrome-v11">
+    <div class="appbar-v11">
+      <div class="brand-v11">
+        <div class="brand-mark" onclick="selectCrop(cropId)" title="Fasal Panna Home">
+          <svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.4 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg>
+        </div>
+        <div class="brand-stack">
+          <div class="brand-title-row" onclick="selectCrop(cropId)">
+            <span class="t-main" id="appTitle">Fasal Panna</span>
+            <span class="net-dot" id="netDot" title="Offline Ready"></span>
+          </div>
+          <div class="loc-sub-row">
+            <button class="loc-btn" id="gpsTopBtn" onclick="openSheet('geoSheet')" title="State, District & GPS">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-5.4-7-11a7 7 0 1 1 14 0c0 5.6-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span id="locDistLabel">Jaipur, RJ ▾</span>
+            </button>
+            <span class="loc-dot-sep">•</span>
+            <button class="loc-btn" id="setupSummary" onclick="openSheet('setupSheet')" title="Land Unit & Spray Tank">1 Acre ▾</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions-v11">
+        <button class="ic-btn" onclick="openSheet('searchSheet')" title="Search 40 Crops, Hybrids & Brands" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+
+        <button class="ic-btn" id="notifBellBtn" onclick="openSeasonalPopup()" title="Seasonal & Weather Alerts" aria-label="Alerts">
+          <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+          <span class="notif-ping" id="notifPingDot"></span>
+        </button>
+
+        <button class="ic-btn" id="bmTopBtn" onclick="onSavedToolbarTap()" title="Saved Pages" aria-label="Saved">
+          <svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+          <span class="ic-badge" id="lblSavedBtn">0</span>
+        </button>
+
+        <button class="lang-chip-v11" onclick="toggleLang()" id="langBtn">हिं</button>
+      </div>
+    </div>
+
+    <!-- Tier 2: Clean Editorial Crop Pill Rail + Anchored Top Category Picker -->
+    <div class="crop-rail-wrap">
+      <div class="crop-rail" id="cropBar"></div>
+      <div class="cat-dropdown" id="catDropdown" role="menu" aria-label="Crop Categories"></div>
+    </div>
+  </header>
+
+  <!-- Co-Branded Partner Counter Strip -->
+  <div class="partner-bar" id="partnerBar">
+    <div class="partner-name" id="partnerText">Licensed Agri Counter</div>
+    <div class="partner-btns">
+      <a class="p-cta" id="partnerCta" target="_blank" rel="noopener" href="#">Ask Counter</a>
+      <button class="p-clear" id="partnerClearBtn" onclick="clearUrlPartner()" title="Hide partner banner">×</button>
+    </div>
+  </div>
+
+  <!-- Tier 3: Seamless Market & Weather Pulse Bar -->
+  <div class="mandi-strip">
+    <div class="mandi-left" onclick="openSheet('mandiSheet')" title="Tap for 40-Crop Regional Mandi Bhav & MSP">
+      <span class="live-dot" id="lblMandiBeacon"></span>
+      <span class="mandi-quote" id="mandiTickerTxt">Jaipur • <b>Mustard ₹9,160/Q</b></span>
+      <span class="m-trend up" id="mandiTickerDelta">+₹115</span>
+    </div>
+    <span class="strip-divider"></span>
+    <div class="mandi-right">
+      <button class="wx-pill-btn good" id="wxStripBtn" onclick="openSheet('weatherSheet')" title="Live Forecast, 30d Rainfall & Safe Spray Window">
+        <span class="wx-status-dot" id="wxTopDot"></span>
+        <span id="wxStripTxt">22°C • Spray OK ›</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 3D Flip + Horizontal Crop-Swipe Stage (Pre-rendered fallback card avoids blank WebView) -->
+  <main class="stage-wrap" id="stageWrap" onscroll="onSnapScroll()">
+    <div id="slidesHost">
+      <section class="slide active">
+        <article class="scard" style="padding:18px;justify-content:center;align-items:center;text-align:center;gap:10px">
+          <div style="font-size:2.2rem">🌾</div>
+          <h2 style="font-size:1.1rem;font-weight:900;color:#14532d">Fasal Panna • फ़सल पन्ना</h2>
+          <p style="font-size:.82rem;color:#475569">Loading All-Crop Cards, Pan-India Agro-Zones &amp; Live Weather...</p>
+        </article>
+      </section>
+    </div>
+    <div class="crop-swipe-pill" id="cropSwipePill"></div>
+    <div class="flip-rig" id="flipRig">
+      <div class="half-static top" id="rigStaticTop"><div class="half-inner" id="rigTopInner"></div><div class="shade-layer" id="shadeTop"></div></div>
+      <div class="half-static bot" id="rigStaticBot"><div class="half-inner" id="rigBotInner"></div><div class="shade-layer" id="shadeBot"></div></div>
+      <div class="flip-leaf from-bot" id="rigLeaf">
+        <div class="leaf-face front"><div class="half-inner" id="leafFrontInner"></div><div class="shade-layer" id="shadeFront"></div></div>
+        <div class="leaf-face back"><div class="half-inner" id="leafBackInner"></div><div class="shade-layer" id="shadeBack"></div></div>
+      </div>
+      <div class="crease-line"></div>
+    </div>
+  </main>
+
+  <div class="rail" id="rail"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- 1. Saved Bookmarks Drawer -->
+<div class="sheet-backdrop" id="bmSheet" onclick="if(event.target===this)closeSheets()">
+  <div class="sheet">
+    <div class="sheet-hdr">
+      <h3 id="shBmTitle">🔖 Saved Fasal Panna Pages</h3>
+      <button class="close-x" onclick="closeSheets()">✕</button>
+    </div>
+    <div id="bmToolbar" style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap"></div>
+    <div class="s-list" id="bmList"></div>
+  </div>
+</div>
+
+<!-- 2. Unified 3-Mode Share Hub -->
+<div class="sheet-backdrop" id="shareSheet" onclick="if(event.target===this)closeSheets()">
+  <div class="sheet">
+    <div class="sheet-hdr">
+      <h3 id="shShareTitle">📤 Share Fasal Panna</h3>
+      <button class="close-x" onclick="closeSheets()">✕</button>
+    </div>
+    <div class="share-tabs">
+      <button class="sh-tab on" id="shTabPage" onclick="switchShareMode('page')">📄 <span id="lblTabPage">This Page</span></button>
+      <button class="sh-tab" id="shTabCrop" onclick="switchShareMode('crop')">🌾 <span id="lblTabCrop">Whole Crop</span></button>
+      <button class="sh-tab" id="shTabApp" onclick="switchShareMode('app')">📲 <span id="lblTabApp">Share App</span></button>
+    </div>
+    <div class="qr-card" id="qrStandeeBox">
+      <div class="qr-canvas-wrap"><canvas id="appQrCanvas" width="160" height="160"></canvas></div>
+      <div class="qr-meta">
+        <h4 id="qrCardTitle">Fasal Panna — Scan to Open</h4>
+        <p id="qrCardDesc">Point any phone camera to open this offline-ready All-Crop, Weather &amp; Spray guide.</p>
+        <span class="qr-url-tag" id="qrUrlTag">https://shubh178.github.io/Fasal-Panna1.1/</span>
+      </div>
+    </div>
+    <div class="share-preview" id="sharePreviewBox"></div>
+    <div class="share-grid">
+      <button class="sh-opt native" onclick="shareViaSystem()">
+        <span class="si">📱</span>
+        <div><div id="lblSysShare">Share via Apps</div><small style="opacity:.75;font-weight:600">Android / iOS</small></div>
+      </button>
+      <a class="sh-opt primary" id="waDirectLink" target="_blank" rel="noopener" href="#">
+        <span class="si">💬</span>
+        <div><div id="lblWaMain">WhatsApp</div><small style="opacity:.85;font-weight:600" id="subWaMain">Send Advisory</small></div>
+      </a>
+      <button class="sh-opt" onclick="copyCardLink()">
+        <span class="si">🔗</span>
+        <div><div id="lblCopyLink">Copy Direct Link</div><small style="color:var(--mut);font-weight:600" id="subCopyLink">Opens exact view</small></div>
+      </button>
+      <button class="sh-opt" onclick="shareActiveVisualPng()">
+        <span class="si">🖼️</span>
+        <div><div id="lblShareImg">Visual Card (PNG)</div><small style="color:var(--mut);font-weight:600" id="subShareImg">Download / Share image</small></div>
+      </button>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button class="dbtn" style="flex:1;height:38px" onclick="copyFullText()">📋 <span id="lblCopyTxt">Copy Full Text</span></button>
+      <button class="dbtn" id="shInstallBtn" style="flex:1;height:38px;display:none;background:#dcfce7;border-color:#16a34a;color:#14532d" onclick="triggerInstall()">⬇ Install App</button>
+    </div>
+  </div>
+</div>
+
+<!-- 3. Farmer Symptom Feedback & Counter Partnership Sheet -->
+<div class="sheet-backdrop" id="feedbackSheet" onclick="if(event.target===this)closeSheets()">
+  <div class="sheet">
+    <div class="sheet-hdr">
+      <h3>💬 Ask Crop Query / Request a Crop</h3>
+      <button class="close-x" onclick="closeSheets()">✕</button>
+    </div>
+    <p style="font-size:.79rem;color:var(--mut);margin-bottom:10px">
+      Can't find your symptom, want a regional variety added, or run a Krishi Seva Kendra? Send your field note directly.
+    </p>
+    <div class="form-grid">
+      <div>
+        <label>Topic</label>
+        <select id="fbType">
+          <option value="Symptom / Unlisted Pest">🐛 Unlisted Pest / Disease</option>
+          <option value="New Crop Request">🌱 Request New Crop Panna</option>
+          <option value="Dose / Brand Check">💊 Dose or Brand Clarification</option>
+          <option value="Dealer Co-Branding Inquiry">🏪 Agri-Counter Co-Branding</option>
+        </select>
+      </div>
+      <div>
+        <label>Tehsil / Village</label>
+        <input type="text" id="fbVillage" placeholder="e.g. Chomu, Indore, Nashik">
+      </div>
+      <div class="form-full">
+        <label>Field Symptom or Message</label>
+        <textarea id="fbNote" placeholder="Describe leaf/pod/root symptom, crop age (days), or your counter name..."></textarea>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
+      <button class="dbtn share" style="height:40px" onclick="sendFeedbackWhatsApp()">💬 WhatsApp Desk</button>
+      <button class="dbtn nxt" style="height:40px" onclick="sendFeedbackGitHub()">📝 GitHub Community</button>
+    </div>
+    <button class="dbtn bm-on" style="width:100%;height:38px" onclick="closeSheets();openSheet('dealerSheet')">🏪 Agri-Input Dealer? Create Co-Branded Link →</button>
+  </div>
+</div>
+
+<!-- 4. Dealer / FPO Co-Branding Link Builder -->
+<div class="sheet-backdrop" id="dealerSheet" onclick="if(event.target===this)closeSheets()">
+  <div class="sheet">
+    <div class="sheet-hdr">
+      <h3>🏪 Counter Co-Branding Link Builder</h3>
+      <button class="close-x" onclick="closeSheets()">✕</button>
+    </div>
+    <p style="font-size:.78rem;color:var(--mut);margin-bottom:10px">
+      Generate a custom <strong>Fasal Panna</strong> link for any Krishi Seva Kendra or FPO. Cards and PNG slips automatically stamp their counter &amp; WhatsApp inquiry button.
+    </p>
+    <div class="form-grid">
+      <div class="form-full">
+        <label>Shop / FPO Name</label>
+        <input type="text" id="dlShop" placeholder="e.g. Shree Shyam Krishi Kendra" oninput="updateDealerLinkPreview()">
+      </div>
+      <div>
+        <label>WhatsApp Mobile (10-digit)</label>
+        <input type="tel" id="dlPhone" placeholder="e.g. 9829012345" maxlength="13" oninput="updateDealerLinkPreview()">
+      </div>
+      <div>
+        <label>Tehsil / Mandi</label>
+        <input type="text" id="dlLoc" placeholder="e.g. Chomu, Jaipur" oninput="updateDealerLinkPreview()">
+      </div>
+    </div>
+    <div class="url-out" id="dlUrlPreview">Enter shop name above to generate co-branded URL...</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px">
+      <button class="dbtn nxt" style="height:38px" onclick="copyDealerUrl()">🔗 Copy Shop Link</button>
+      <button class="dbtn bm-on" style="height:38px" onclick="previewDealerLive()">👁️ Test Live on App</button>
+    </div>
+    <button class="dbtn share" style="width:100%;height:40px" onclick="pitchDealerWhatsApp()">📲 Send Pitch + Live Demo Link on WhatsApp</button>
+  </div>
+</div>
+
+<!-- 5. Farm, All-India State/District, Regional Land Unit & PWA Sheet -->
+<div class="sheet-backdrop" id="setupSheet" onclick="if(event.target===this)closeSheets()">
+  <div class="sheet">
+    <div class="sheet-hdr">
+      <h3>⚙️ Farm, Region &amp; Spray Setup</h3><button class="install-mini" id="installMiniBtn" onclick="triggerInstall()">⬇ <span id="lblMiniInstall">Install App</span></button>
+      <button class="close-x" onclick="closeSheets()">✕</button>
+    </div>
+    <div class="form-grid" style="margin-bottom:8px">
+      <div class="form-full">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+          <label style="margin-bottom:0">State / UT (All 36 India)</label>
+          <button type="button" class="p-cta" style="padding:3px 9px;font-size:.7rem" onclick="requestGeoLocation(false)">📍 <span id="lblGpsDetectMini">Auto-Detect GPS</span></button>
+        </div>
+        <select id="stateSel" onchange="onStateDropdownChange(this.value)"></select>
+      </div>
+    </div>
+    <div class="belts" id="beltsBar"></div>
+    <div class="form-grid">
+      <div class="form-full">
+        <label id="lDist">District</label>
+        <select id="dist" onchange="onManualDistrictChange()"></select>
+      </div>
+      <div>
+        <label>Field Size</label>
+        <input type="number" id="area" value="1" min="0.25" step="0.25" oninput="saveAndRebuild()">
+      </div>
+      <div>
+        <label>Regional Land Unit</label>
+        <select id="unit" onchange="saveAndRebuild()"></select>
+      </div>
+      <div>
+        <label>Spray Tank</label>
+        <select id="tank" onchange="saveAndRebuild()">
+          <option value="15">15 L Knapsack</option>
+          <option value="16">16 L Battery Pump</option>
+          <option value="20">20 L Pump</option>
+          <option value="500">500 L Tractor Tank</option>
+        </select>
+      </div>
+      <div>
+        <label>Page Transition</label>
+        <select id="flipModeSel" onchange="setFlipMode(this.value)">
+          <option value="flip3d">📖 3D Panna Page Flip</option>
+          <option value="snap">↕️ Smooth Snap Scroll</option>
+        </select>
+      </div>
+      <div class="form-full">
+        <label>Tools, Co-Branding &amp; Helpline</label>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">
+          <button class="dbtn" id="shareAppTopBtn" style="background:#ecfdf5;color:#065f46" onclick="closeSheets();openAppShare()">📲 App QR</button>
+          <button class="dbtn" style="background:#fef3c7;color:#78350f" onclick="closeSheets();openSheet('dealerSheet')">🏪 Dealer</button>
+          <button class="dbtn" onclick="toggleSun()">☀️ Contrast</button>
+          <button class="dbtn" onclick="closeSheets();window.print()">🖨️ Print</button>
+        </div>
+      </div>
+    </div>
+    <div id="zoneNote" style="font-size:.78rem;color:var(--mut);background:#f8fafc;padding:8px 10px;border-radius:9px;border:1px solid #e2e8f0;margin-bottom:10px"></div>
+    <button class="dbtn share" style="width:100%;height:42px;font-size:.88rem" onclick="closeSheets()">✓ Apply &amp; Return to Pages</button>
+  </div>
+</div>
+
+<!-- 6. All-Crop Category, Brand, Molecule & Symptom Jump Sheet -->
+<div class="sheet-backdrop" id="searchSheet" onclick="if(event.target===this)closeSheets()">
+  <div class="sheet">
+    <div class="sheet-hdr">
+      <h3>🔍 All Crops, Brands, Pests &amp; Diseases</h3>
+      <button class="close-x" onclick="closeSheets()">✕</button>
+    </div>
+    <div class="cat-chips-bar" id="searchCatChips"></div>
+    <input type="text" class="s-input" id="qInput" placeholder="Search 45S46, Arize 6444, Saaho, Simodis, Exponus, Gracia, Mibelya, झुलसा..." oninput="renderSearchList()">
+    <div class="s-list" id="searchList"></div>
+  </div>
+</div>
+
+<!-- 7. Pan-India Geo-Tagging & Regional Hub Sheet -->
+<div class="sheet-backdrop" id="geoSheet" onclick="if(event.target===this)dismissGeoPrompt()">
+  <div class="sheet">
+    <div class="sheet-hdr">
+      <h3 id="shGeoTitle">📍 Pan-India Location &amp; Agro-Zone</h3>
+      <button class="close-x" onclick="dismissGeoPrompt()">✕</button>
+    </div>
+    <div class="geo-hero-box">
+      <div class="geo-status-row">
+        <div class="geo-radar">📍</div>
+        <div style="min-width:0;flex:1">
+          <div style="font-size:.92rem;font-weight:900;color:#14532d" id="geoSheetHeadline">Personalise for Your Field Location</div>
+          <div style="font-size:.75rem;color:#334155;line-height:1.35" id="geoSheetSub">Auto-detect your State, NARP agro-zone, regional land unit, live rainfall &amp; seasonal crops.</div>
+          <div class="geo-coords-pill" id="geoCoordsPill" style="display:none">🎯 --</div>
+        </div>
+      </div>
+      <button class="dbtn share" style="width:100%;height:42px;font-size:.86rem;margin-top:6px" onclick="requestGeoLocation(false)">
+        📍 <span id="lblAllowGpsBtn">Detect My Field Location (GPS)</span>
+      </button>
+    </div>
+
+    <div class="form-grid" style="margin-bottom:10px">
+      <div class="form-full">
+        <label>Select Any Indian State / UT (36)</label>
+        <select id="geoStateSel" onchange="onStateDropdownChange(this.value)"></select>
+      </div>
+    </div>
+
+    <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:10px 12px;margin-bottom:11px;font-size:.78rem">
+      <div style="font-weight:900;color:var(--p);margin-bottom:4px" id="geoIntelTitle">🌱 Active Zone Intelligence</div>
+      <div style="color:var(--txt);line-height:1.4;margin-bottom:5px" id="geoIntelWatch"></div>
+      <div style="color:var(--mut);font-size:.72rem;font-weight:700" id="geoIntelMeta"></div>
+    </div>
+
+    <div style="font-size:.69rem;font-weight:800;color:var(--mut);text-transform:uppercase;margin-bottom:5px" id="lblQuickBelts">
+      Or Instant-Test Pan-India Regional Hubs:
+    </div>
+    <div class="geo-quick-grid">
+      <button class="geo-qbtn" onclick="simulateFieldGps(26.9124,75.7873,'RJ')">📍 Jaipur (RJ)</button>
+      <button class="geo-qbtn" onclick="simulateFieldGps(22.7196,75.8577,'MP')">📍 Indore (MP)</button>
+      <button class="geo-qbtn" onclick="simulateFieldGps(19.9975,73.7898,'MH')">📍 Nashik (MH)</button>
+      <button class="geo-qbtn" onclick="simulateFieldGps(16.3067,80.4365,'AP')">📍 Guntur (AP)</button>
+      <button class="geo-qbtn" onclick="simulateFieldGps(13.1362,78.1291,'KA')">📍 Kolar (KA)</button>
+      <button class="geo-qbtn" onclick="simulateFieldGps(17.9689,79.5941,'TG')">📍 Warangal (TG)</button>
+      <button class="geo-qbtn" onclick="simulateFieldGps(25.7771,87.4753,'BR')">📍 Purnia (BR)</button>
+      <button class="geo-qbtn" onclick="simulateFieldGps(22.9088,88.3967,'WB')">📍 Hooghly (WB)</button>
+      <button class="geo-qbtn" onclick="simulateFieldGps(11.3410,77.7172,'TN')">📍 Erode (TN)</button>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:6px;border-top:1px solid #e2e8f0">
+      <label style="font-size:.73rem;font-weight:700;color:var(--mut);display:flex;align-items:center;gap:6px;cursor:pointer">
+        <input type="checkbox" id="chkShareGps" checked onchange="toggleShareGpsPref(this.checked)">
+        <span id="lblShareGpsChk">Stamp Geo-Tag on shared cards &amp; slips</span>
+      </label>
+      <button class="dbtn" style="height:34px;padding:0 12px" onclick="closeSheets();openSheet('setupSheet')">⚙️ <span id="lblAll41Btn">Farm Setup</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- 8. Floating Seasonal & Live Weather Advisory Pop-Up -->
+<div class="notif-popup" id="seasonalPopup" role="dialog" aria-label="Seasonal & Weather Advisory">
+  <div class="np-top">
+    <div class="np-badge-row">
+      <span class="np-tag" id="npSeasonBadge">RABI + WEATHER</span>
+      <span class="np-zone" id="npZoneLabel">Jaipur, RJ • Zone III-A</span>
+    </div>
+    <button class="np-close" onclick="closeSeasonalPopup()" title="Dismiss">✕</button>
+  </div>
+  <div class="np-tabs">
+    <button class="np-tab on" id="npTab0" onclick="switchNotifTab(0)">🌫️ <span id="lblNpTab0">Pest &amp; Zone</span></button>
+    <button class="np-tab" id="npTab1" onclick="switchNotifTab(1)">🌧️ <span id="lblNpTab1">Rain &amp; Spray</span></button>
+    <button class="np-tab" id="npTab2" onclick="switchNotifTab(2)">📈 <span id="lblNpTab2">Mandi &amp; MSP</span></button>
+  </div>
+  <div class="np-body">
+    <div class="np-title" id="npAlertTitle">Regional Crop &amp; Weather Watch</div>
+    <div class="np-desc" id="npAlertDesc">Loading seasonal &amp; live weather advisory...</div>
+    <div class="np-foot">
+      <div style="display:flex;gap:5px">
+        <button class="np-sec-btn" onclick="closeSeasonalPopup();openSheet('geoSheet')">📍 <span id="lblNpGps">Region</span></button>
+        <button class="np-sec-btn" onclick="closeSeasonalPopup();openSheet('weatherSheet')">🌦️ <span id="lblNpAsk">Weather</span></button>
+      </div>
+      <button class="np-cta" id="npPrimaryCta" onclick="onNotifPrimaryAction()">Open Panna →</button>
+    </div>
+  </div>
+</div>
+
+<!-- 9. Live Mandi Bhav & MSP Comparison Sheet -->
+<div class="sheet-backdrop" id="mandiSheet" onclick="if(event.target===this)closeSheets()">
+  <div class="sheet">
+    <div class="sheet-hdr">
+      <h3 id="shMandiTitle">📊 Regional Mandi Bhav &amp; MSP</h3>
+      <button class="close-x" onclick="closeSheets()">✕</button>
+    </div>
+    <div class="mandi-est-card">
+      <div class="mandi-est-top">
+        <div>
+          <div style="font-size:.67rem;font-weight:800;text-transform:uppercase;color:#a7f3d0;letter-spacing:.4px" id="mandiYardLbl">APMC • EST. HARVEST VALUE</div>
+          <div class="mandi-est-val" id="mandiEstValue">₹64,000 – ₹1,00,000</div>
+        </div>
+        <button class="p-cta" style="background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 10px" onclick="syncLiveMandiQuotes()">🔄 <span id="lblMandiSync">Sync Live</span></button>
+      </div>
+      <div style="font-size:.73rem;color:#ecfdf5;line-height:1.35" id="mandiEstSub"></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:.69rem;color:var(--mut);font-weight:700">
+      <span id="mandiSourceNote">● Agmarknet / Spot Ref (Dec 2026, ₹/Quintal)</span>
+      <button style="background:none;border:none;color:#059669;font-weight:800;cursor:pointer;font-size:.7rem" onclick="openSheet('geoSheet')">📍 Change Region</button>
+    </div>
+    <div class="mandi-list" id="mandiBoardList"></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <button class="dbtn share" style="height:38px" onclick="shareMandiBhavWhatsApp()">💬 <span id="lblShareMandiWa">Share Mandi Bhav</span></button>
+      <a class="dbtn" style="height:38px" target="_blank" rel="noopener" href="https://enam.gov.in/web/dashboard/trade-data">🌐 e-NAM / Agmarknet ↗</a>
+    </div>
+  </div>
+</div>
+
+<!-- 10. NEW: Live Weather Phenomena, 30-Day Rainfall Departure & Safe-Spray Sheet -->
+<div class="sheet-backdrop" id="weatherSheet" onclick="if(event.target===this)closeSheets()">
+  <div class="sheet">
+    <div class="sheet-hdr">
+      <h3 id="shWxTitle">🌦️ Weather, Rainfall &amp; Spray Window</h3>
+      <button class="close-x" onclick="closeSheets()">✕</button>
+    </div>
+
+    <div class="wx-hero" id="wxHeroBox">
+      <div class="wx-hero-top">
+        <div>
+          <div class="wx-temp-big" id="wxTempBig">🌤️ 22.4°C</div>
+          <div class="wx-cond-sub" id="wxCondSub">Partly Sunny • Semi-Arid East</div>
+        </div>
+        <span class="wx-spray-badge" id="wxSprayBadge">🟢 Safe Spray Window</span>
+      </div>
+      <div style="font-size:.75rem;line-height:1.36;opacity:.95" id="wxSprayReason"></div>
+      <div class="wx-kpi-grid">
+        <div class="wx-kpi"><small>Humidity</small><b id="wxKpiRh">62%</b></div>
+        <div class="wx-kpi"><small>Wind</small><b id="wxKpiWind">9.5 km/h</b></div>
+        <div class="wx-kpi"><small>6h Rain %</small><b id="wxKpiProb">10%</b></div>
+        <div class="wx-kpi"><small>7d Rain</small><b id="wxKpiRain7">1.5 mm</b></div>
+      </div>
+    </div>
+
+    <!-- Active Weather Phenomena & Crop Bio-Trigger Alerts -->
+    <div id="wxPhenomList"></div>
+
+    <!-- 30-Day Rainfall Pattern vs Zone Normal Bar Chart -->
+    <div class="rain-card" id="wxRainCard">
+      <div class="rain-hdr">
+        <strong style="font-size:.81rem;color:#0f172a" id="lblRainChartTitle">📊 30-Day Rainfall Pattern + 7d Forecast</strong>
+        <span class="rain-dep-tag normal" id="wxRainDepTag">Normal Pattern</span>
+      </div>
+      <div class="rain-bars" id="wxRainBars"></div>
+      <div style="font-size:.74rem;color:#334155;line-height:1.38" id="wxRainAdvice"></div>
+    </div>
+
+    <!-- 7-Day Daily Forecast Rail -->
+    <div style="font-size:.69rem;font-weight:900;color:var(--mut);text-transform:uppercase;margin-bottom:5px">📅 7-Day Field Forecast</div>
+    <div class="fc7-rail" id="wxFc7Rail"></div>
+
+    <!-- Field Weather Phenomena Simulator (Test Frost, Mawath Storm, Dry-Spell or Live Open-Meteo) -->
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:11px;padding:8px 10px;margin-bottom:10px">
+      <div style="font-size:.66rem;font-weight:800;color:var(--mut);text-transform:uppercase">Test Weather Phenomena Scenarios:</div>
+      <div class="sim-wx-grid">
+        <button class="geo-qbtn" onclick="triggerWeatherScenarioTest('live')">🌐 Live Open-Meteo</button>
+        <button class="geo-qbtn" onclick="triggerWeatherScenarioTest('frost_fog')">❄️ Frost &amp; Fog (3°C)</button>
+        <button class="geo-qbtn" onclick="triggerWeatherScenarioTest('mawath_wd')">⛈️ Mawath / WD Storm</button>
+        <button class="geo-qbtn" onclick="triggerWeatherScenarioTest('dry_heat')">🔥 Dry Spell &amp; Heat</button>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <button class="dbtn share" style="height:38px" onclick="shareWeatherWhatsApp()">💬 Share Weather Alert</button>
+      <button class="dbtn" style="height:38px" onclick="closeSheets();openSheet('feedbackSheet')">📝 Report Local Hail/Pest</button>
+    </div>
+  </div>
+</div>
+
+<!-- Photo Zoom Modal -->
+<div class="modal" id="imgModal" onclick="closeModal()">
+  <button class="modal-close" onclick="closeModal()">✕ Close</button>
+  <img id="modalPic" src="" alt="">
+  <div class="modal-cap" id="modalCap"></div>
+</div>
+
+<script defer src="./js/weather.js"></script>
+<script defer src="./js/data-loader.js"></script>
+<script defer src="./js/qr-share.js"></script>
+<script defer src="./js/app.js"></script>
+</body>
+</html>

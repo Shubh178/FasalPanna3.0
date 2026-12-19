@@ -1,0 +1,200 @@
+{
+  "id": "sesame",
+  "icon": "⚪",
+  "category": "Oilseeds",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Sesame (Til)",
+    "hi": "तिल"
+  },
+  "mandi": {
+    "modal": 12450,
+    "min": 11200,
+    "max": 13800,
+    "delta": 160,
+    "msp": 9846,
+    "mspSeason": "KMS 2026-27",
+    "yldRange": [
+      3,
+      5
+    ],
+    "comm": "Sesamum(Sesame,Gingelly,Til)"
+  },
+  "weatherTriggers": {
+    "rhMin": 82,
+    "tempMin": 24,
+    "tempMax": 33,
+    "alertCardId": "sesame_phyllody",
+    "msg": {
+      "en": "Waterlogging (>24h) causes Sesame Phytophthora blight; jassids spread Phyllody.",
+      "hi": "तिल में 24 घंटे भी पानी भरने से झुलसा/जड़ गलन होता है व हरा तेला फाइलोडी फैलाता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "RT-346, RT-351, RT-372 (Pali/Jodhpur/Nagaur/Sawai Madhopur)",
+      "win": "1 Jul – 25 Jul"
+    },
+    "MP": {
+      "var": "TKG-306, TKG-308, JTS-8 (Bundelkhand/Gwalior)",
+      "win": "1 Jul – 20 Jul"
+    },
+    "UP": {
+      "var": "Shekhar, Pragati, RT-351",
+      "win": "1 Jul – 25 Jul"
+    },
+    "GJ": {
+      "var": "GT-3, GT-5, GT-6 (White Export Sesame)",
+      "win": "25 Jun – 20 Jul"
+    }
+  },
+  "info": {
+    "win": "1 Jul – 25 Jul",
+    "seed": 1.2,
+    "spc": "30–45 × 15 cm",
+    "var": "RT-351, RT-372, GT-5, TKG-308",
+    "yld": {
+      "en": "3–5 Q/ac",
+      "hi": "3–5 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Mix 1.2 kg tiny seed with Trichoderma 10g/kg or Carbendazim+Mancozeb 2g/kg [Saaf] + Imidacloprid 5g/kg; mix with dry sand for even sowing",
+      "hi": "1.2 किग्रा बीज को ट्राइकोडर्मा 10g/kg या [Saaf] 2g/kg से उपचारित कर सूखी रेत में मिलाकर समान बोएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "SSP (16%P, 11%S)",
+        "hi": "एस.एस.पी."
+      },
+      "kg": 75,
+      "bag": 50,
+      "w": {
+        "en": "Basal for oil content",
+        "hi": "तेल % हेतु बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea",
+        "hi": "यूरिया"
+      },
+      "kg": 25,
+      "bag": 45,
+      "w": {
+        "en": "At 25–30 DAS after weeding",
+        "hi": "25–30 दिन निराई बाद"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "sesame_webworm",
+      "kind": "pest",
+      "stg": "20–70 DAS",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Top Shoot & Capsules",
+        "hi": "ऊपरी कोंपल व फली"
+      },
+      "phi": "15–21d",
+      "assetBase": "",
+      "t": {
+        "en": "Leaf Webber / Capsule Borer (Antigastra)",
+        "hi": "पत्ती लपेटक व फली छेदक"
+      },
+      "sym": {
+        "en": "Top young leaves webbed together with silk & black frass inside; pale green black-headed larvae boring flower buds & capsules. ETL: 2 webbed shoots/m².",
+        "hi": "ऊपरी पत्तियां जाले से बंधी होना व काले सिर वाली हरी इल्ली द्वारा फूल व फलियों में छेद करना। सीमा: 5–10% बंधे पौधे।"
+      },
+      "ipm": {
+        "en": "Pinch & crush early webbed top shoots during 25 DAS weeding; install 8 bird perches/ac and spray Neem 1500ppm at bud initiation.",
+        "hi": "25 दिन निराई के समय जाले से बंधी शुरुआती कोंपलें तोड़कर नष्ट करें व कली बनते समय नीम तेल छिड़कें।"
+      },
+      "look": {
+        "en": "Not Gall Fly (malformed swollen bud galls that fail to form capsules, without leaf webbing).",
+        "hi": "गॉल फ्लाई (कली मक्खी) में बिना जाले के कलियां फूलकर गांठ जैसी बन जाती हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 50,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG",
+          "grp": "IRAC 6",
+          "acre": 80,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sesame_phyllody",
+      "kind": "disease",
+      "stg": "35–75 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Floral Shoot",
+        "hi": "फूल शाखा व जड़"
+      },
+      "phi": "20d",
+      "assetBase": "",
+      "t": {
+        "en": "Phyllody (Green Broom) & Stem/Root Rot",
+        "hi": "फाइलोडी (पर्णगुच्छ) व तना-जड़ गलन"
+      },
+      "sym": {
+        "en": "Flowers transform into crowded leafy green witches'-broom bearing zero seed (spread by Jassids); charcoal-black basal stem rot in waterlogged pockets.",
+        "hi": "फूल दानों की जगह छोटी हरी पत्तियों के गुच्छे (झाड़ू जैसा) में बदलना (तेला द्वारा फैलाव); जलभराव में काला तना गलन।"
+      },
+      "ipm": {
+        "en": "CRITICAL: Sesame cannot tolerate standing water—keep drainage furrows open! Uproot & burn Phyllody plants immediately & control Jassid vector at 25–35 DAS.",
+        "hi": "सावधानी: तिल जलभराव सहन नहीं करता—तुरंत जल निकासी करें! फाइलोडी ग्रस्त पौधे उखाड़ें व वाहक हरा तेला नियंत्रित करें।"
+      },
+      "look": {
+        "en": "Not physiological flower drop from cloudy weather (normal petals drop, not leafy green flowers).",
+        "hi": "सामान्य फूल झड़ने में फूल हरी पत्तियों के गुच्छे में नहीं बदलते।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG (Phyllody Jassid Vector)",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Carbendazim 12% + Mancozeb 63% WP (Stem/Leaf Blight)",
+          "grp": "FRAC 1+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Saaf (UPL)",
+            "Sixer (Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}

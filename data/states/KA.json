@@ -1,0 +1,279 @@
+{
+  "code": "KA",
+  "name": {
+    "en": "Karnataka",
+    "hi": "कर्नाटक"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Karnataka",
+      "hi": "संपूर्ण कर्नाटक"
+    },
+    {
+      "id": "north",
+      "en": "🌶️ North Dry / Tur-Chilli",
+      "hi": "🌶️ उत्तर कर्नाटक"
+    },
+    {
+      "id": "south",
+      "en": "🍅 South / Kolar Horti",
+      "hi": "🍅 दक्षिण / कोलार बेल्ट"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.025,
+      "en": "Guntha (40=1Ac)",
+      "hi": "गुंठा (40=1 एकड़)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "KA_NORTH": {
+      "n": "KA-2/3/8 Northern Dry & Transition",
+      "r": "580–780 mm",
+      "soil": "Deep & Medium Black",
+      "sau": "UAS Dharwad / UAS Raichur Belt",
+      "c": [
+        "tur",
+        "chilli",
+        "cotton",
+        "maize",
+        "jowar",
+        "onion",
+        "pomegranate",
+        "sunflower",
+        "gram",
+        "soybean",
+        "sugarcane",
+        "groundnut"
+      ],
+      "monthlyRainMm": [
+        3,
+        4,
+        8,
+        26,
+        58,
+        108,
+        138,
+        128,
+        148,
+        98,
+        26,
+        7
+      ],
+      "rabi": {
+        "en": "Kalaburagi GI Tur, Maldandi Rabi Jowar, Gram & Vijayapura Anar belt: monitor Tur Pod Borer, Jowar Shoot Fly & Pomegranate Telya.",
+        "hi": "कलबुर्गी तूर, रबी ज्वार, चना व विजयपुरा अनार क्षेत्र: तूर फली छेदक व अनार तेल्या रोग की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Haveri Byadgi Chilli, Gadag Kharif Onion, Cotton & Maize belt: watch Chilli Black Thrips/Mites & Onion Twister.",
+        "hi": "ब्याडगी मिर्च, गदग प्याज, कपास व मक्का क्षेत्र: मिर्च में ब्लैक थ्रिप्स/माइट व प्याज झुलसा जांचें।"
+      },
+      "tip": {
+        "en": "Nipping Tur shoots at 45 DAS & sowing wilt-resistant TS-3R boosts Kalaburagi Redgram yields.",
+        "hi": "तूर (TS-3R) में 45 दिन पर कोंपल तुड़ाई करने से शाखाएं व फलियां अधिक लगती हैं।"
+      }
+    },
+    "KA_SOUTH": {
+      "n": "KA-5/6 Eastern & Southern Dry",
+      "r": "680–850 mm",
+      "soil": "Red Sandy-Clay Loam",
+      "sau": "UAS Bengaluru / IIHR Hessaraghatta / Kolar Belt",
+      "c": [
+        "tomato",
+        "maize",
+        "paddy",
+        "potato",
+        "sugarcane",
+        "onion",
+        "melon",
+        "banana",
+        "mango",
+        "cauliflower",
+        "groundnut"
+      ],
+      "monthlyRainMm": [
+        4,
+        6,
+        14,
+        45,
+        105,
+        78,
+        98,
+        122,
+        165,
+        145,
+        48,
+        14
+      ],
+      "rabi": {
+        "en": "Kolar-Chikkaballapur Tomato Hub: staked Arka Rakshak / Saaho Tomato—scout Tuta absoluta pinworm, Whitefly ToLCV & Late Blight.",
+        "hi": "कोलार टमाटर हब: स्टेकिंग वाले टमाटर में टुटा पिनवर्म, सफेद मक्खी व झुलसा रोग की नियमित निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Hassan Kharif Potato, Mandya Paddy-Sugarcane & Chitradurga Maize/Onion: watch Potato Late Blight & Maize FAW.",
+        "hi": "हासन खरीफ आलू, मांड्या धान-गन्ना व मक्का क्षेत्र: आलू पछेती झुलसा व मक्का फॉल आर्मीवर्म से बचाव करें।"
+      },
+      "tip": {
+        "en": "IIHR Vegetable Special micronutrient foliar spray on drip Tomato & Chilli cuts flower drop.",
+        "hi": "टमाटर व मिर्च में सूक्ष्म-तत्व (कैल्शियम-बोरॉन-जिंक) स्प्रे से फूल झड़ना रुकता है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Kalaburagi",
+      "hi": "कलबुर्गी",
+      "z": "KA_NORTH",
+      "b": "north",
+      "lat": 17.3297,
+      "lon": 76.8343
+    },
+    {
+      "en": "Haveri (Byadgi)",
+      "hi": "हावेरी (ब्याडगी)",
+      "z": "KA_NORTH",
+      "b": "north",
+      "lat": 14.7951,
+      "lon": 75.3991
+    },
+    {
+      "en": "Dharwad (Hubballi)",
+      "hi": "धारवाड़ (हुबली)",
+      "z": "KA_NORTH",
+      "b": "north",
+      "lat": 15.4589,
+      "lon": 75.0078
+    },
+    {
+      "en": "Belagavi",
+      "hi": "बेलगावी",
+      "z": "KA_NORTH",
+      "b": "north",
+      "lat": 15.8497,
+      "lon": 74.4977
+    },
+    {
+      "en": "Vijayapura",
+      "hi": "विजयपुरा",
+      "z": "KA_NORTH",
+      "b": "north",
+      "lat": 16.8302,
+      "lon": 75.71
+    },
+    {
+      "en": "Gadag",
+      "hi": "गदग",
+      "z": "KA_NORTH",
+      "b": "north",
+      "lat": 15.4315,
+      "lon": 75.6355
+    },
+    {
+      "en": "Raichur",
+      "hi": "रायचूर",
+      "z": "KA_NORTH",
+      "b": "north",
+      "lat": 16.2076,
+      "lon": 77.3463
+    },
+    {
+      "en": "Kolar",
+      "hi": "कोलार",
+      "z": "KA_SOUTH",
+      "b": "south",
+      "lat": 13.1362,
+      "lon": 78.1291
+    },
+    {
+      "en": "Chitradurga",
+      "hi": "चित्रदुर्ग",
+      "z": "KA_SOUTH",
+      "b": "south",
+      "lat": 14.2251,
+      "lon": 76.398
+    },
+    {
+      "en": "Hassan",
+      "hi": "हासन",
+      "z": "KA_SOUTH",
+      "b": "south",
+      "lat": 13.0033,
+      "lon": 76.1004
+    },
+    {
+      "en": "Mandya",
+      "hi": "मांड्या",
+      "z": "KA_SOUTH",
+      "b": "south",
+      "lat": 12.5218,
+      "lon": 76.8951
+    },
+    {
+      "en": "Mysuru",
+      "hi": "मैसूरु",
+      "z": "KA_SOUTH",
+      "b": "south",
+      "lat": 12.2958,
+      "lon": 76.6394
+    }
+  ],
+  "apmc": {
+    "Kolar": {
+      "en": "Kolar Tomato APMC",
+      "hi": "कोलार टमाटर मंडी",
+      "off": {
+        "tomato": 290,
+        "mango": 180,
+        "cauliflower": 90
+      }
+    },
+    "Haveri (Byadgi)": {
+      "en": "Byadgi International Chilli APMC",
+      "hi": "ब्याडगी मिर्च मंडी",
+      "off": {
+        "chilli": 4800,
+        "maize": 75,
+        "cotton": 110
+      }
+    },
+    "Kalaburagi": {
+      "en": "Kalaburagi GI Tur APMC",
+      "hi": "कलबुर्गी तूर मंडी",
+      "off": {
+        "tur": 280,
+        "jowar": 260,
+        "gram": 90
+      }
+    },
+    "Vijayapura": {
+      "en": "Vijayapura Anar-Pulse APMC",
+      "hi": "विजयपुरा अनार मंडी",
+      "off": {
+        "pomegranate": 450,
+        "sunflower": 110,
+        "maize": 60
+      }
+    },
+    "Gadag": {
+      "en": "Gadag / Hubballi Onion APMC",
+      "hi": "गदग प्याज मंडी",
+      "off": {
+        "onion": 220,
+        "groundnut": 130,
+        "cotton": 125
+      }
+    }
+  }
+}

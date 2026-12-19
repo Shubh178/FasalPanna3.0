@@ -1,0 +1,222 @@
+{
+  "id": "groundnut",
+  "icon": "🥜",
+  "category": "Oilseeds",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Groundnut",
+    "hi": "मूंगफली"
+  },
+  "mandi": {
+    "modal": 7590,
+    "min": 6950,
+    "max": 8250,
+    "delta": 80,
+    "msp": 7517,
+    "mspSeason": "KMS 2026-27",
+    "yldRange": [
+      8,
+      14
+    ],
+    "comm": "Groundnut"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 22,
+    "tempMax": 32,
+    "alertCardId": "groundnut_tikka",
+    "msg": {
+      "en": "Continuous wet canopy (>80% RH) triggers Groundnut Tikka Leaf Spot.",
+      "hi": "लगातार नमी (>80% RH) से मूंगफली में टिक्का पत्ती धब्बा रोग फैलता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "RG-382, HNG-10, HNG-69, Girnar-4",
+      "win": "Jun – Early Jul"
+    },
+    "GJ": {
+      "var": "GG-20, GJG-22, GJG-32, TG-37A (JAU)",
+      "win": "15 Jun – 10 Jul"
+    },
+    "MH": {
+      "var": "Phule Unnati, TAG-24, JL-501",
+      "win": "20 Jun – 10 Jul"
+    },
+    "MP": {
+      "var": "JGN-3, TG-37A, Girnar-4",
+      "win": "20 Jun – 10 Jul"
+    }
+  },
+  "info": {
+    "win": "Jun – Early Jul",
+    "seed": 35,
+    "spc": "30 × 10 cm",
+    "var": "RG-382, HNG-10, HNG-69, Girnar-4",
+    "yld": {
+      "en": "8–14 Q/ac",
+      "hi": "8–14 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Tebuconazole 2% DS 1.5g/kg [Raxil Easy] + Imidacloprid 600 FS 2ml/kg [Gaucho] for White Grub",
+      "hi": "कॉलर रॉट हेतु [Raxil Easy] 1.5g/kg + सफेद लट हेतु [Gaucho] 2ml/kg बीज उपचार"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "SSP or DAP",
+        "hi": "SSP या DAP"
+      },
+      "kg": 45,
+      "bag": 50,
+      "w": {
+        "en": "Basal at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Gypsum (Ca+S)",
+        "hi": "जिप्सम"
+      },
+      "kg": 100,
+      "bag": 50,
+      "w": {
+        "en": "At pegging (35–40 DAS) for pod fill",
+        "hi": "सुई बनते समय (35–40 दिन)"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "groundnut_white_grub",
+      "kind": "pest",
+      "stg": "15–70 DAS",
+      "organ": "root",
+      "organLbl": {
+        "en": "Taproot & Pods",
+        "hi": "जड़ व मूंगफली"
+      },
+      "phi": "30d",
+      "assetBase": "groundnut-white-grub",
+      "t": {
+        "en": "White Grub (Safed Lat)",
+        "hi": "सफेद लट (व्हाइट ग्रब)"
+      },
+      "sym": {
+        "en": "Plants wilt & die in continuous row stretches; uprooting shows C-shaped creamy grubs & bitten taproots. ETL: 1 grub/m².",
+        "hi": "कतार में लगातार पौधे सूखना; उखाड़ने पर कटी जड़ व 'C' आकार की सफेद लट दिखना।"
+      },
+      "ipm": {
+        "en": "Gaucho seed coat is primary defence; set light traps & Anisole lures on Khejri/Neem trees for 4 nights after 1st monsoon rain.",
+        "hi": "Gaucho बीज उपचार प्राथमिक बचाव; पहली मानसून बारिश बाद खेजड़ी/नीम पर प्रकाश पाश व एनिसोल स्पंज लगाएं।"
+      },
+      "look": {
+        "en": "Not Collar Rot (black sooty fungal rot at stem neck, root not bitten clean).",
+        "hi": "कॉलर रॉट में तना जमीन के पास काला सड़ता है, जड़ दांतों से कटी नहीं होती।"
+      },
+      "meds": [
+        {
+          "tech": "Imidacloprid 17.8% SL (Root-zone drench)",
+          "grp": "IRAC 4A",
+          "acre": 120,
+          "unit": "ml",
+          "water": 250,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)",
+            "Media (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Fipronil 0.3% GR (Moist soil sand mix)",
+          "grp": "IRAC 2B",
+          "acre": 6000,
+          "unit": "g",
+          "water": 0,
+          "brands": [
+            "Regent GR (Bayer)",
+            "Fax GR (Dhanuka)",
+            "Agadi GR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "groundnut_tikka",
+      "kind": "disease",
+      "stg": "35–85 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Lower Canopy",
+        "hi": "निचली पत्तियां"
+      },
+      "phi": "16–34d",
+      "assetBase": "groundnut-tikka",
+      "t": {
+        "en": "Tikka Leaf Spot Complex",
+        "hi": "टिक्का रोग (पत्ती धब्बा)"
+      },
+      "sym": {
+        "en": "Dark brown circular spots with yellow halo on upper leaf & black spots below causing leaf drop. ETL: 10–15% lower leaves.",
+        "hi": "पीले घेरे वाले गहरे भूरे गोल धब्बे व पत्ती झड़ना। सीमा: निचली पत्तियों पर 10–15% धब्बे।"
+      },
+      "ipm": {
+        "en": "Rotate groundnut; enrich furrow FYM with 2 kg Trichoderma; use 200+ L water/ac to penetrate dense lower canopy.",
+        "hi": "फसल चक्र अपनाएं; निचली पत्तियों तक दवा पहुंचाने हेतु 200+ लीटर पानी/एकड़ लगाएं।"
+      },
+      "look": {
+        "en": "Not Rust (orange-red pustules underneath; dried leaves stay attached).",
+        "hi": "रतुआ में पत्ती के नीचे लाल-नारंगी दाने उभरते हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Difenoconazole 25% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Score (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Metiram 70% WG",
+          "grp": "FRAC M03",
+          "acre": 800,
+          "unit": "g",
+          "water": 220,
+          "brands": [
+            "Polyram (BASF)"
+          ]
+        },
+        {
+          "tech": "Tebuconazole 25.9% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Folicur (Bayer)",
+            "Orius (Adama)"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 11% + Tebuconazole 18.3% SC",
+          "grp": "FRAC 11+3",
+          "acre": 250,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Custodia (Adama)",
+            "Spectrum"
+          ]
+        }
+      ]
+    }
+  ]
+}

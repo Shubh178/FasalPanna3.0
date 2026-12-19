@@ -1,0 +1,262 @@
+{
+  "id": "brinjal",
+  "icon": "🍆",
+  "category": "Vegetables",
+  "season": {
+    "en": "Kharif/Rabi",
+    "hi": "खरीफ/रबी"
+  },
+  "name": {
+    "en": "Brinjal (Eggplant)",
+    "hi": "बैंगन"
+  },
+  "mandi": {
+    "modal": 1950,
+    "min": 1400,
+    "max": 2550,
+    "delta": 80,
+    "msp": 0,
+    "mspSeason": "Horticulture Spot",
+    "yldRange": [
+      100,
+      170
+    ],
+    "comm": "Brinjal"
+  },
+  "weatherTriggers": {
+    "rhMin": 75,
+    "tempMin": 22,
+    "tempMax": 34,
+    "alertCardId": "brinjal_sfb",
+    "msg": {
+      "en": "Warm humid weather (24–32°C) accelerates Brinjal Shoot & Fruit Borer generation cycles.",
+      "hi": "गर्म व उमस भरे मौसम (24–32°C) में बैंगन तना व फल छेदक इल्ली का चक्र तेजी से बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "WB": {
+      "var": "VNR-212, East-West Bhangar, Muktakeshi, Makra, Pusa Purple Long",
+      "win": "Jun–Jul & Oct–Nov"
+    },
+    "MH": {
+      "var": "Mahyco Kalpataru / Ajay, Manjari Gota, Phule Harit, Krishna",
+      "win": "Jun–Jul & Oct–Dec"
+    },
+    "GJ": {
+      "var": "GOB-1, GJBH-4, Ravaiya Hybrids",
+      "win": "Jul–Aug & Oct–Nov"
+    },
+    "UP": {
+      "var": "Kashi Taru, Kashi Sandesh (IIVR), Pusa Purple Round, Navkiran",
+      "win": "Jun–Jul & Nov"
+    },
+    "RJ": {
+      "var": "Sungro Navkiran, VNR-218, Pusa Uttam, Kashi Taru",
+      "win": "Jul–Aug & Nov–Feb"
+    },
+    "MP": {
+      "var": "Kashi Sandesh, VNR-218, Navkiran",
+      "win": "Jun–Jul & Oct–Nov"
+    },
+    "OD": {
+      "var": "VNR-212, VNR Utkal, Utkal Tarini, Utkal Anushree (OUAT Wilt-Resistant)",
+      "win": "Jun–Jul & Oct–Nov"
+    }
+  },
+  "info": {
+    "win": "Jun–Aug & Oct–Jan (Transplant)",
+    "seed": 0.14,
+    "spc": "75–90 × 60 cm",
+    "var": "VNR-212 / VNR-218, Sungro Navkiran, Mahyco MEBH-10 / Kalpataru, Seminis Manjari, Kashi Sandesh",
+    "yld": {
+      "en": "100–170 Q/ac",
+      "hi": "100–170 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Treat 140g hybrid seed with Trichoderma 10g/kg; incorporate 100 kg Neem Cake + 2 kg Trichoderma + Pseudomonas in bed FYM against bacterial wilt & nematodes",
+      "hi": "140g बीज को ट्राइकोडर्मा 10g/kg से उपचारित करें; उकठा व सूत्रकृमि बचाव हेतु बेड में 100 किग्रा नीम खली व ट्राइकोडर्मा मिलाएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP + Neem Cake",
+        "hi": "DAP + पोटाश + नीम खली"
+      },
+      "kg": 80,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 30kg MOP basal in ridges",
+        "hi": "रोपाई बेड में 50kg DAP + 30kg पोटाश"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea / 19:19:19 Splits",
+        "hi": "यूरिया / घुलनशील खाद"
+      },
+      "kg": 60,
+      "bag": 45,
+      "w": {
+        "en": "3 splits at 30, 55 & 80 DAT after pickings",
+        "hi": "30, 55 व 80 दिन तुड़ाई बाद"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "brinjal_sfb",
+      "kind": "pest",
+      "stg": "20–140 DAT",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Top Shoot & Fruits",
+        "hi": "कोमल तना व बैंगन फल"
+      },
+      "phi": "3–5d",
+      "assetBase": "",
+      "t": {
+        "en": "Shoot & Fruit Borer (Leucinodes — काना बैंगन)",
+        "hi": "तना एवं फल छेदक इल्ली (काना बैंगन कीट)"
+      },
+      "sym": {
+        "en": "Drooping wilted terminal shoots early on; pinkish-white larvae boring into fruits & plugging tiny entry holes with dark excreta. ETL: 12 moths/trap/week or >5% wilted shoots.",
+        "hi": "शुरुआत में ऊपरी कोमल कोंपल मुरझाकर लटकना; बाद में बैंगन फलों में छेद जो काले मल से बंद दिखता है व अंदर गुलाबी इल्ली।"
+      },
+      "ipm": {
+        "en": "MANDATORY IPM: Install 12–15 Lucilure funnel/water traps/ac from 20 DAT; clip drooping shoots 2 cm below bore hole EVERY week & bury bored brinjals (never dump on bunds!).",
+        "hi": "अनिवार्य उपाय: 20 दिन से 12–15 ल्यूसील्योर फेरोमोन ट्रैप/एकड़ लगाएं; हर सप्ताह मुरझाई कोंपल 2 सेमी नीचे से काटकर व काने बैंगन गड्ढे में दबाएं (मेड़ पर न फेंकें!)।"
+      },
+      "look": {
+        "en": "Bacterial Wilt makes the WHOLE plant wilt suddenly while shoot tip lacks any bore hole.",
+        "hi": "जीवाणु उकठा में बिना छेद के पूरा पौधा अचानक हरा-हरा ही मुरझा जाता है।"
+      },
+      "meds": [
+        {
+          "tech": "Spinetoram 11.7% SC (Short PHI — Rotate!)",
+          "grp": "IRAC 5",
+          "acre": 180,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 80,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG",
+          "grp": "IRAC 6",
+          "acre": 80,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Broflanilide 20% SC (1d PHI — Shoot/Fruit Borer & Thrips)",
+          "grp": "IRAC 30",
+          "acre": 50,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Brofreya (PI Industries)"
+          ]
+        },
+        {
+          "tech": "Broflanilide 300 g/L SC",
+          "grp": "IRAC 30",
+          "acre": 25,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Exponus (BASF)"
+          ]
+        },
+        {
+          "tech": "Fluxametamide 10% w/w EC",
+          "grp": "IRAC 30",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Gracia (Godrej Agrovet)"
+          ]
+        },
+        {
+          "tech": "Isocycloseram 9.2% w/w DC",
+          "grp": "IRAC 30",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Simodis (Syngenta)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brinjal_little_leaf",
+      "kind": "disease",
+      "stg": "30–110 DAT",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Canopy & Stem",
+        "hi": "पत्तियां व फल"
+      },
+      "phi": "7d",
+      "assetBase": "",
+      "t": {
+        "en": "Little Leaf (Chhoti Patti), Jassids & Phomopsis Blight",
+        "hi": "छोटी पत्ती रोग (लिटिल लीफ), तेला व फोमोप्सिस झुलसा"
+      },
+      "sym": {
+        "en": "Leaves shrink into tiny pale-green clustered witches'-broom bearing zero fruits (spread by Jassid hoppers); circular sunken pale-brown fruit rot rings (Phomopsis).",
+        "hi": "पत्तियां अत्यंत छोटी व गुच्छेदार झाड़ू जैसी होकर फल न लगना (हरा तेला द्वारा फैलाव); फलों पर धंसे भूरे गोल सड़न धब्बे।"
+      },
+      "ipm": {
+        "en": "Uproot & destroy Little-Leaf plants the day they appear (cannot be cured once infected); set 12 yellow sticky traps/ac to control Jassids & Whiteflies.",
+        "hi": "छोटी पत्ती ग्रस्त पौधा ठीक नहीं होता—दिखते ही उखाड़कर नष्ट करें तथा वाहक हरा तेला रोकने हेतु 12 पीले ट्रैप लगाएं।"
+      },
+      "look": {
+        "en": "Red Spider Mite causes fine bronzed webbing under normal-sized leaves in hot weather.",
+        "hi": "लाल मकड़ी में सामान्य आकार की पत्ती के नीचे बारीक जाला व तांबे जैसा रंग दिखता है।"
+      },
+      "meds": [
+        {
+          "tech": "Flonicamid 50% WG (Jassid & Whitefly Vector)",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Ulala (UPL)"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC (Phomopsis Blight)",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Amistar Top (Syngenta)",
+            "Godewa Super"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "jeera",
+  "icon": "🌿",
+  "category": "Spices",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Jeera (Cumin)",
+    "hi": "जीरा"
+  },
+  "mandi": {
+    "modal": 24600,
+    "min": 21800,
+    "max": 27400,
+    "delta": 310,
+    "msp": 0,
+    "mspSeason": "Unjha/Jodhpur Spot",
+    "yldRange": [
+      3,
+      5
+    ],
+    "comm": "Cummin Seed(Jeera)"
+  },
+  "weatherTriggers": {
+    "rhMin": 76,
+    "tempMin": 10,
+    "tempMax": 24,
+    "alertCardId": "jeera_blight_wilt",
+    "msg": {
+      "en": "CRITICAL: Morning fog, cloudy skies or winter drizzle (>76% RH) triggers rapid Jeera Alternaria Blight ('Kalia').",
+      "hi": "गंभीर अलर्ट: घना कोहरा, बादल या मावठ बूंदाबांदी (>76% RH) जीरे में 'कालिया' झुलसा (अल्टरनेरिया ब्लाइट) को तेजी से फैलाती है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "GC-4 (Wilt Tolerant), RZ-209, RZ-223, RZ-345 (Jodhpur/Barmer/Jalore/Nagaur/Jaisalmer/Pali)",
+      "win": "10 Nov – 5 Dec"
+    },
+    "GJ": {
+      "var": "Gujarat Cumin-4 (GC-4), GC-3, GC-5 (Unjha/Banaskantha/Patan/Surendranagar/Kutch)",
+      "win": "1 Nov – 30 Nov"
+    },
+    "MP": {
+      "var": "GC-4, Jawahar Cumin (Neemuch/Mandsaur/Ratlam)",
+      "win": "10 Nov – 30 Nov"
+    }
+  },
+  "info": {
+    "win": "1 Nov – 5 Dec (Cool Dry Soil <26°C)",
+    "seed": 5.0,
+    "spc": "22.5–30 cm Line Sowing",
+    "var": "GC-4 (Gujarat Cumin-4), Avani / Western Research GC-4, Kohinoor, RZ-209, RZ-223",
+    "yld": {
+      "en": "3–5 Q/ac",
+      "hi": "3–5 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Coat 5 kg seed with Carboxin+Thiram 2.5g/kg [Vitavax Power] or Trichoderma 10g/kg [Bioderma] + Fipronil 4ml/kg; apply 2.5 kg Trichoderma in 100 kg moist FYM pre-sowing",
+      "hi": "उकठा बचाव हेतु 5 किग्रा बीज को [Vitavax Power] 2.5g/kg या ट्राइकोडर्मा 10g/kg से उपचारित करें व 2.5 किग्रा ट्राइकोडर्मा गोबर खाद में मिलाकर खेत में दें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + Bentonite Sulphur",
+        "hi": "DAP + सल्फर"
+      },
+      "kg": 40,
+      "bag": 50,
+      "w": {
+        "en": "30kg DAP + 10kg Sulphur basal at bed prep",
+        "hi": "बुवाई पर 30kg DAP + 10kg सल्फर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (Light Top-Dress)",
+        "hi": "यूरिया (हल्की खुराक)"
+      },
+      "kg": 25,
+      "bag": 45,
+      "w": {
+        "en": "At 30–35 DAS irrigation (excess N invites Blight!)",
+        "hi": "30–35 दिन सिंचाई पर (अधिक यूरिया से झुलसा बढ़ता है)"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "jeera_blight_wilt",
+      "kind": "disease",
+      "stg": "30–90 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Umbels, Tips & Root",
+        "hi": "फूल छतरी व जड़"
+      },
+      "phi": "15–20d",
+      "assetBase": "",
+      "t": {
+        "en": "Alternaria Blight ('Kalia' / झुलसा) & Fusarium Wilt",
+        "hi": "कालिया झुलसा (अल्टरनेरिया ब्लाइट) व उकठा (विल्ट)"
+      },
+      "sym": {
+        "en": "Drooping shoot tips turning dark brown-black like burnt charcoal within 3–4 days of fog/cloudy drizzle ('Kalia' Blight); green seedlings wilting & drying in patches at 25–45 DAS (Wilt).",
+        "hi": "कोहरे व बादल के 3–4 दिन में ऊपरी टहनियां व छतरी झुककर कोयले जैसी काली पड़ना ('कालिया' झुलसा); टुकड़ों में पौधे मुरझाकर सूखना (उकठा)।"
+      },
+      "ipm": {
+        "en": "Sow wilt-tolerant GC-4 on 3-year rotation (Mustard/Bajra—never Jeera after Jeera!); NEVER irrigate Jeera when skies are cloudy or foggy—moisture spike triggers instant Blight!",
+        "hi": "उकठा रोधी GC-4 किस्म 3-वर्षीय फसल चक्र में बोएं; बादल या घने कोहरे वाले दिन जीरे में सिंचाई बिल्कुल न करें (नमी बढ़ते ही कालिया फैलता है)!"
+      },
+      "look": {
+        "en": "Frost injury whitens/browns exposed top canopy overnight after <3°C clear night without sticky spore lesions.",
+        "hi": "पाला नुकसान साफ ठंडी रात (<3°C) के बाद अचानक होता है, बादल-कोहरे से नहीं।"
+      },
+      "meds": [
+        {
+          "tech": "Azoxystrobin 11% + Tebuconazole 18.3% SC",
+          "grp": "FRAC 11+3",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Custodia (Adama)"
+          ]
+        },
+        {
+          "tech": "Kresoxim-methyl 44.3% SC (Blight Preventive/Early)",
+          "grp": "FRAC 11",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Ergon (BASF)"
+          ]
+        },
+        {
+          "tech": "Mancozeb 75% WP (35 DAS Protective)",
+          "grp": "FRAC M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeera_aphid_pm",
+      "kind": "pest",
+      "stg": "45–85 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Blooming Umbels",
+        "hi": "फूल छतरी व दाना"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Cumin Aphid (Chepa), Thrips & Powdery Mildew",
+        "hi": "माहू (चेपा), थ्रिप्स व छाछ्या (पाउडरी मिल्ड्यू)"
+      },
+      "sym": {
+        "en": "Green-black aphids & tiny thrips sucking sap from tender umbels leaving sticky honeydew & chaffy blackened seed; white flour-like powder covering umbels in warm Feb (Chhachhiya).",
+        "hi": "फूल छतरियों पर माहू व थ्रिप्स का चिपचिपा जमाव; फरवरी गर्माहट में छतरी व दानों पर सफेद आटे जैसा पाउडर (छाछ्या)।"
+      },
+      "ipm": {
+        "en": "Install 10 yellow + 5 blue sticky traps/ac at 40 DAS; spray in late afternoon after 3:30 PM to protect honeybee pollination.",
+        "hi": "40 दिन पर 10 पीले व 5 नीले चिपचिपे ट्रैप लगाएं तथा परागण बचाने हेतु शाम 3:30 बजे बाद ही स्प्रे करें।"
+      },
+      "look": {
+        "en": "Morning dew glittering on umbels dries cleanly by 10 AM without sticky honeydew or white fungal powder.",
+        "hi": "सुबह की सामान्य ओस धूप निकलने पर सूख जाती है, चिपचिपी या सफेद पाउडर जैसी नहीं रहती।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG (Aphid & Thrips)",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Flonicamid 50% WG (Heavy Aphid)",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Ulala (UPL)"
+          ]
+        },
+        {
+          "tech": "Wettable Sulphur 80% WDG (Powdery Mildew)",
+          "grp": "FRAC M02",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Thiovit (Syngenta)",
+            "Sulfex (UPL)",
+            "Cosavet"
+          ]
+        }
+      ]
+    }
+  ]
+}

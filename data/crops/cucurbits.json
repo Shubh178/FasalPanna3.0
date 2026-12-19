@@ -1,0 +1,222 @@
+{
+  "id": "cucurbits",
+  "icon": "🥒",
+  "category": "Vegetables",
+  "season": {
+    "en": "Zaid/Kharif",
+    "hi": "जायद/खरीफ"
+  },
+  "name": {
+    "en": "Gourds & Cucurbits",
+    "hi": "लौकी, करेला व बेलदार सब्जी"
+  },
+  "mandi": {
+    "modal": 2100,
+    "min": 1450,
+    "max": 2850,
+    "delta": 60,
+    "msp": 0,
+    "mspSeason": "Horticulture Spot",
+    "yldRange": [
+      90,
+      160
+    ],
+    "comm": "Bottle Gourd / Bitter Gourd"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 20,
+    "tempMax": 32,
+    "alertCardId": "cucurbit_downy_virus",
+    "msg": {
+      "en": "Humid cloudy spells (>80% RH) trigger rapid Cucurbit Downy Mildew & Fruit Fly stings.",
+      "hi": "बादल व नमी (>80% RH) रहने पर बेलदार सब्जियों में डाउनी मिल्ड्यू व फल मक्खी डंक का प्रकोप बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "UP": {
+      "var": "Kashi Ganga, Pusa Naveen, Samrat, Warad (Bottle Gourd); Prachi, Aman (Bitter Gourd)",
+      "win": "Feb–Mar (Zaid) & Jun–Jul"
+    },
+    "RJ": {
+      "var": "Pusa Naveen, Arka Bahar, Warad, Alok (Turai) — Jaipur/Tonk/Ajmer/Kota/Alwar",
+      "win": "Feb–Mar & Jun–Jul"
+    },
+    "MP": {
+      "var": "Warad, Samrat, Pusa Naveen, Prachi",
+      "win": "Feb–Mar & Jun–Jul"
+    },
+    "MH": {
+      "var": "Samrat, Warad, Phule Green Gold (Bitter Gourd)",
+      "win": "Jan–Feb & Jun–Jul"
+    },
+    "BR": {
+      "var": "Kashi Ganga, Rajendra Chamatkar, Pusa Naveen (Diara & Trellis Belt)",
+      "win": "Feb–Mar & Jun–Jul"
+    }
+  },
+  "info": {
+    "win": "Feb–Mar (Zaid) & Jun–Jul (Kharif)",
+    "seed": 1.2,
+    "spc": "2.0–2.5 m × 60 cm (Machan Trellis)",
+    "var": "Mahyco Warad, Seminis Samrat, VNR Haruna (Lauki); East-West Prachi / Palee, US-1315 (Karela); Naga / Alok (Turai)",
+    "yld": {
+      "en": "90–160 Q/ac",
+      "hi": "90–160 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Soak thick gourd seeds 12h in water, wrap in moist gunny bag 24h for sprouting & dress with Carbendazim 2g/kg + Imidacloprid 3ml/kg",
+      "hi": "कठोर बीज को 12 घंटे पानी में भिगोकर 24 घंटे गीले बोरे में अंकुरित करें व कार्बेंडाजिम 2g/kg से उपचारित करें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP Pit/Bed Basal",
+        "hi": "DAP + पोटाश"
+      },
+      "kg": 75,
+      "bag": 50,
+      "w": {
+        "en": "45kg DAP + 30kg MOP with well-rotted FYM",
+        "hi": "बेड/थाले में 45kg DAP + 30kg पोटाश"
+      }
+    },
+    {
+      "n": {
+        "en": "19:19:19 + Boron (3G Boost)",
+        "hi": "घुलनशील खाद + बोरॉन"
+      },
+      "kg": 25,
+      "bag": 25,
+      "w": {
+        "en": "Drip splits + 2g/L Boron at 5-leaf stage for female flowers",
+        "hi": "मादा फूल बढ़ाने हेतु 3G कटिंग व 2g/L बोरॉन स्प्रे"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "cucurbit_fruitfly",
+      "kind": "pest",
+      "stg": "10–95 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Young Tender Gourds",
+        "hi": "छोटे कोमल फल"
+      },
+      "phi": "3–5d",
+      "assetBase": "",
+      "t": {
+        "en": "Melon Fruit Fly (Dunk / डंक) & Red Pumpkin Beetle",
+        "hi": "फल मक्खी (डंक से फल सड़न) व लाल भृंग"
+      },
+      "sym": {
+        "en": "Pin-hole resinous brown drop on baby gourd—fruit bends, turns yellow & rots with white jumping maggots inside! Orange-red beetles cutting shot-holes on 2–4 leaf seedlings.",
+        "hi": "छोटी लौकी/करेले पर डंक से भूरा गोंद निकलना, फल टेढ़ा होकर पीला पड़ना व अंदर सफेद इल्लियां (मैगट) पड़ना!"
+      },
+      "ipm": {
+        "en": "Hang 10 Cue-Lure pheromone traps/ac at flowering! Collect & bury stung fallen gourds daily; apply Jaggery (50g) + Spinosad (0.3ml) bait spots on lower leaves (protects morning bees!).",
+        "hi": "फूल आते ही 10 क्यू-ल्योर (Cue-Lure) फल मक्खी ट्रैप/एकड़ टांगें! डंक लगे पीले फल रोज तोड़कर जमीन में दबाएं व गुड़+दवा बेट स्पॉट लगाएं।"
+      },
+      "look": {
+        "en": "Unpollinated female flowers shrivel cleanly from tip without resinous puncture drop or internal maggots.",
+        "hi": "परागण न होने से सूखने वाले छोटे फलों में डंक का गोंद या अंदर सफेद कीड़े नहीं होते।"
+      },
+      "meds": [
+        {
+          "tech": "Cyantraniliprole 10.26% OD",
+          "grp": "IRAC 28",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Benevia (FMC)"
+          ]
+        },
+        {
+          "tech": "Spinosad 45% SC (Bait / Evening Spot Spray)",
+          "grp": "IRAC 5",
+          "acre": 75,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tracer (Corteva)",
+            "Spintor (Bayer)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cucurbit_downy_virus",
+      "kind": "disease",
+      "stg": "30–90 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Vine Leaves",
+        "hi": "बेल की पत्तियां"
+      },
+      "phi": "5–7d",
+      "assetBase": "",
+      "t": {
+        "en": "Downy Mildew, Powdery Mildew & Mosaic Virus",
+        "hi": "डाउनी मिल्ड्यू (कोणीय धब्बा), छाछ्या व मोज़ेक वायरस"
+      },
+      "sym": {
+        "en": "Angular yellow checkerboard squares bounded by veins on upper leaf turning brown quickly (Downy Mildew); white floury powder (Powdery); dark-green blistered narrow leaves (Mosaic).",
+        "hi": "पत्ती के ऊपर नसों से घिरे चौकोर पीले धब्बे जो तेजी से भूरे सूखते हैं (डाउनी मिल्ड्यू); सफेद पाउडर (छाछ्या); सिकुड़ी फफोलेदार पत्तियां (मोज़ेक)।"
+      },
+      "ipm": {
+        "en": "Train vines onto overhead bamboo-wire Machan trellis for airflow & straight clean fruits; install 12 yellow sticky traps/ac & rogue early mosaic vines.",
+        "hi": "बेलों को बांस-तार के मचान पर चढ़ाएं (हवा-धूप लगती है व फल सीधे साफ बनते हैं); 12 पीले ट्रैप लगाएं।"
+      },
+      "look": {
+        "en": "CAUTION: Many gourds (especially Bottle Gourd/Muskmelon) suffer sulphur scorch in >32°C heat—prefer systemic fungicides over raw Sulphur!",
+        "hi": "सावधानी: बेलदार सब्जियों पर तेज धूप में गंधक (सल्फर) से पत्तियां जल जाती हैं—सिस्टमिक फफूंदनाशी चुनें!"
+      },
+      "meds": [
+        {
+          "tech": "Cymoxanil 8% + Mancozeb 64% WP (Downy Mildew)",
+          "grp": "FRAC 27+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Curzate M8 (Corteva)",
+            "Moximate"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 11% + Tebuconazole 18.3% SC (Powdery & Blight)",
+          "grp": "FRAC 11+3",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Custodia (Adama)"
+          ]
+        },
+        {
+          "tech": "Flonicamid 50% WG (Mosaic Whitefly/Aphid Vector)",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Ulala (UPL)"
+          ]
+        },
+        {
+          "tech": "Iprovalicarb 5.5% + Propineb 61.25% WP (Downy Mildew)",
+          "grp": "FRAC 40+M03",
+          "acre": 350,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Melody Duo (Bayer/Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}

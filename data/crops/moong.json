@@ -1,0 +1,234 @@
+{
+  "id": "moong",
+  "icon": "🟢",
+  "category": "Pulses",
+  "season": {
+    "en": "Kharif/Zaid",
+    "hi": "खरीफ/जायद"
+  },
+  "name": {
+    "en": "Moong (Green Gram)",
+    "hi": "मूंग"
+  },
+  "mandi": {
+    "modal": 8350,
+    "min": 7850,
+    "max": 8950,
+    "delta": 75,
+    "msp": 8768,
+    "mspSeason": "KMS 2026-27",
+    "yldRange": [
+      4,
+      7
+    ],
+    "comm": "Green Gram (Moong)(Whole)"
+  },
+  "weatherTriggers": {
+    "rhMin": 72,
+    "tempMin": 25,
+    "tempMax": 37,
+    "alertCardId": "moong_ymv_whitefly",
+    "msg": {
+      "en": "Warm humid spells (26–35°C) multiply Whitefly spreading Moong Yellow Mosaic Virus.",
+      "hi": "गर्म व उमस भरे मौसम में सफेद मक्खी तेजी से बढ़कर मूंग में पीला मोज़ेक फैलाती है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "GM-4, IPM 02-3, MH-421, RMG-975 (Nagaur/Merta/Jodhpur/Pali/Jaipur/Ajmer)",
+      "win": "1 Jul – 25 Jul"
+    },
+    "MP": {
+      "var": "Virat (IPM 205-7), Shikha (IPM 410-3), PDM-139 (Samrat — Narmada Zaid Hub)",
+      "win": "10 Mar – 5 Apr (Zaid) & Jul"
+    },
+    "UP": {
+      "var": "Virat (IPM 205-7), Samrat (PDM-139), Meha, Sweta",
+      "win": "Mar (Zaid) & 1–25 Jul"
+    },
+    "MH": {
+      "var": "Utkarsha, Phule Chetak, BM 2003-2, Kopargaon",
+      "win": "15 Jun – 10 Jul"
+    },
+    "PB": {
+      "var": "SML-668, SML-832, SML-1827 (60-day Summer Moong)",
+      "win": "20 Mar – 15 Apr & Jul"
+    },
+    "HR": {
+      "var": "MH-421, MH-1142, SML-668",
+      "win": "Mar–Apr & Jul"
+    },
+    "GJ": {
+      "var": "GAM-5, GM-4, Meha",
+      "win": "Jun–Jul & Feb–Mar"
+    }
+  },
+  "info": {
+    "win": "1 Jul – 25 Jul & Mar–Apr (Zaid)",
+    "seed": 7,
+    "spc": "30 × 10 cm",
+    "var": "IPM 02-3, MH-421, Virat (IPM 205-7), GM-4, SML-668",
+    "yld": {
+      "en": "4–7 Q/ac",
+      "hi": "4–7 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Imidacloprid 600 FS 5ml/kg [Gaucho] (shields first 25d from YMV Whitefly!) + Vitavax Power 2g/kg + Rhizobium",
+      "hi": "पीला मोज़ेक वाहक सफेद मक्खी से बचाव हेतु [Gaucho] 5ml/kg + [Vitavax Power] 2g/kg + राइजोबियम बीज उपचार"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 35,
+      "bag": 50,
+      "w": {
+        "en": "Basal drill at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Gypsum / Sulphur",
+        "hi": "जिप्सम"
+      },
+      "kg": 50,
+      "bag": 50,
+      "w": {
+        "en": "Pre-sowing basal",
+        "hi": "बुवाई पूर्व"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "moong_ymv_whitefly",
+      "kind": "pest",
+      "stg": "15–50 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Young Trifoliate",
+        "hi": "नई पत्तियां"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Yellow Mosaic Virus (Peela Mosaic) & Whitefly",
+        "hi": "पीला मोज़ेक वायरस (YMV) व सफेद मक्खी"
+      },
+      "sym": {
+        "en": "Bright golden-yellow irregular blotches expanding until entire top canopy & pods turn yellow; tiny whiteflies under leaves. ETL: Rogue first yellow plants <25 DAS or 2–3 whiteflies/leaf.",
+        "hi": "नई पत्तियों पर चमकीले पीले धब्बे जो फैलकर पूरे पौधे को पीला कर देते हैं; पत्ती के नीचे सफेद मक्खी। 25 दिन पूर्व पहले पीले पौधे उखाड़ें।"
+      },
+      "ipm": {
+        "en": "Sow YMV-resistant MH-421 / Virat / IPM 02-3 with Gaucho seed coat; install 12 yellow sticky traps/ac & uproot-bury early yellow plants immediately.",
+        "hi": "रोधी किस्म (MH-421 / विराट / IPM 02-3) उपचारित कर बोएं; 12 पीले चिपचिपे ट्रैप लगाएं व शुरुआती पीले पौधे तुरंत उखाड़कर दबाएं।"
+      },
+      "look": {
+        "en": "Not Iron/Sulphur chlorosis in calcareous soil (uniform pale new leaves with green veins, not blotchy mosaic).",
+        "hi": "गंधक/लोहा कमी में पूरी नई पत्ती एकसमान हल्की पीली पड़ती है, चितकबरा मोज़ेक नहीं बनता।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)",
+            "Maxima (PI)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL",
+          "grp": "IRAC 4A",
+          "acre": 50,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        },
+        {
+          "tech": "Flonicamid 50% WG",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Ulala (UPL)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moong_pod_borer_pm",
+      "kind": "pest",
+      "stg": "35–60 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Flowers & Pods",
+        "hi": "फूल व फलियां"
+      },
+      "phi": "11–14d",
+      "assetBase": "",
+      "t": {
+        "en": "Spotted Pod Borer (Maruca), Thrips & Powdery Mildew",
+        "hi": "फली छेदक इल्ली, थ्रिप्स व छाछ्या (पाउडरी मिल्ड्यू)"
+      },
+      "sym": {
+        "en": "Flower drop from thrips inside buds; webbed flower-pod clusters with bore holes; white floury fungal dust on leaves in late Sept/Oct.",
+        "hi": "थ्रिप्स से फूल झड़ना; फूल-फलियों का जाले में बंधकर छेद होना तथा पत्तियों पर सफेद पाउडर (छाछ्या) जमना।"
+      },
+      "ipm": {
+        "en": "Install 4 blue + 8 yellow sticky traps/ac at bud initiation; spray in evening hours to protect pollinators.",
+        "hi": "कली बनते समय नीले व पीले चिपचिपे ट्रैप लगाएं तथा परागण कीट बचाने हेतु शाम को स्प्रे करें।"
+      },
+      "look": {
+        "en": "Not Cercospora leaf spot (angular reddish-brown spots with grey centre, not white powder).",
+        "hi": "सर्कोस्पोरा धब्बा रोग में लाल-भूरे कोणीय धब्बे बनते हैं, सफेद पाउडर नहीं।"
+      },
+      "meds": [
+        {
+          "tech": "Emamectin Benzoate 5% SG (Pod Borer)",
+          "grp": "IRAC 6",
+          "acre": 80,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 50,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Hexaconazole 5% EC (Powdery Mildew / Leaf Spot)",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Contaf Plus (Tata)",
+            "Sitara (Indofil)"
+          ]
+        }
+      ]
+    }
+  ]
+}

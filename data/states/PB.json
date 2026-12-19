@@ -1,0 +1,251 @@
+{
+  "code": "PB",
+  "name": {
+    "en": "Punjab",
+    "hi": "पंजाब"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Belts",
+      "hi": "सभी क्षेत्र"
+    },
+    {
+      "id": "cen",
+      "en": "🌾 Paddy-Wheat Plains",
+      "hi": "🌾 धान-गेहूं मैदानी"
+    },
+    {
+      "id": "sw",
+      "en": "🌼 Hisar/Bathinda Belt",
+      "hi": "🌼 हिसार/बठिंडा बेल्ट"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre (Killa)",
+      "hi": "एकड़ (किल्ला)"
+    },
+    {
+      "val": 0.125,
+      "en": "Kanal (8=1Ac)",
+      "hi": "कनाल (8=1 एकड़)"
+    },
+    {
+      "val": 0.00625,
+      "en": "Marla",
+      "hi": "मरला"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "PB_CENT": {
+      "n": "VI Trans-Gangetic Alluvial",
+      "r": "550–800 mm",
+      "soil": "Deep Alluvial Loam",
+      "sau": "PAU Ludhiana / CCS HAU Karnal Belt",
+      "c": [
+        "wheat",
+        "paddy",
+        "mustard",
+        "sunflower",
+        "maize",
+        "barley",
+        "sugarcane",
+        "moong",
+        "potato",
+        "pea",
+        "cauliflower",
+        "tomato",
+        "melon",
+        "chilli",
+        "okra",
+        "kinnow",
+        "turmeric",
+        "garlic",
+        "mango"
+      ],
+      "monthlyRainMm": [
+        24,
+        22,
+        18,
+        12,
+        18,
+        62,
+        198,
+        185,
+        88,
+        12,
+        4,
+        11
+      ],
+      "rabi": {
+        "en": "Wheat & Spring Sunflower Bowl: scout PBW-826 / DBW-187 for early Yellow Rust in Dec–Feb fog; sow Spring Sunflower in Jan–Feb.",
+        "hi": "गेहूं व सूरजमुखी क्षेत्र: दिसंबर-फरवरी कोहरे में गेहूं पीला रतुआ जांचें व जनवरी-फरवरी में सूरजमुखी बोएं।"
+      },
+      "kharif": {
+        "en": "PR-126 & Basmati Paddy Hub: monitor Stem Borer, BPH hopper-burn & Neck Blast during humid Aug–Sep.",
+        "hi": "धान (PR-126 व बासमती) क्षेत्र: अगस्त-सितंबर में भूरा फुदका व गर्दन तोड़ (नेक ब्लास्ट) की निगरानी रखें।"
+      },
+      "tip": {
+        "en": "2% KNO3 (13:0:45) spray at Wheat boot stage cushions against sudden March heatwaves.",
+        "hi": "गेहूं गभोट अवस्था में 13:0:45 का स्प्रे मार्च की अचानक गर्मी से दानों को बचाता है।"
+      }
+    },
+    "PB_SW": {
+      "n": "VI-SW Semi-Arid Canal Belt",
+      "r": "300–500 mm",
+      "soil": "Sandy Loam / Canal",
+      "sau": "PAU Bathinda / CCS HAU Hisar-Sirsa Belt",
+      "c": [
+        "wheat",
+        "mustard",
+        "kinnow",
+        "paddy",
+        "bajra",
+        "guar",
+        "barley",
+        "gram",
+        "cotton",
+        "moong",
+        "tomato",
+        "chilli",
+        "onion",
+        "melon",
+        "cauliflower",
+        "pomegranate"
+      ],
+      "monthlyRainMm": [
+        12,
+        11,
+        10,
+        7,
+        14,
+        42,
+        122,
+        112,
+        52,
+        7,
+        2,
+        6
+      ],
+      "rabi": {
+        "en": "Hisar-Sirsa-Bathinda Rabi: high Mustard (RH-725), Malt Barley (DWRB-137) & Wheat belt—watch Rust & Aphids.",
+        "hi": "हिसार-सिरसा-बठिंडा रबी: सरसों, माल्ट जौ व गेहूं में पीला रतुआ व माहू की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Canal Basmati, Bajra & Guar belt: watch Bajra Downy Mildew & Paddy Sheath Blight.",
+        "hi": "बासमती धान, बाजरा व ग्वार क्षेत्र: बाजरा जोगिया व धान शीथ ब्लाइट जांचें।"
+      },
+      "tip": {
+        "en": "Avoid excess Nitrogen in Malt Barley (DWRB-137) to prevent lodging and keep grain protein optimal.",
+        "hi": "माल्ट ग्रेड जौ में फसल गिरने से बचाने हेतु संतुलित यूरिया ही दें।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Ludhiana",
+      "hi": "लुधियाना",
+      "z": "PB_CENT",
+      "b": "cen",
+      "lat": 30.901,
+      "lon": 75.8573
+    },
+    {
+      "en": "Patiala",
+      "hi": "पटियाला",
+      "z": "PB_CENT",
+      "b": "cen",
+      "lat": 30.3398,
+      "lon": 76.3869
+    },
+    {
+      "en": "Amritsar",
+      "hi": "अमृतसर",
+      "z": "PB_CENT",
+      "b": "cen",
+      "lat": 31.634,
+      "lon": 74.8723
+    },
+    {
+      "en": "Jalandhar",
+      "hi": "जालंधर",
+      "z": "PB_CENT",
+      "b": "cen",
+      "lat": 31.326,
+      "lon": 75.5762
+    },
+    {
+      "en": "Bathinda",
+      "hi": "बठिंडा",
+      "z": "PB_SW",
+      "b": "sw",
+      "lat": 30.211,
+      "lon": 74.9455
+    },
+    {
+      "en": "Fazilka",
+      "hi": "फाजिल्का",
+      "z": "PB_SW",
+      "b": "sw",
+      "lat": 30.4036,
+      "lon": 74.028
+    },
+    {
+      "en": "Sangrur",
+      "hi": "संगरूर",
+      "z": "PB_CENT",
+      "b": "cen",
+      "lat": 30.2458,
+      "lon": 75.8421
+    }
+  ],
+  "apmc": {
+    "Ludhiana": {
+      "en": "Khanna / Ludhiana Grain APMC",
+      "hi": "खन्ना / लुधियाना मंडी",
+      "off": {
+        "wheat": 45,
+        "paddy": 120,
+        "sunflower": 140,
+        "sugarcane": 25,
+        "moong": 80,
+        "potato": 145,
+        "pea": 210,
+        "cauliflower": 110
+      }
+    },
+    "Karnal": {
+      "en": "Karnal / Taraori Basmati APMC",
+      "hi": "करनाल / तरावड़ी मंडी",
+      "off": {
+        "paddy": 480,
+        "wheat": 40,
+        "sunflower": 150
+      }
+    },
+    "Hisar": {
+      "en": "Hisar / Adampur APMC",
+      "hi": "हिसार / आदमपुर मंडी",
+      "off": {
+        "mustard": 210,
+        "guar": 95,
+        "barley": 85
+      }
+    },
+    "Fazilka": {
+      "en": "Abohar / Fazilka Kinnow APMC",
+      "hi": "अबोहर / फाजिल्का किन्नू मंडी",
+      "off": {
+        "kinnow": 450,
+        "cotton": 140
+      }
+    }
+  }
+}

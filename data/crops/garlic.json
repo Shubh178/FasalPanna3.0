@@ -1,0 +1,221 @@
+{
+  "id": "garlic",
+  "icon": "🧄",
+  "category": "Spices",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Garlic (Lahsun)",
+    "hi": "लहसुन"
+  },
+  "mandi": {
+    "modal": 11400,
+    "min": 8800,
+    "max": 15200,
+    "delta": 240,
+    "msp": 0,
+    "mspSeason": "Mandsaur/Chhipabarod Spot",
+    "yldRange": [
+      40,
+      65
+    ],
+    "comm": "Garlic"
+  },
+  "weatherTriggers": {
+    "rhMin": 78,
+    "tempMin": 12,
+    "tempMax": 27,
+    "alertCardId": "garlic_purple_blotch",
+    "msg": {
+      "en": "Heavy morning fog or unseasonal rain (>78% RH) drives Garlic Purple Blotch & Stemphylium Tip Burn.",
+      "hi": "घना कोहरा व बेमौसम बारिश (>78% RH) लहसुन में पर्पल ब्लॉच व पत्ती झुलसा को तेजी से बढ़ाती है।"
+    }
+  },
+  "stateOverrides": {
+    "MP": {
+      "var": "Yamuna Safed-3 (G-282), Riyawan Silver, Ooty-1, Amleta, G-50 (Mandsaur/Neemuch/Ratlam/Ujjain — #1 Hub!)",
+      "win": "1 Oct – 10 Nov"
+    },
+    "RJ": {
+      "var": "Yamuna Safed-3 (G-282), Kota Garlic, Riyawan Silver, G-50 (Baran Chhipabarod/Kota/Jhalawar/Chittorgarh/Pratapgarh)",
+      "win": "10 Oct – 15 Nov"
+    },
+    "GJ": {
+      "var": "GG-4, Yamuna Safed-2 (G-50), G-282 (Gondal/Jamnagar/Rajkot)",
+      "win": "15 Oct – 15 Nov"
+    },
+    "UP": {
+      "var": "Yamuna Safed-3 (G-282), Yamuna Safed-4 (G-323), Bhima Omkar (Mainpuri/Etah/Barabanki)",
+      "win": "15 Oct – 15 Nov"
+    }
+  },
+  "info": {
+    "win": "10 Oct – 15 Nov",
+    "seed": 220,
+    "spc": "15 × 7.5 cm (Bold Cloves)",
+    "var": "Yamuna Safed-3 (G-282), Riyawan Silver, Ooty-1, GG-4",
+    "yld": {
+      "en": "40–65 Q/ac",
+      "hi": "40–65 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Select bold outer cloves (>1.5g); dip 220 kg cloves 15 min in Carbendazim+Mancozeb 2.5g/L [Saaf] + Fipronil 5% SC 1.5ml/L [Regent] & dry in shade before dibbling",
+      "hi": "बाहरी मोटी कलियां चुनें; बुवाई पूर्व 220 किग्रा कलियों को [Saaf] 2.5g/L + [Regent] 1.5ml/L घोल में 15 मिनट उपचारित कर छांव में सुखाएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + SOP + Sulphur Basal",
+        "hi": "DAP + पोटाश + सल्फर"
+      },
+      "kg": 95,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 30kg SOP + 15kg Bentonite S basal",
+        "hi": "बुवाई पर DAP, सल्फेट पोटाश व सल्फर (चमक व कसावट हेतु)"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (Stop >60 DAS!) + 0:52:34",
+        "hi": "यूरिया (60 दिन बाद बंद!)"
+      },
+      "kg": 45,
+      "bag": 45,
+      "w": {
+        "en": "25 & 45 DAS Urea + 0:52:34 / 0:0:50 at 75–95 DAS bulb swell",
+        "hi": "25 व 45 दिन यूरिया + 75–95 दिन कंद फुलाव पर 0:52:34/0:0:50"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "garlic_thrips_maggot",
+      "kind": "pest",
+      "stg": "25–100 DAS",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Central Leaf Fold & Bulb",
+        "hi": "पत्ती गाभा व जड़ कंद"
+      },
+      "phi": "14d",
+      "assetBase": "",
+      "t": {
+        "en": "Garlic Thrips (Churda) & Root/Bulb Maggot",
+        "hi": "लहसुन थ्रिप्स (चुरदा) व जड़/कंद कीड़ा (मैगट)"
+      },
+      "sym": {
+        "en": "Silvery-white scratched leaves curling & drying from tips with tiny yellow-brown thrips deep in central fold; sudden yellowing of central leaf & rotten basal plate crawling with tiny white maggots.",
+        "hi": "पत्तियों पर सफेद खुरचे निशान व बीच की गाभा में सूक्ष्म पीले थ्रिप्स; जड़ में सफेद बारीक कीड़े लगने से बीच की पत्ती पीली पड़कर कंद सड़ना।"
+      },
+      "ipm": {
+        "en": "NEVER apply raw un-decomposed FYM/poultry manure (attracts root maggot flies!); add silicone sticker (0.3ml/L) to every spray & set 12 blue sticky traps/ac.",
+        "hi": "कच्चा गोबर या मुर्गी खाद कभी न डालें (जड़ के सफेद कीड़े पनपते हैं); स्प्रे में सिलिकॉन स्टीकर जरूर मिलाएं व 12 नीले ट्रैप लगाएं।"
+      },
+      "look": {
+        "en": "Physiological tip yellowing in cold Dec nights lacks silvery rasping marks or live thrips inside leaf axil.",
+        "hi": "ठंड से केवल नोक पीली पड़ने पर बीच की गाभा में थ्रिप्स नहीं मिलते।"
+      },
+      "meds": [
+        {
+          "tech": "Fipronil 5% SC (Foliar Thrips)",
+          "grp": "IRAC 2B",
+          "acre": 300,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Regent (Bayer)",
+            "Agadi (Adama)",
+            "Fax (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Spinetoram 11.7% SC (Heavy Thrips)",
+          "grp": "IRAC 5",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Chlorpyrifos 20% EC (With Irrigation for Root Maggot)",
+          "grp": "IRAC 1B",
+          "acre": 1000,
+          "unit": "ml",
+          "water": 0,
+          "brands": [
+            "Dursban (Corteva)",
+            "Tricel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garlic_purple_blotch",
+      "kind": "disease",
+      "stg": "45–115 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Flat Leaves & Neck",
+        "hi": "पत्तियां व कंद"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Purple Blotch, Stemphylium Blight & Basal White Rot",
+        "hi": "पर्पल ब्लॉच (बैंगनी धब्बा), झुलसा व जड़ सड़न"
+      },
+      "sym": {
+        "en": "Sunken oval whitish spots developing purplish-dark centres with yellow halos that girdle flat leaves prematurely; fluffy white cottony mycelium with black poppy-seed sclerotia rotting bulb base.",
+        "hi": "पत्तियों पर धंसे अंडाकार धब्बे जो बीच से बैंगनी-काले होकर पत्तियां सुखाते हैं; कंद के नीचे सफेद रुई जैसी फफूंद व सड़न।"
+      },
+      "ipm": {
+        "en": "Stop Urea strictly after 60 DAS (late nitrogen splits outer tunic skin ('दांतरा लहसुन') & invites storage rot!); stop irrigation 12–15 days before harvest for tight silvery skin.",
+        "hi": "60 दिन बाद यूरिया बिल्कुल न दें (देर से यूरिया देने पर लहसुन का पर्दा फटता है); खुदाई से 12–15 दिन पूर्व सिंचाई बंद करें।"
+      },
+      "look": {
+        "en": "Potash/Sulphur deficiency dries tips uniformly across field without sunken purple lesions.",
+        "hi": "पोटाश कमी में बिना बैंगनी धंसे धब्बों के किनारे सूखते हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+          "grp": "FRAC 3+11",
+          "acre": 120,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Nativo (Bayer)"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 11% + Tebuconazole 18.3% SC",
+          "grp": "FRAC 11+3",
+          "acre": 250,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Custodia (Adama)"
+          ]
+        },
+        {
+          "tech": "Carbendazim 12% + Mancozeb 63% WP (Basal Drench / Foliar)",
+          "grp": "FRAC 1+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Saaf (UPL)",
+            "Sixer (Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}

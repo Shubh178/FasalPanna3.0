@@ -1,0 +1,233 @@
+{
+  "id": "onion",
+  "icon": "🧅",
+  "category": "Vegetables",
+  "season": {
+    "en": "Rabi/Kharif",
+    "hi": "रबी/खरीफ"
+  },
+  "name": {
+    "en": "Onion",
+    "hi": "प्याज"
+  },
+  "mandi": {
+    "modal": 2420,
+    "min": 1750,
+    "max": 3150,
+    "delta": 110,
+    "msp": 0,
+    "mspSeason": "Horticulture Spot",
+    "yldRange": [
+      85,
+      140
+    ],
+    "comm": "Onion"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 15,
+    "tempMax": 28,
+    "alertCardId": "onion_purple_blotch",
+    "msg": {
+      "en": "Heavy morning dew / unseasonal rain (>80% RH) accelerates Onion Purple Blotch & Twister.",
+      "hi": "भारी ओस व बेमौसम बारिश (>80% RH) में प्याज का पर्पल ब्लॉच झुलसा व जलेबी रोग तेजी से फैलता है।"
+    }
+  },
+  "stateOverrides": {
+    "MH": {
+      "var": "Panchganga, Jindal Fursungi, Prashant / Ellora, Bhima Shakti, Bhima Kiran (Rabi); Bhima Super, Prema-178 (Kharif)",
+      "win": "Nov–Jan & Jul–Aug"
+    },
+    "RJ": {
+      "var": "Jindal Nasik Red, Panchganga, NHRDF Red-3/4, RO-252, Bhima Shakti (Sikar/Alwar/Jodhpur)",
+      "win": "Oct–Nov & Dec–Jan"
+    },
+    "MP": {
+      "var": "Panchganga, Jindal Fursungi, Bhima Shakti, Agrifound Light Red (ALR)",
+      "win": "Dec–Jan & Aug"
+    },
+    "GJ": {
+      "var": "Talaja Red, Pilipatti, Jindal Red, GJRO-11, Bhima Shakti (Mahuva/Gondal)",
+      "win": "Nov–Jan"
+    },
+    "KA": {
+      "var": "East-West Prema-178, Arka Kalyan, Bhima Super, Bellary Red (Gadag/Chitradurga)",
+      "win": "Jun–Jul & Oct"
+    },
+    "UP": {
+      "var": "Agrifound Light Red, NHRDF Red-3, Pusa Red",
+      "win": "Dec–Jan (Transplant)"
+    },
+    "AP": {
+      "var": "Bellary Red, Arka Kalyan, Agrifound Dark Red, Bhima Super (Kurnool)",
+      "win": "Jun–Jul & Nov"
+    }
+  },
+  "info": {
+    "win": "Dec–Jan (Rabi Transplant) & Jul–Aug (Kharif)",
+    "seed": 3.5,
+    "spc": "15 × 10 cm",
+    "var": "Panchganga, Jindal Fursungi, Prashant / Ellora, Bhima Shakti, Bhima Kiran, Bhima Super, NHRDF Red-4",
+    "yld": {
+      "en": "85–140 Q/ac",
+      "hi": "85–140 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Treat 3.5 kg nursery seed with Carbendazim+Mancozeb 2.5g/kg [Saaf]; dip 45-day seedling roots 15 min in Carbosulfan/Fipronil 1ml/L + Carbendazim 1g/L before transplanting",
+      "hi": "3.5 किग्रा नर्सरी बीज को [Saaf] 2.5g/kg से उपचारित करें; रोपाई पूर्व पौध जड़ों को फफूंदनाशी + कीटनाशक घोल में 15 मिनट डुबोएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + SOP/MOP + Sulphur",
+        "hi": "DAP + पोटाश + सल्फर"
+      },
+      "kg": 90,
+      "bag": 50,
+      "w": {
+        "en": "45kg DAP + 30kg SOP/MOP + 15kg Bentonite S basal",
+        "hi": "बुवाई पर DAP, पोटाश व सल्फर (तीखापन व भंडारण हेतु)"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (Stop >60 DAT!)",
+        "hi": "यूरिया (60 दिन बाद बंद!)"
+      },
+      "kg": 50,
+      "bag": 45,
+      "w": {
+        "en": "2 splits at 25 & 45 DAT (late N causes thick neck & rot)",
+        "hi": "25 व 45 दिन पर (60 दिन बाद यूरिया से प्याज सड़ता है)"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "onion_purple_blotch",
+      "kind": "disease",
+      "stg": "30–95 DAT",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Tubular Leaves & Neck",
+        "hi": "पत्ती व गर्दन"
+      },
+      "phi": "14d",
+      "assetBase": "",
+      "t": {
+        "en": "Purple Blotch, Stemphylium Blight & Twister",
+        "hi": "पर्पल ब्लॉच (बैंगनी धब्बा), झुलसा व जलेबी रोग"
+      },
+      "sym": {
+        "en": "Small whitish sunken lesions expanding into purple-centred blotches with yellow halo girdling tubular leaves; curling twisted elongated necks in Kharif rains (Twister/Anthracnose).",
+        "hi": "पत्तियों पर सफेद धंसे निशान जो बीच से बैंगनी-काले व पीले घेरे वाले धब्बों में बदलकर पत्तियां सुखाते हैं; खरीफ में गर्दन मुड़ना (जलेबी रोग)।"
+      },
+      "ipm": {
+        "en": "MUST ADD silicone sticker (0.3ml/L) so spray adheres to waxy vertical onion leaves! Ensure raised-bed drainage in Kharif & control Thrips (their scratches open fungal entry).",
+        "hi": "प्याज की चिकनी खड़ी पत्तियों पर दवा टिकाने हेतु सिलिकॉन स्टीकर (चिपको) अवश्य मिलाएं! थ्रिप्स नियंत्रित रखें व जलभराव न होने दें।"
+      },
+      "look": {
+        "en": "Not physiological tip-burn from potash shortage/dry wind (uniform dry tips without purple concentric zones).",
+        "hi": "सामान्य नोक सूखने में पत्ती के बीच बैंगनी धंसे छल्ले नहीं बनते।"
+      },
+      "meds": [
+        {
+          "tech": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+          "grp": "FRAC 3+11",
+          "acre": 120,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Nativo (Bayer)"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 11% + Tebuconazole 18.3% SC",
+          "grp": "FRAC 11+3",
+          "acre": 250,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Custodia (Adama)"
+          ]
+        },
+        {
+          "tech": "Mancozeb 75% WP (Preventive Rotation)",
+          "grp": "FRAC M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onion_thrips",
+      "kind": "pest",
+      "stg": "20–85 DAT",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Central Leaf Axil",
+        "hi": "पत्ती का मध्य जोड़"
+      },
+      "phi": "14d",
+      "assetBase": "",
+      "t": {
+        "en": "Onion Thrips (Churda / रस चूसक)",
+        "hi": "प्याज के थ्रिप्स (चुरदा / झुलसिया)"
+      },
+      "sym": {
+        "en": "Silvery-white scratch patches & curling leaves; parting central leaf blades reveals tiny yellowish-brown fast-moving thrips deep in the axil. ETL: 15–20 thrips/plant.",
+        "hi": "पत्तियों पर चांदी जैसे सफेद खुरचे निशान व पत्तियां मुड़ना; बीच की गाभा खोलने पर सूक्ष्म पीले-भूरे थ्रिप्स दिखना। सीमा: 15–20 थ्रिप्स/पौधा।"
+      },
+      "ipm": {
+        "en": "Install 12 blue sticky traps/ac; sprinkler irrigation washes down thrips populations; direct nozzle cone straight into central leaf axil with sticker.",
+        "hi": "12 नीले चिपचिपे ट्रैप लगाएं; फव्वारा सिंचाई से थ्रिप्स धुलते हैं; नोजल सीधा पत्तियों के बीच की गाभा में रखकर स्प्रे करें।"
+      },
+      "look": {
+        "en": "Not herbicide scorch (broad yellow bands without silvery rasping streaks or live thrips in axil).",
+        "hi": "खरपतवारनाशी असर में बीच की गाभा में जीवित थ्रिप्स नहीं मिलते।"
+      },
+      "meds": [
+        {
+          "tech": "Fipronil 5% SC",
+          "grp": "IRAC 2B",
+          "acre": 300,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Regent (Bayer)",
+            "Agadi (Adama)",
+            "Fax (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Spinetoram 11.7% SC",
+          "grp": "IRAC 5",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Lambda-cyhalothrin 5% EC",
+          "grp": "IRAC 3A",
+          "acre": 150,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Karate (Syngenta)",
+            "Reeva (Rallis)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "wheat",
+  "icon": "🌾",
+  "category": "Cereals",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Wheat",
+    "hi": "गेहूं"
+  },
+  "mandi": {
+    "modal": 2884,
+    "min": 2750,
+    "max": 2944,
+    "delta": 42,
+    "msp": 2610,
+    "mspSeason": "RMS 2027-28",
+    "yldRange": [
+      16,
+      22
+    ],
+    "comm": "Wheat"
+  },
+  "weatherTriggers": {
+    "rhMin": 82,
+    "tempMin": 9,
+    "tempMax": 20,
+    "alertCardId": "wheat_yellow_rust",
+    "msg": {
+      "en": "Cool foggy conditions (10–18°C, RH >82%) favour Wheat Yellow Rust.",
+      "hi": "ठंडा व कोहरे वाला मौसम (10–18°C) गेहूं में पीले रतुआ को बढ़ाता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "DBW-371, DBW-327 (Karan Shivani), DBW-187, HD-3086, Raj-4079, Shriram Super 303",
+      "win": "1 Nov – 25 Nov"
+    },
+    "MP": {
+      "var": "HI-1544 (Purna), HI-8759 (Tejas), DBW-327, GW-322, Lok-1, Shriram Super 303",
+      "win": "5 Nov – 25 Nov"
+    },
+    "UP": {
+      "var": "DBW-371 (Karan Vrinda), DBW-372, DBW-187, HD-3226, DBW-303, Shriram Super 303",
+      "win": "5 Nov – 25 Nov"
+    },
+    "PB": {
+      "var": "PBW-826, DBW-371, DBW-187, HD-3226, Unnat PBW-550",
+      "win": "1 Nov – 20 Nov"
+    },
+    "MH": {
+      "var": "Phule Samadhan (NIAW-1994), MACS-6222, Trimbak, Lok-1",
+      "win": "5 Nov – 25 Nov"
+    },
+    "GJ": {
+      "var": "GW-451, GW-496, GW-513, GDW-1255 (Durum)",
+      "win": "10 Nov – 25 Nov"
+    },
+    "HR": {
+      "var": "DBW-371, DBW-372, WH-1270, DBW-303, HD-3086, Shriram Super 303",
+      "win": "1 Nov – 20 Nov"
+    },
+    "BR": {
+      "var": "DBW-187 (Karan Vandana), HD-2967, DBW-222, Sabour Shrestha",
+      "win": "10 Nov – 30 Nov"
+    },
+    "UK": {
+      "var": "DBW-371, DBW-372, UP-2903, VL Gehun-907 (Hills)",
+      "win": "1 Nov – 25 Nov"
+    },
+    "HP": {
+      "var": "HPW-368, HS-562, VL Gehun-953, DBW-187 (Low Hills)",
+      "win": "25 Oct – 20 Nov"
+    },
+    "CG": {
+      "var": "GW-322, HI-1544, Kanishka, CG-1029",
+      "win": "10 Nov – 25 Nov"
+    }
+  },
+  "info": {
+    "win": "1 Nov – 25 Nov",
+    "seed": 40,
+    "spc": "20–22.5 cm",
+    "var": "DBW-371, DBW-372, DBW-327, DBW-187, HD-3226, PBW-826, Shriram Super 303",
+    "yld": {
+      "en": "16–22 Q/ac",
+      "hi": "16–22 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Tebuconazole 2% DS 1.5g/kg [Raxil Easy] + Fipronil 5% SC 5ml/kg [Regent] for termites",
+      "hi": "टेबुकोनाज़ोल 1.5g/kg [Raxil Easy] + दीमक हेतु फिप्रोनिल 5ml/kg [Regent]"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + Zinc 33%",
+        "hi": "DAP + जिंक"
+      },
+      "kg": 55,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 5kg Zn basal (separate)",
+        "hi": "50kg DAP + 5kg जिंक बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (2 Splits)",
+        "hi": "यूरिया (2 किस्त)"
+      },
+      "kg": 90,
+      "bag": 45,
+      "w": {
+        "en": "Half at 21d (CRI) + half at 42d",
+        "hi": "21 दिन व 42 दिन सिंचाई पर"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "wheat_termite",
+      "kind": "pest",
+      "stg": "20–80 DAS",
+      "organ": "root",
+      "organLbl": {
+        "en": "Roots & Crown",
+        "hi": "जड़ व तना"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Termites (Deemak) & Foliar Aphids",
+        "hi": "दीमक व माहू प्रकोप"
+      },
+      "sym": {
+        "en": "Patchy drying tillers pull out easily showing severed roots & mud galleries. ETL: First drying patch or >12 aphids/ear.",
+        "hi": "टुकड़ों में सूखते पौधे खींचने पर कटी जड़ व मिट्टी दिखती है। सीमा: पहला सूखा पैच या >12 माहू/बाली।"
+      },
+      "ipm": {
+        "en": "Use only well-rotted FYM (raw dung attracts termites); pre-sowing Regent/Cruiser seed coat cuts soil chemical need.",
+        "hi": "कच्चा गोबर न डालें; बुवाई पूर्व Regent/Cruiser बीज उपचार सबसे सस्ता व प्रभावी।"
+      },
+      "look": {
+        "en": "Not water stress (roots stay intact without soil tunnels).",
+        "hi": "सूखा तनाव में जड़ें कटी नहीं होतीं।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorpyrifos 20% EC (Sand/Irrigation)",
+          "grp": "IRAC 1B",
+          "acre": 1500,
+          "unit": "ml",
+          "water": 0,
+          "brands": [
+            "Dursban (Corteva)",
+            "Dhanvan-20 (Dhanuka)",
+            "Tricel (Sumitomo)"
+          ]
+        },
+        {
+          "tech": "Thiamethoxam 25% WG (Foliar Aphids)",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)",
+            "Maxima (PI)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wheat_yellow_rust",
+      "kind": "disease",
+      "stg": "50–90 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Flag Leaf",
+        "hi": "झंडा पत्ती"
+      },
+      "phi": "30d",
+      "assetBase": "wheat-yellow-rust",
+      "t": {
+        "en": "Yellow / Stripe Rust",
+        "hi": "पीला रतुआ (येलो रस्ट)"
+      },
+      "sym": {
+        "en": "Yellow powdery stripes parallel to leaf veins that rub off onto fingers. ETL: Prompt spray at initial border patch.",
+        "hi": "नसों के समानांतर पीली पाउडर धारियां जो उंगली पर लगती हैं। पहला पैच दिखते ही तुरंत स्प्रे करें।"
+      },
+      "ipm": {
+        "en": "Grow DBW-187 / HD-3086; avoid excess late Urea; scout shady canal/tree borders every 5 days in Jan–Feb fog.",
+        "hi": "रोधी किस्में बोएं; जनवरी-फरवरी कोहरे में पेड़ों की छांव वाले किनारे हर 5 दिन जांचें।"
+      },
+      "look": {
+        "en": "Not N/S deficiency (uniform pale yellow leaf, no rubbing powder).",
+        "hi": "पोषक कमी में उंगली पर पीला पाउडर नहीं लगता।"
+      },
+      "meds": [
+        {
+          "tech": "Propiconazole 25% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tilt (Crystal/Syngenta)",
+            "Zerox (Dhanuka)",
+            "Bumper (Adama)"
+          ]
+        },
+        {
+          "tech": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+          "grp": "FRAC 3+11",
+          "acre": 120,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Nativo (Bayer)",
+            "Tivona"
+          ]
+        },
+        {
+          "tech": "Tebuconazole 25.9% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Folicur (Bayer)",
+            "Orius (Adama)"
+          ]
+        }
+      ]
+    }
+  ]
+}

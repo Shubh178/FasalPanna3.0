@@ -1,0 +1,376 @@
+{
+  "code": "MH",
+  "name": {
+    "en": "Maharashtra",
+    "hi": "महाराष्ट्र"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Belts",
+      "hi": "सभी विभाग"
+    },
+    {
+      "id": "west",
+      "en": "🌾 West MH / Konkan",
+      "hi": "🌾 पश्चिम महाराष्ट्र"
+    },
+    {
+      "id": "vid",
+      "en": "🌿 Vidarbha / Marath.",
+      "hi": "🌿 विदर्भ / मराठवाड़ा"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.025,
+      "en": "Guntha (40=1Ac)",
+      "hi": "गुंठा (40=1 एकड़)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "MH_WEST": {
+      "n": "MH-6 Western Maharashtra",
+      "r": "500–750 mm",
+      "soil": "Medium Black / Reddish",
+      "sau": "MPKV Rahuri / Pune-Solapur-Nashik Belt",
+      "c": [
+        "sugarcane",
+        "onion",
+        "tomato",
+        "pomegranate",
+        "jowar",
+        "maize",
+        "soybean",
+        "groundnut",
+        "gram",
+        "wheat",
+        "sunflower",
+        "tur",
+        "moong",
+        "urad",
+        "cotton",
+        "chilli",
+        "cauliflower",
+        "brinjal",
+        "okra",
+        "melon",
+        "cucurbits",
+        "turmeric",
+        "banana",
+        "mango",
+        "garlic"
+      ],
+      "monthlyRainMm": [
+        2,
+        1,
+        3,
+        8,
+        22,
+        118,
+        165,
+        138,
+        148,
+        62,
+        18,
+        5
+      ],
+      "rabi": {
+        "en": "Rabi Maldandi Jowar (Phule Vasudha), Gram & Sunflower belt: treat Jowar seed with Gaucho against Shoot Fly.",
+        "hi": "रबी मालदांडी ज्वार, चना व सूरजमुखी क्षेत्र: ज्वार में तना मक्खी हेतु Gaucho बीज उपचार करें।"
+      },
+      "kharif": {
+        "en": "Maize, Groundnut, Bajra & Soybean belt: watch Maize Fall Armyworm & Sept retreating rains.",
+        "hi": "मक्का, मूंगफली व सोयाबीन क्षेत्र: मक्का फॉल आर्मीवर्म व मूंगफली टिक्का रोग की निगरानी रखें।"
+      },
+      "tip": {
+        "en": "2g/L Boron spray at Sunflower star-bud stage improves central seed filling.",
+        "hi": "सूरजमुखी कली खुलते समय 2g/L बोरॉन स्प्रे से बीच के दाने पूरे भरते हैं।"
+      }
+    },
+    "MH_MARATH": {
+      "n": "MH-7/8 Marathwada",
+      "r": "700–900 mm",
+      "soil": "Medium-Deep Black",
+      "sau": "VNMKV Parbhani / Latur-Sambhajinagar Belt",
+      "c": [
+        "soybean",
+        "cotton",
+        "tur",
+        "jowar",
+        "gram",
+        "maize",
+        "bajra",
+        "sunflower",
+        "wheat",
+        "moong",
+        "urad",
+        "sugarcane",
+        "onion",
+        "tomato",
+        "chilli",
+        "okra",
+        "brinjal",
+        "melon",
+        "banana",
+        "turmeric",
+        "pomegranate",
+        "kinnow",
+        "mango"
+      ],
+      "monthlyRainMm": [
+        4,
+        3,
+        5,
+        7,
+        18,
+        138,
+        205,
+        195,
+        168,
+        52,
+        15,
+        5
+      ],
+      "rabi": {
+        "en": "Marathwada Chana & Rabi Jowar Hub: sow Digvijay Gram & Phule Revati Jowar on conserved black soil moisture.",
+        "hi": "मराठवाड़ा चना व रबी ज्वार क्षेत्र: संरक्षित नमी में दिग्विजय चना बोएं व फली छेदक ट्रैप लगाएं।"
+      },
+      "kharif": {
+        "en": "Soybean & Maize dry-spell watch: keep 1% KNO3 foliar spray ready during mid-monsoon breaks.",
+        "hi": "सोयाबीन क्षेत्र: मानसून खेंच पड़ने पर 1% KNO3 (13:0:45) का पर्णीय स्प्रे करें।"
+      },
+      "tip": {
+        "en": "BBF planter sowing protects Soybean in both dry spells and sudden cloudbursts.",
+        "hi": "BBF प्लांटर से बुवाई सूखे व अतिवृष्टि दोनों में सोयाबीन को बचाती है।"
+      }
+    },
+    "MH_VID": {
+      "n": "MH-9 Vidarbha",
+      "r": "850–1150 mm",
+      "soil": "Deep Black Vertisol",
+      "sau": "PDKV Akola / Nagpur-Amravati Belt",
+      "c": [
+        "soybean",
+        "cotton",
+        "tur",
+        "paddy",
+        "gram",
+        "wheat",
+        "jowar",
+        "sesame",
+        "moong",
+        "urad",
+        "chilli",
+        "tomato",
+        "brinjal",
+        "okra",
+        "onion",
+        "cauliflower",
+        "kinnow",
+        "turmeric",
+        "banana",
+        "coriander"
+      ],
+      "monthlyRainMm": [
+        10,
+        9,
+        11,
+        8,
+        14,
+        158,
+        305,
+        278,
+        162,
+        44,
+        12,
+        7
+      ],
+      "rabi": {
+        "en": "Vidarbha Rabi Gram & Wheat: avoid over-irrigating heavy Vertisols to prevent Fusarium Wilt.",
+        "hi": "विदर्भ रबी चना व गेहूं: भारी काली मिट्टी में अधिक पानी न लगाएं ताकि उकठा न फैले।"
+      },
+      "kharif": {
+        "en": "West Vidarbha Soybean & East Vidarbha Paddy belt: scout Girdle Beetle in Soybean & Blast/BPH in Paddy.",
+        "hi": "सोयाबीन में गर्डल बीटल तथा पूर्वी विदर्भ धान में झोंका व भूरा फुदका जांचें।"
+      },
+      "tip": {
+        "en": "Add 8–10 kg Bentonite Sulphur basal in Vidarbha black clay soils.",
+        "hi": "विदर्भ की काली मिट्टी में बुवाई पर सल्फर अवश्य दें।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Nashik",
+      "hi": "नासिक",
+      "z": "MH_WEST",
+      "b": "west",
+      "lat": 19.9975,
+      "lon": 73.7898
+    },
+    {
+      "en": "Pune",
+      "hi": "पुणे",
+      "z": "MH_WEST",
+      "b": "west",
+      "lat": 18.5204,
+      "lon": 73.8567
+    },
+    {
+      "en": "Solapur",
+      "hi": "सोलापुर",
+      "z": "MH_WEST",
+      "b": "west",
+      "lat": 17.6599,
+      "lon": 75.9064
+    },
+    {
+      "en": "Kolhapur",
+      "hi": "कोल्हापुर",
+      "z": "MH_WEST",
+      "b": "west",
+      "lat": 16.705,
+      "lon": 74.2433
+    },
+    {
+      "en": "Chh. Sambhajinagar",
+      "hi": "छ. संभाजीनगर",
+      "z": "MH_MARATH",
+      "b": "vid",
+      "lat": 19.8762,
+      "lon": 75.3433
+    },
+    {
+      "en": "Latur",
+      "hi": "लातूर",
+      "z": "MH_MARATH",
+      "b": "vid",
+      "lat": 18.4088,
+      "lon": 76.5604
+    },
+    {
+      "en": "Parbhani",
+      "hi": "परभणी",
+      "z": "MH_MARATH",
+      "b": "vid",
+      "lat": 19.2608,
+      "lon": 76.7748
+    },
+    {
+      "en": "Nagpur",
+      "hi": "नागपुर",
+      "z": "MH_VID",
+      "b": "vid",
+      "lat": 21.1458,
+      "lon": 79.0882
+    },
+    {
+      "en": "Amravati",
+      "hi": "अमरावती",
+      "z": "MH_VID",
+      "b": "vid",
+      "lat": 20.932,
+      "lon": 77.7523
+    },
+    {
+      "en": "Bhandara",
+      "hi": "भंडारा",
+      "z": "MH_VID",
+      "b": "vid",
+      "lat": 21.1702,
+      "lon": 79.6489
+    }
+  ],
+  "apmc": {
+    "Solapur": {
+      "en": "Solapur Maldandi Jowar APMC",
+      "hi": "सोलापुर ज्वार मंडी",
+      "off": {
+        "jowar": 420,
+        "sunflower": 90,
+        "sugarcane": 20,
+        "tur": 115,
+        "onion": 190,
+        "melon": 120,
+        "tomato": 85,
+        "pomegranate": 520,
+        "banana": 140
+      }
+    },
+    "Latur": {
+      "en": "Latur Soybean-Pulse APMC",
+      "hi": "लातूर मंडी",
+      "off": {
+        "soybean": 110,
+        "gram": 75,
+        "sunflower": 80,
+        "tur": 210,
+        "urad": 125,
+        "moong": 110,
+        "tomato": 95,
+        "onion": 140,
+        "turmeric": 310,
+        "mango": 280
+      }
+    },
+    "Amravati": {
+      "en": "Amravati APMC",
+      "hi": "अमरावती मंडी",
+      "off": {
+        "soybean": 65,
+        "gram": 50,
+        "cotton": 145,
+        "tur": 175,
+        "chilli": 340,
+        "tomato": 105,
+        "brinjal": 80,
+        "kinnow": 380,
+        "turmeric": 240
+      }
+    },
+    "Nashik": {
+      "en": "Lasalgaon / Pimpalgaon APMC",
+      "hi": "लासलगांव / पिंपलगांव मंडी",
+      "off": {
+        "onion": 340,
+        "tomato": 240,
+        "chilli": 210,
+        "cauliflower": 110,
+        "pomegranate": 460
+      }
+    },
+    "Pune": {
+      "en": "Pune (Gultekdi / Narayangaon) APMC",
+      "hi": "पुणे (गुलटेकडी / नारायणगांव) मंडी",
+      "off": {
+        "tomato": 265,
+        "onion": 280,
+        "potato": 180,
+        "cauliflower": 140,
+        "pea": 220,
+        "pomegranate": 390,
+        "mango": 650,
+        "turmeric": 280
+      }
+    },
+    "Jalgaon": {
+      "en": "Jalgaon / Raver Banana APMC",
+      "hi": "जलगांव / रावेर केला मंडी",
+      "off": {
+        "banana": 240,
+        "cotton": 120
+      }
+    }
+  }
+}

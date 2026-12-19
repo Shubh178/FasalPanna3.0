@@ -1,0 +1,250 @@
+{
+  "code": "TG",
+  "name": {
+    "en": "Telangana",
+    "hi": "तेलंगाना"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Telangana",
+      "hi": "संपूर्ण तेलंगाना"
+    },
+    {
+      "id": "north",
+      "en": "🟡 North Haldi-Soy-Cotton",
+      "hi": "🟡 उत्तर निज़ामाबाद बेल्ट"
+    },
+    {
+      "id": "south",
+      "en": "🌶️ Central/South Chilli-Rice",
+      "hi": "🌶️ वारंगल-खम्मम मिर्च-धान"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.025,
+      "en": "Guntha (40=1Ac)",
+      "hi": "गुंठा (40=1 एकड़)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "TG_NORTH": {
+      "n": "TG-1 Northern Telangana",
+      "r": "900–1100 mm",
+      "soil": "Black Clay & Red Chalka",
+      "sau": "PJTSAU / Nizamabad-Karimnagar-Adilabad Belt",
+      "c": [
+        "paddy",
+        "cotton",
+        "turmeric",
+        "maize",
+        "soybean",
+        "tur",
+        "gram",
+        "mango"
+      ],
+      "monthlyRainMm": [
+        7,
+        8,
+        12,
+        16,
+        22,
+        155,
+        295,
+        265,
+        165,
+        58,
+        14,
+        5
+      ],
+      "rabi": {
+        "en": "Yasangi (Rabi) Paddy, Maize & Chickpea belt: watch Paddy Stem Borer/BPH & Maize Fall Armyworm; cure harvested Turmeric cleanly.",
+        "hi": "यासंगी (रबी) धान व मक्का क्षेत्र: धान में तना छेदक व मक्का में फॉल आर्मीवर्म की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Nizamabad-Jagtial Turmeric, Adilabad Cotton-Soybean & Paddy hub: plant Turmeric on raised beds against Rhizome Rot & install Cotton PBW traps.",
+        "hi": "निज़ामाबाद हल्दी व आदिलाबाद कपास-सोयाबीन क्षेत्र: हल्दी कंद सड़न रोकने हेतु ऊंचे बेड बनाएं व कपास में गुलाबी सुंडी ट्रैप लगाएं।"
+      },
+      "tip": {
+        "en": "Terminate BG-II Cotton timely by December so Pink Bollworm cycle breaks before Yasangi crops.",
+        "hi": "दिसंबर तक कपास फसल समाप्त करें ताकि गुलाबी सुंडी का चक्र टूटे।"
+      }
+    },
+    "TG_CENT_SOUTH": {
+      "n": "TG-2/3 Central & Southern Telangana",
+      "r": "750–950 mm",
+      "soil": "Red Sandy Loam (Chalka) & Black",
+      "sau": "PJTSAU Hyderabad / SKLTSHU Warangal-Khammam Belt",
+      "c": [
+        "chilli",
+        "cotton",
+        "paddy",
+        "maize",
+        "groundnut",
+        "tur",
+        "castor",
+        "kinnow",
+        "tomato",
+        "melon"
+      ],
+      "monthlyRainMm": [
+        5,
+        6,
+        11,
+        20,
+        36,
+        125,
+        225,
+        205,
+        155,
+        78,
+        20,
+        5
+      ],
+      "rabi": {
+        "en": "Khammam-Warangal Teja Chilli Peak Picking & Yasangi Paddy/Groundnut: scout Chilli Black Thrips (flowers!) & Die-back fruit rot.",
+        "hi": "खम्मम-वारंगल तेजा मिर्च व रबी मूंगफली-धान: मिर्च के फूलों में ब्लैक थ्रिप्स व फल सड़न की विशेष जांच करें।"
+      },
+      "kharif": {
+        "en": "Cotton, Paddy, Redgram & Nalgonda Sweet Orange (Mosambi) belt: install sticky traps in Chilli nurseries & drain excess monsoon rain.",
+        "hi": "कपास, धान, अरहर व नलगोंडा मौसंबी क्षेत्र: मिर्च नर्सरी नेट में उगाएं व नीले चिपचिपे ट्रैप लगाएं।"
+      },
+      "tip": {
+        "en": "Rotate IRAC Group 5 (Delegate) and Group 30 (Exponus/Simodis/Gracia) cleanly against Chilli Black Thrips.",
+        "hi": "मिर्च के ब्लैक थ्रिप्स पर एक ही ग्रुप की दवा दोबारा न दोहराएं—IRAC ग्रुप बदलकर स्प्रे करें।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Warangal",
+      "hi": "वारंगल",
+      "z": "TG_CENT_SOUTH",
+      "b": "south",
+      "lat": 17.9689,
+      "lon": 79.5941
+    },
+    {
+      "en": "Khammam",
+      "hi": "खम्मम",
+      "z": "TG_CENT_SOUTH",
+      "b": "south",
+      "lat": 17.2473,
+      "lon": 80.1514
+    },
+    {
+      "en": "Nalgonda",
+      "hi": "नलगोंडा",
+      "z": "TG_CENT_SOUTH",
+      "b": "south",
+      "lat": 17.0575,
+      "lon": 79.2684
+    },
+    {
+      "en": "Suryapet",
+      "hi": "सूर्यापेट",
+      "z": "TG_CENT_SOUTH",
+      "b": "south",
+      "lat": 17.14,
+      "lon": 79.6236
+    },
+    {
+      "en": "Mahabubnagar",
+      "hi": "महबूबनगर",
+      "z": "TG_CENT_SOUTH",
+      "b": "south",
+      "lat": 16.7488,
+      "lon": 78.0035
+    },
+    {
+      "en": "Sangareddy",
+      "hi": "संगारेड्डी",
+      "z": "TG_CENT_SOUTH",
+      "b": "south",
+      "lat": 17.6194,
+      "lon": 78.0823
+    },
+    {
+      "en": "Nizamabad",
+      "hi": "निज़ामाबाद",
+      "z": "TG_NORTH",
+      "b": "north",
+      "lat": 18.6725,
+      "lon": 78.0941
+    },
+    {
+      "en": "Karimnagar",
+      "hi": "करीमनगर",
+      "z": "TG_NORTH",
+      "b": "north",
+      "lat": 18.4386,
+      "lon": 79.1288
+    },
+    {
+      "en": "Adilabad",
+      "hi": "आदिलाबाद",
+      "z": "TG_NORTH",
+      "b": "north",
+      "lat": 19.6641,
+      "lon": 78.532
+    },
+    {
+      "en": "Jagtial",
+      "hi": "जगतियाल",
+      "z": "TG_NORTH",
+      "b": "north",
+      "lat": 18.7895,
+      "lon": 78.912
+    }
+  ],
+  "apmc": {
+    "Warangal": {
+      "en": "Enumamula (Warangal) Chilli-Cotton Yard",
+      "hi": "एनुमामुला (वारंगल) मंडी",
+      "off": {
+        "chilli": 950,
+        "cotton": 165,
+        "turmeric": 190,
+        "maize": 70
+      }
+    },
+    "Khammam": {
+      "en": "Khammam Teja Chilli APMC",
+      "hi": "खम्मम तेजा मिर्च मंडी",
+      "off": {
+        "chilli": 1150,
+        "cotton": 140,
+        "paddy": 65
+      }
+    },
+    "Nizamabad": {
+      "en": "Nizamabad Turmeric-Maize APMC",
+      "hi": "निज़ामाबाद हल्दी मंडी",
+      "off": {
+        "turmeric": 420,
+        "maize": 95,
+        "soybean": 75,
+        "paddy": 60
+      }
+    },
+    "Nalgonda": {
+      "en": "Nalgonda / Gaddiannaram Citrus-Rice Yard",
+      "hi": "नलगोंडा मौसंबी-धान मंडी",
+      "off": {
+        "kinnow": 290,
+        "paddy": 75
+      }
+    }
+  }
+}

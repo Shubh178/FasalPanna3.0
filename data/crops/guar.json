@@ -1,0 +1,242 @@
+{
+  "id": "guar",
+  "icon": "🫛",
+  "category": "Pulses",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Guar",
+    "hi": "ग्वार"
+  },
+  "mandi": {
+    "modal": 7740,
+    "min": 7385,
+    "max": 8000,
+    "delta": -45,
+    "msp": 0,
+    "mspSeason": "NCDEX Spot",
+    "yldRange": [
+      4,
+      8
+    ],
+    "comm": "Guar Seed(Cluster Beans Seed)"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 24,
+    "tempMax": 34,
+    "alertCardId": "guar_bacterial_blight",
+    "msg": {
+      "en": "Post-rain leaf wetness spreads Guar Bacterial Leaf Blight.",
+      "hi": "बारिश के बाद गीली पत्तियों में ग्वार जीवाणु झुलसा तेजी से फैलता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "RGC-936, RGC-1038, RGC-1066, HG-563",
+      "win": "1 Jul – 25 Jul"
+    },
+    "GJ": {
+      "var": "GG-1, GG-2, HG-563",
+      "win": "1 Jul – 25 Jul"
+    },
+    "PB": {
+      "var": "HG-563, HG-2-20 (HAU)",
+      "win": "1 Jul – 20 Jul"
+    }
+  },
+  "info": {
+    "win": "1 Jul – 25 Jul",
+    "seed": 6,
+    "spc": "30–45 × 12 cm",
+    "var": "RGC-936, RGC-1038, RGC-1066, HG-563",
+    "yld": {
+      "en": "4–8 Q/ac",
+      "hi": "4–8 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Carbendazim+Mancozeb 2g/kg [Saaf] or Trichoderma 10g/kg [Bioderma], dry in shade + Rhizobium/PSB",
+      "hi": "[Saaf] 2g/kg या ट्राइकोडर्मा से उपचारित कर सुखाएं + राइजोबियम/PSB"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 20,
+      "bag": 50,
+      "w": {
+        "en": "Basal (fixes own N)",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Gypsum",
+        "hi": "जिप्सम"
+      },
+      "kg": 60,
+      "bag": 50,
+      "w": {
+        "en": "Pre-sowing sandy soil",
+        "hi": "बुवाई पूर्व"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "guar_jassid",
+      "kind": "pest",
+      "stg": "25–65 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaf Underside",
+        "hi": "पत्ती निचली सतह"
+      },
+      "phi": "20d",
+      "assetBase": "",
+      "t": {
+        "en": "Jassids (Green Hopper) & Whitefly",
+        "hi": "हरा तेला व सफेद मक्खी"
+      },
+      "sym": {
+        "en": "Downward leaf curl, yellow-brown marginal hopperburn & tiny green hoppers/whiteflies on shaking. ETL: 2–3 nymphs/leaf.",
+        "hi": "पत्तियां नीचे मुड़कर किनारों से पीली पड़ना; हिलाने पर हरे तेला व सफेद मक्खी उड़ना। सीमा: 2–3 कीट/पत्ती।"
+      },
+      "ipm": {
+        "en": "10 yellow sticky traps/ac above canopy; spray Neem 1500ppm early; apply chemicals after 3:30 PM during bloom.",
+        "hi": "10 पीले चिपचिपे ट्रैप/एकड़ लगाएं; शुरुआत में नीम तेल व फूल अवस्था में शाम को स्प्रे करें।"
+      },
+      "look": {
+        "en": "Not Bacterial Blight (water-soaked V-blotches without live insects).",
+        "hi": "जीवाणु झुलसा में पत्ती के नीचे रस चूसक कीट नहीं मिलते।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)",
+            "Maxima (PI)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL",
+          "grp": "IRAC 4A",
+          "acre": 50,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)",
+            "Media (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guar_bacterial_blight",
+      "kind": "disease",
+      "stg": "35–70 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaf Edges",
+        "hi": "पत्ती किनारे"
+      },
+      "phi": "15d",
+      "assetBase": "guar-bacterial-blight",
+      "t": {
+        "en": "Bacterial Leaf Blight",
+        "hi": "जीवाणु पत्ती झुलसा"
+      },
+      "sym": {
+        "en": "Water-soaked marginal spots expanding into dark brown V-shaped blotches & black stem streaks. ETL: First post-rain lesions.",
+        "hi": "पत्तियों के किनारों से V-आकार के गहरे भूरे धब्बे व काला तना। बारिश बाद पहले धब्बे पर स्प्रे।"
+      },
+      "ipm": {
+        "en": "Sow certified HG-563 / RGC-1066; avoid walking or hoeing in wet dew-covered crop—water droplets spread bacteria rapidly.",
+        "hi": "प्रमाणित बीज बोएं; ओस या गीली फसल में खेत के अंदर निराई न करें।"
+      },
+      "look": {
+        "en": "Not Powdery Mildew (dry white floury patches on upper blade).",
+        "hi": "छाछ्या में पत्ती पर सफेद पाउडर दिखता है।"
+      },
+      "meds": [
+        {
+          "tech": "Copper Oxychloride 50% WP",
+          "grp": "FRAC M01",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Blitox (Tata Rallis)",
+            "Blue Copper (Crystal)",
+            "Dhanucop (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guar_powdery_mildew",
+      "kind": "disease",
+      "stg": "50–85 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Upper Leaf",
+        "hi": "ऊपरी पत्ती"
+      },
+      "phi": "15d",
+      "assetBase": "guar-powdery-mildew",
+      "t": {
+        "en": "Powdery Mildew (Chhachhiya)",
+        "hi": "छाछ्या रोग (पाउडरी मिल्ड्यू)"
+      },
+      "sym": {
+        "en": "White flour-like fungal patches spreading across leaves & young pods in warm dry spells. ETL: 5–10% lower-mid leaves.",
+        "hi": "गर्म-सूखे मौसम में पत्तियों व फलियों पर सफेद आटे जैसा पाउडर। सीमा: 5–10% निचली पत्तियां।"
+      },
+      "ipm": {
+        "en": "Keep 30–45 cm row spacing; avoid spraying sulphur above 35°C midday heat to prevent leaf scorch.",
+        "hi": "30–45 सेमी कतार दूरी रखें; 35°C से अधिक धूप में सल्फर स्प्रे न करें।"
+      },
+      "look": {
+        "en": "Not roadside dust (dust wipes clean without yellow lesion underneath).",
+        "hi": "धूल पोंछने पर नीचे पीला रोग निशान नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Wettable Sulphur 80% WP / WDG",
+          "grp": "FRAC M02",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Thiovit (Syngenta)",
+            "Sulfex (UPL)",
+            "Cosavet",
+            "Dhanusul"
+          ]
+        },
+        {
+          "tech": "Hexaconazole 5% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Contaf Plus (Tata Rallis)",
+            "Sitara (Indofil)"
+          ]
+        }
+      ]
+    }
+  ]
+}

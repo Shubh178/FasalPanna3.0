@@ -1,0 +1,390 @@
+{
+  "code": "MP",
+  "name": {
+    "en": "Madhya Pradesh",
+    "hi": "मध्य प्रदेश"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Belts",
+      "hi": "सभी क्षेत्र"
+    },
+    {
+      "id": "malwa",
+      "en": "🌿 Malwa/Nimar",
+      "hi": "🌿 मालवा/निमाड़"
+    },
+    {
+      "id": "cent",
+      "en": "🌾 Vindhya/Narmada",
+      "hi": "🌾 विंध्य/नर्मदा"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.5,
+      "en": "MP Bigha",
+      "hi": "एम.पी. बीघा"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "MP_MALWA": {
+      "n": "MP-10 Malwa Plateau",
+      "r": "800–1000 mm",
+      "soil": "Medium Black Vertisol",
+      "sau": "RVSKVV Gwalior / IISR Indore Belt",
+      "c": [
+        "soybean",
+        "wheat",
+        "gram",
+        "garlic",
+        "mustard",
+        "maize",
+        "barley",
+        "jowar",
+        "urad",
+        "moong",
+        "tur",
+        "masoor",
+        "cotton",
+        "onion",
+        "potato",
+        "tomato",
+        "pea",
+        "cauliflower",
+        "chilli",
+        "melon",
+        "coriander",
+        "methi",
+        "isabgol",
+        "kinnow"
+      ],
+      "monthlyRainMm": [
+        8,
+        6,
+        5,
+        3,
+        11,
+        118,
+        295,
+        285,
+        148,
+        24,
+        8,
+        5
+      ],
+      "rabi": {
+        "en": "Malwa Rabi Watch: Sharbati/Durum Wheat (HI-1544, Tejas) & JG-14 Gram; avoid excess irrigation in black clay to prevent Wilt.",
+        "hi": "मालवा रबी सलाह: गेहूं (पूर्णा/तेजस) व चने में काली मिट्टी की नमी देखकर ही सिंचाई करें ताकि उकठा न लगे।"
+      },
+      "kharif": {
+        "en": "Soybean Heartland: sow on Broad-Bed Furrow (BBF); monitor Girdle Beetle rings & Pod Blight in Aug–Sep rains.",
+        "hi": "सोयाबीन प्रमुख क्षेत्र: जल निकासी हेतु BBF विधि से बुवाई करें व गर्डल बीटल तथा फली झुलसा जांचें।"
+      },
+      "tip": {
+        "en": "Add 8–10 kg Bentonite Sulphur basal in Malwa black soils for oilseed & pulse pod quality.",
+        "hi": "मालवा की काली मिट्टी में बुवाई पर 8–10 किग्रा सल्फर देने से दाना चमकदार व ठोस बनता है।"
+      }
+    },
+    "MP_NIMAR": {
+      "n": "MP-11 Nimar & Grid",
+      "r": "650–850 mm",
+      "soil": "Medium Black / Alluvial",
+      "sau": "RVSKVV / Khargone-Gwalior Belt",
+      "c": [
+        "cotton",
+        "chilli",
+        "wheat",
+        "mustard",
+        "maize",
+        "soybean",
+        "gram",
+        "jowar",
+        "sesame",
+        "groundnut",
+        "tur",
+        "moong",
+        "urad",
+        "sugarcane",
+        "tomato",
+        "onion",
+        "okra",
+        "brinjal",
+        "melon",
+        "cucurbits",
+        "banana",
+        "turmeric",
+        "garlic",
+        "pomegranate"
+      ],
+      "monthlyRainMm": [
+        4,
+        3,
+        3,
+        2,
+        9,
+        105,
+        245,
+        225,
+        128,
+        22,
+        7,
+        3
+      ],
+      "rabi": {
+        "en": "Nimar & Gird Rabi: timely Wheat, Mustard (RVSM-2011-35) & Chickpea; monitor pod borer & aphid traps.",
+        "hi": "निमाड़ व गिर्द रबी: समय पर गेहूं, सरसों व चना बोएं; माहू व फली छेदक ट्रैप लगाएं।"
+      },
+      "kharif": {
+        "en": "Maize, Jowar, Sesame & Soybean belt: keep drainage furrows clear against Phytophthora & FAW.",
+        "hi": "मक्का, ज्वार, तिल व सोयाबीन क्षेत्र: जल निकासी रखें व फॉल आर्मीवर्म की निगरानी करें।"
+      },
+      "tip": {
+        "en": "SSP basal nutrition boosts oil content in Gird Mustard and Sesame.",
+        "hi": "तिलहन फसलों में SSP के प्रयोग से तेल प्रतिशत बढ़ता है।"
+      }
+    },
+    "MP_CENT": {
+      "n": "MP-5/7 Narmada & Vindhya",
+      "r": "1000–1300 mm",
+      "soil": "Deep Black Clay",
+      "sau": "JNKVV Jabalpur / Sehore-Narmadapuram Belt",
+      "c": [
+        "wheat",
+        "paddy",
+        "gram",
+        "soybean",
+        "mustard",
+        "maize",
+        "sesame",
+        "moong",
+        "masoor",
+        "tur",
+        "urad",
+        "sugarcane",
+        "pea",
+        "tomato",
+        "potato",
+        "cauliflower",
+        "brinjal",
+        "okra",
+        "cucurbits",
+        "coriander",
+        "garlic",
+        "turmeric",
+        "mango",
+        "kinnow"
+      ],
+      "monthlyRainMm": [
+        14,
+        12,
+        9,
+        5,
+        10,
+        135,
+        370,
+        365,
+        175,
+        28,
+        9,
+        8
+      ],
+      "rabi": {
+        "en": "High-yield Canal Wheat & Gram belt: scout low-lying foggy pockets for Rust & Gram Wilt.",
+        "hi": "नर्मदा कछार रबी: कोहरे वाले खेतों में गेहूं रतुआ व चने के उकठा रोग की नियमित जांच करें।"
+      },
+      "kharif": {
+        "en": "Paddy (Basmati/JR-81) & Soybean clay zone: monitor Paddy Blast/BPH and keep Soybean drains open.",
+        "hi": "धान व सोयाबीन क्षेत्र: धान में झोंका/भूरा फुदका जांचें व सोयाबीन से जल निकासी रखें।"
+      },
+      "tip": {
+        "en": "Seed treatment with Vitavax Power / Tricyclazole protects crops in deep moisture-retentive soils.",
+        "hi": "गहरी काली मिट्टी में बीज उपचार जड़ सड़न व झोंका रोग से बचाता है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Indore",
+      "hi": "इंदौर",
+      "z": "MP_MALWA",
+      "b": "malwa",
+      "lat": 22.7196,
+      "lon": 75.8577
+    },
+    {
+      "en": "Ujjain",
+      "hi": "उज्जैन",
+      "z": "MP_MALWA",
+      "b": "malwa",
+      "lat": 23.1765,
+      "lon": 75.7885
+    },
+    {
+      "en": "Dewas",
+      "hi": "देवास",
+      "z": "MP_MALWA",
+      "b": "malwa",
+      "lat": 22.9676,
+      "lon": 76.0534
+    },
+    {
+      "en": "Mandsaur",
+      "hi": "मंदसौर",
+      "z": "MP_MALWA",
+      "b": "malwa",
+      "lat": 24.0768,
+      "lon": 75.0693
+    },
+    {
+      "en": "Ratlam",
+      "hi": "रतलाम",
+      "z": "MP_MALWA",
+      "b": "malwa",
+      "lat": 23.3315,
+      "lon": 75.0367
+    },
+    {
+      "en": "Khargone",
+      "hi": "खरगोन",
+      "z": "MP_NIMAR",
+      "b": "malwa",
+      "lat": 21.8314,
+      "lon": 75.615
+    },
+    {
+      "en": "Gwalior",
+      "hi": "ग्वालियर",
+      "z": "MP_NIMAR",
+      "b": "cent",
+      "lat": 26.2183,
+      "lon": 78.1828
+    },
+    {
+      "en": "Morena",
+      "hi": "मुरैना",
+      "z": "MP_NIMAR",
+      "b": "cent",
+      "lat": 26.4947,
+      "lon": 77.994
+    },
+    {
+      "en": "Bhopal",
+      "hi": "भोपाल",
+      "z": "MP_CENT",
+      "b": "cent",
+      "lat": 23.2599,
+      "lon": 77.4126
+    },
+    {
+      "en": "Sehore",
+      "hi": "सीहोर",
+      "z": "MP_CENT",
+      "b": "cent",
+      "lat": 23.2032,
+      "lon": 77.0844
+    },
+    {
+      "en": "Narmadapuram",
+      "hi": "नर्मदापुरम",
+      "z": "MP_CENT",
+      "b": "cent",
+      "lat": 22.7519,
+      "lon": 77.7289
+    },
+    {
+      "en": "Jabalpur",
+      "hi": "जबलपुर",
+      "z": "MP_CENT",
+      "b": "cent",
+      "lat": 23.1815,
+      "lon": 79.9864
+    }
+  ],
+  "apmc": {
+    "Indore": {
+      "en": "Indore (Laxmibai Nagar) APMC",
+      "hi": "इंदौर मंडी",
+      "off": {
+        "soybean": 85,
+        "wheat": 90,
+        "gram": 55,
+        "tur": 90,
+        "masoor": 65,
+        "potato": 210,
+        "onion": 190,
+        "tomato": 115,
+        "pea": 140,
+        "garlic": 380,
+        "coriander": 180
+      }
+    },
+    "Ujjain": {
+      "en": "Ujjain APMC",
+      "hi": "उज्जैन मंडी",
+      "off": {
+        "soybean": 70,
+        "wheat": 65,
+        "potato": 165,
+        "onion": 150,
+        "garlic": 340
+      }
+    },
+    "Mandsaur": {
+      "en": "Mandsaur APMC",
+      "hi": "मंदसौर मंडी",
+      "off": {
+        "soybean": 60,
+        "mustard": 50,
+        "maize": 45,
+        "urad": 75,
+        "masoor": 55,
+        "onion": 175,
+        "chilli": 280,
+        "garlic": 550,
+        "coriander": 240,
+        "methi": 190,
+        "isabgol": 260
+      }
+    },
+    "Morena": {
+      "en": "Morena Mustard APMC",
+      "hi": "मुरैना सरसों मंडी",
+      "off": {
+        "mustard": 180,
+        "sesame": 120,
+        "tur": 70
+      }
+    },
+    "Khargone": {
+      "en": "Bedia / Khargone Chilli-Cotton APMC",
+      "hi": "बेड़िया / खरगोन मिर्च-कपास मंडी",
+      "off": {
+        "chilli": 780,
+        "cotton": 125,
+        "tomato": 110,
+        "banana": 110
+      }
+    },
+    "Jabalpur": {
+      "en": "Jabalpur (Sahajpur Matar) APMC",
+      "hi": "जबलपुर (सहजपुर मटर) मंडी",
+      "off": {
+        "pea": 290,
+        "tomato": 120,
+        "potato": 95
+      }
+    }
+  }
+}

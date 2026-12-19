@@ -1,0 +1,247 @@
+{
+  "id": "maize",
+  "icon": "🌽",
+  "category": "Cereals",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Maize",
+    "hi": "मक्का"
+  },
+  "mandi": {
+    "modal": 2835,
+    "min": 2750,
+    "max": 2980,
+    "delta": 28,
+    "msp": 2410,
+    "mspSeason": "KMS 2026-27",
+    "yldRange": [
+      15,
+      24
+    ],
+    "comm": "Maize"
+  },
+  "weatherTriggers": {
+    "rhMin": 75,
+    "tempMin": 22,
+    "tempMax": 34,
+    "alertCardId": "maize_blight",
+    "msg": {
+      "en": "Warm humid monsoon spells accelerate Maize Leaf Blight & FAW.",
+      "hi": "गर्म व नमी वाले मौसम में मक्का झुलसा रोग और फॉल आर्मीवर्म तेजी से फैलते हैं।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "Dekalb DKC-7074, Pioneer P3396, CP-858, Pratap Makka-9, Bio-9637",
+      "win": "20 Jun – 15 Jul"
+    },
+    "MP": {
+      "var": "Pioneer P3396, P3401, Dekalb DKC-7074, DKC-9108, CP-858, JM-216",
+      "win": "20 Jun – 10 Jul"
+    },
+    "MH": {
+      "var": "Syngenta NK-6240, Pioneer P3396, Advanta PAC 751, Phule Maharshi",
+      "win": "15 Jun – 10 Jul & Oct"
+    },
+    "UP": {
+      "var": "Dekalb DKC-9108 Plus, Pioneer P3396 / P1899, Advanta PAC 751, DHM-117",
+      "win": "15 Jun – 15 Jul & Feb (Spring)"
+    },
+    "BR": {
+      "var": "Pioneer P3396, P3522, Dekalb DKC-9108 Plus, DKC-9081, Shaktiman-5 (Kosi Rabi Hub!)",
+      "win": "20 Oct – 25 Nov (Rabi) & Jun"
+    },
+    "KA": {
+      "var": "CP-818, Pioneer P3396, Syngenta NK-6240, Kaveri 50,NAH-1137",
+      "win": "Jun–Jul & Oct"
+    },
+    "TG": {
+      "var": "Pioneer P3396, P3355, Dekalb DKC-9144, Syngenta NK-6240, Kaveri 50, DHM-117",
+      "win": "Jun–Jul & Nov (Yasangi)"
+    }
+  },
+  "info": {
+    "win": "20 Jun – 15 Jul",
+    "seed": 8,
+    "spc": "60 × 20 cm",
+    "var": "Pioneer P3396 / P1899, Bayer Dekalb DKC-9108 Plus, Syngenta NK-6240, Advanta PAC 751, CP-858",
+    "yld": {
+      "en": "15–24 Q/ac",
+      "hi": "15–24 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Cyantraniliprole+Thiamethoxam FS 6ml/kg [Fortenza Duo] against early FAW",
+      "hi": "फॉल आर्मीवर्म बचाव हेतु 6ml/kg [Fortenza Duo (Syngenta)] बीज उपचार"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 50,
+      "bag": 50,
+      "w": {
+        "en": "Basal at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (2 Splits)",
+        "hi": "यूरिया (2 किस्त)"
+      },
+      "kg": 80,
+      "bag": 45,
+      "w": {
+        "en": "25 DAS (knee-high) & 48 DAS",
+        "hi": "25 दिन व 48 दिन पर"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "maize_faw",
+      "kind": "pest",
+      "stg": "15–50 DAS",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Central Whorl",
+        "hi": "मध्य गोभ"
+      },
+      "phi": "25d",
+      "assetBase": "maize-faw",
+      "t": {
+        "en": "Fall Armyworm (FAW)",
+        "hi": "फॉल आर्मीवर्म"
+      },
+      "sym": {
+        "en": "Papery window-panes, ragged whorl holes & wet sawdust frass inside funnel. ETL: 5% plants (early) or 10% (mid-whorl).",
+        "hi": "पारदर्शी झिल्ली, गोभ में कटे छेद व गीले बुरादे जैसा मल। सीमा: शुरुआत में 5% पौधे प्रभावित।"
+      },
+      "ipm": {
+        "en": "5 FAW traps/ac; pinch sand+lime (9:1) or spray Neem 1500ppm / Metarhizium directly down into central whorl.",
+        "hi": "5 फेरोमोन ट्रैप/एकड़; नोजल सीधा गोभ के अंदर रखकर नीम तेल या दवा डालें।"
+      },
+      "look": {
+        "en": "Not Stem Borer (neat horizontal row of pin-holes & dead-heart).",
+        "hi": "तना छेदक में सीधी कतार में बारीक छेद व सूखी गोभ दिखती है।"
+      },
+      "meds": [
+        {
+          "tech": "Emamectin Benzoate 5% SG",
+          "grp": "IRAC 6",
+          "acre": 90,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)",
+            "Xplode (IIL)"
+          ]
+        },
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 80,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Voliam (Syngenta)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Spinetoram 11.7% SC",
+          "grp": "IRAC 5",
+          "acre": 100,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)",
+            "Summit (Tata)"
+          ]
+        },
+        {
+          "tech": "Broflanilide 20% SC (29d PHI on Maize)",
+          "grp": "IRAC 30",
+          "acre": 50,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Brofreya (PI Industries)"
+          ]
+        },
+        {
+          "tech": "Isocycloseram 18.1% SC",
+          "grp": "IRAC 30",
+          "acre": 120,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Incipio (Syngenta)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maize_blight",
+      "kind": "disease",
+      "stg": "35–75 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Lower Leaves",
+        "hi": "निचली पत्तियां"
+      },
+      "phi": "25d",
+      "assetBase": "maize-blight",
+      "t": {
+        "en": "Maydis & Turcicum Leaf Blight",
+        "hi": "मक्का पत्ती झुलसा (ब्लाइट)"
+      },
+      "sym": {
+        "en": "Tan-brown elongated cigar-shaped lesions climbing from lower leaves in humid rains. ETL: 10% lower leaf area pre-tassel.",
+        "hi": "बारिश की नमी में निचली पत्तियों पर लंबे सिगार जैसे भूरे धब्बे। सीमा: 10% निचली पत्ती प्रभावित।"
+      },
+      "ipm": {
+        "en": "Drain excess rainwater in Mewar/Hadoti; strip bottom 2 blighted leaves touching soil; bury old crop trash.",
+        "hi": "जल निकासी रखें व जमीन छूती रोगी निचली 2 पत्तियां हटाकर नष्ट करें।"
+      },
+      "look": {
+        "en": "Not N-deficiency (smooth V-yellowing down midrib from leaf tip).",
+        "hi": "नाइट्रोजन कमी में पत्ती नोक से मध्य नस पर V-आकार पीलापन आता है।"
+      },
+      "meds": [
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Amistar Top (Syngenta)",
+            "Godewa Super (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Mancozeb 75% WP",
+          "grp": "FRAC M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45",
+            "Dithane M-45"
+          ]
+        }
+      ]
+    }
+  ]
+}

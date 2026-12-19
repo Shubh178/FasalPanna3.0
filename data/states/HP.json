@@ -1,0 +1,226 @@
+{
+  "code": "HP",
+  "name": {
+    "en": "Himachal Pradesh",
+    "hi": "हिमाचल प्रदेश"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Himachal",
+      "hi": "संपूर्ण हिमाचल"
+    },
+    {
+      "id": "mid",
+      "en": "🍅 Solan-Shimla Off-Season Veg",
+      "hi": "🍅 सोलन-शिमला सब्जी-बागवानी"
+    },
+    {
+      "id": "lower",
+      "en": "🌾 Kangra-Una Sub-Montane",
+      "hi": "🌾 कांगड़ा-ऊना निचला क्षेत्र"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.2,
+      "en": "HP Bigha (5=1Ac)",
+      "hi": "बीघा (हिमाचल 5=1Ac)"
+    },
+    {
+      "val": 0.125,
+      "en": "Kanal (Kangra/Una)",
+      "hi": "कनाल (8=1 एकड़)"
+    },
+    {
+      "val": 0.01,
+      "en": "Biswa (HP)",
+      "hi": "बिस्वा"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "HP_MID_HIGH": {
+      "n": "HP-II/III Mid & High Hills Temperate",
+      "r": "1200–1600 mm",
+      "soil": "Brown Hill & Loamy Gravel",
+      "sau": "YSPUHF Nauni Solan / CPRI Shimla Belt",
+      "c": [
+        "tomato",
+        "pea",
+        "cauliflower",
+        "potato",
+        "garlic",
+        "chilli",
+        "pomegranate",
+        "maize"
+      ],
+      "monthlyRainMm": [
+        68,
+        75,
+        78,
+        48,
+        58,
+        125,
+        310,
+        285,
+        140,
+        28,
+        14,
+        38
+      ],
+      "rabi": {
+        "en": "Sirmaur-Solan A-Grade Garlic (Ooty-1/Local), Winter Pea & Polyhouse Vegetables: protect tender Pea pods from frost & Purple Blotch in Garlic.",
+        "hi": "सिरमौर-सोलन लहसुन व मटर क्षेत्र: पाले से मटर बचाव व लहसुन में पर्पल ब्लॉच झुलसा की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Solan 'Red Gold' Off-Season Tomato (Himsona/Heemsohna), Shimla Seed Potato & Kullu Anar/Veg: high monsoon Late Blight & Fruit Borer/Tuta watch!",
+        "hi": "सोलन 'रेड गोल्ड' बेमौसमी टमाटर (हिमसोना) व शिमला आलू: बरसाती कोहरे में पछेती झुलसा (Orondis/Equation Pro) व टुटा पिनवर्म से बचाव करें!"
+      },
+      "tip": {
+        "en": "Two-tier wire staking + 25-micron mulch keeps Solan monsoon Tomatoes 30 cm above wet soil splashes.",
+        "hi": "मल्चिंग व ऊंची तार स्टेकिंग बरसाती टमाटर को मिट्टी जनित झुलसा से बचाती है।"
+      }
+    },
+    "HP_LOW": {
+      "n": "HP-I Sub-Montane Low Hills",
+      "r": "1100–1450 mm",
+      "soil": "Alluvial & Shivalik Loam",
+      "sau": "CSK HPKV Palampur / Una-Kangra-Mandi Belt",
+      "c": [
+        "wheat",
+        "maize",
+        "paddy",
+        "potato",
+        "mustard",
+        "kinnow",
+        "mango",
+        "turmeric",
+        "pea"
+      ],
+      "monthlyRainMm": [
+        52,
+        56,
+        54,
+        32,
+        44,
+        118,
+        365,
+        345,
+        155,
+        24,
+        10,
+        26
+      ],
+      "rabi": {
+        "en": "Una Potato & Wheat Bowl + Nurpur/Kangra Kinnow-Citrus: watch Jan–Feb Wheat Yellow Rust (starts early in sub-Himalayan foothills!) & Potato Blight.",
+        "hi": "ऊना आलू-गेहूं व कांगड़ा किन्नू क्षेत्र: शिवालिक तलहटी में गेहूं का पीला रतुआ सबसे पहले दिखता है—जनवरी से ही निगरानी रखें!"
+      },
+      "kharif": {
+        "en": "Hill Maize, Kangra Paddy & Turmeric: scout Maize Fall Armyworm & Leaf Blight.",
+        "hi": "मक्का, धान व हल्दी क्षेत्र: मक्का गोभ में फॉल आर्मीवर्म व पत्ती झुलसा जांचें।"
+      },
+      "tip": {
+        "en": "Grow Yellow-Rust resistant Wheat varieties in Shivalik foothills to stop early spore buildup.",
+        "hi": "शिवालिक तलहटी में पीला रतुआ रोधी गेहूं किस्में ही बोएं।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Solan",
+      "hi": "सोलन",
+      "z": "HP_MID_HIGH",
+      "b": "mid",
+      "lat": 30.9045,
+      "lon": 77.0967
+    },
+    {
+      "en": "Shimla",
+      "hi": "शिमला",
+      "z": "HP_MID_HIGH",
+      "b": "mid",
+      "lat": 31.1048,
+      "lon": 77.1734
+    },
+    {
+      "en": "Sirmaur (Nahan)",
+      "hi": "सिरमौर",
+      "z": "HP_MID_HIGH",
+      "b": "mid",
+      "lat": 30.5594,
+      "lon": 77.2956
+    },
+    {
+      "en": "Kullu",
+      "hi": "कुल्लू",
+      "z": "HP_MID_HIGH",
+      "b": "mid",
+      "lat": 31.9592,
+      "lon": 77.1089
+    },
+    {
+      "en": "Mandi",
+      "hi": "मंडी",
+      "z": "HP_LOW",
+      "b": "mid",
+      "lat": 31.7087,
+      "lon": 76.932
+    },
+    {
+      "en": "Kangra",
+      "hi": "कांगड़ा",
+      "z": "HP_LOW",
+      "b": "lower",
+      "lat": 32.0998,
+      "lon": 76.2691
+    },
+    {
+      "en": "Una",
+      "hi": "ऊना",
+      "z": "HP_LOW",
+      "b": "lower",
+      "lat": 31.4685,
+      "lon": 76.2708
+    }
+  ],
+  "apmc": {
+    "Solan": {
+      "en": "Solan Off-Season Tomato-Pea APMC",
+      "hi": "सोलन टमाटर-मटर मंडी",
+      "off": {
+        "tomato": 420,
+        "pea": 450,
+        "garlic": 480,
+        "cauliflower": 210
+      }
+    },
+    "Kullu": {
+      "en": "Bhuntar (Kullu) Horti APMC",
+      "hi": "भुंतर (कुल्लू) मंडी",
+      "off": {
+        "pomegranate": 520,
+        "pea": 410,
+        "garlic": 450
+      }
+    },
+    "Una": {
+      "en": "Una Potato-Grain APMC",
+      "hi": "ऊना आलू-अनाज मंडी",
+      "off": {
+        "potato": 175,
+        "wheat": 45,
+        "maize": 65
+      }
+    }
+  }
+}

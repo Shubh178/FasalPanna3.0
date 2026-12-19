@@ -1,0 +1,228 @@
+{
+  "code": "CG",
+  "name": {
+    "en": "Chhattisgarh",
+    "hi": "छत्तीसगढ़"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Chhattisgarh",
+      "hi": "संपूर्ण छत्तीसगढ़"
+    },
+    {
+      "id": "plains",
+      "en": "🍚 Mahanadi Rice Bowl",
+      "hi": "🍚 महानदी धान कटोरा"
+    },
+    {
+      "id": "plat",
+      "en": "🌿 Bastar & Surguja Hills",
+      "hi": "🌿 बस्तर व सरगुजा पठार"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.01,
+      "en": "Dismil (100=1Ac)",
+      "hi": "डिसमिल (100=1 एकड़)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "CG_PLAINS": {
+      "n": "CG-1 Chhattisgarh Plains",
+      "r": "1200–1400 mm",
+      "soil": "Kanhar (Black) & Matasi (Yellow Loam)",
+      "sau": "IGKV Raipur / Bilaspur-Durg Belt",
+      "c": [
+        "paddy",
+        "gram",
+        "wheat",
+        "mustard",
+        "tomato",
+        "maize",
+        "tur",
+        "urad",
+        "masoor",
+        "brinjal",
+        "okra",
+        "banana"
+      ],
+      "monthlyRainMm": [
+        12,
+        14,
+        14,
+        14,
+        22,
+        185,
+        375,
+        360,
+        210,
+        55,
+        10,
+        5
+      ],
+      "rabi": {
+        "en": "Kanhar Clay Chickpea (Gram), Utera/Line Masoor, Mustard & Durg-Raipur Drip Tomato/Vegetables: scout Gram Pod Borer & Tomato Blight.",
+        "hi": "कन्हार मिट्टी चना, मसूर, सरसों व दुर्ग-रायपुर ड्रिप टमाटर: चना फली छेदक व टमाटर झुलसा की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Central India's Rice Bowl: leave 30 cm BPH alleyways in dense Paddy & scout Blast/Stem Borer during humid Aug–Sep.",
+        "hi": "धान का कटोरा: घने धान में भूरा फुदका (BPH) रोकने हेतु हर 2.5 मीटर पर पाटा गली छोड़ें व झोंका जांचें।"
+      },
+      "tip": {
+        "en": "Drain standing water for 3–4 days at first BPH hopper sight before applying Pexalon/Chess.",
+        "hi": "भूरा फुदका दिखते ही स्प्रे से पहले 3–4 दिन खेत से खड़ा पानी निकालें।"
+      }
+    },
+    "CG_HILLS": {
+      "n": "CG-2/3 Bastar Plateau & Northern Hills",
+      "r": "1350–1550 mm",
+      "soil": "Red Lateritic & Forest Loam",
+      "sau": "IGKV Jagdalpur / Ambikapur Belt",
+      "c": [
+        "paddy",
+        "maize",
+        "tur",
+        "urad",
+        "mustard",
+        "tomato",
+        "potato",
+        "turmeric",
+        "mango"
+      ],
+      "monthlyRainMm": [
+        11,
+        15,
+        16,
+        26,
+        42,
+        205,
+        395,
+        380,
+        225,
+        72,
+        14,
+        6
+      ],
+      "rabi": {
+        "en": "Surguja Potato, Mustard & Bastar Maize/Vegetables: watch Jan fog Potato Late Blight & Mustard Aphids.",
+        "hi": "सरगुजा आलू-सरसों व बस्तर सब्जी-मक्का: जनवरी कोहरे में आलू पछेती झुलसा व सरसों माहू जांचें।"
+      },
+      "kharif": {
+        "en": "Upland Maize, Paddy, Tur & Turmeric belt: plant vegetables/turmeric on raised beds for rapid rain runoff.",
+        "hi": "पठारी मक्का, धान, अरहर व हल्दी क्षेत्र: भारी बारिश निकासी हेतु ऊंचे बेड अपनाएं।"
+      },
+      "tip": {
+        "en": "Seed treatment with Trichoderma + Rhizobium improves pulse nodulation in slightly acidic upland soils.",
+        "hi": "हल्की अम्लीय पठारी मिट्टी में राइजोबियम व ट्राइकोडर्मा बीज उपचार दलहन उपज बढ़ाता है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Raipur",
+      "hi": "रायपुर",
+      "z": "CG_PLAINS",
+      "b": "plains",
+      "lat": 21.2514,
+      "lon": 81.6296
+    },
+    {
+      "en": "Durg",
+      "hi": "दुर्ग",
+      "z": "CG_PLAINS",
+      "b": "plains",
+      "lat": 21.1904,
+      "lon": 81.2849
+    },
+    {
+      "en": "Bilaspur",
+      "hi": "बिलासपुर",
+      "z": "CG_PLAINS",
+      "b": "plains",
+      "lat": 22.0797,
+      "lon": 82.1409
+    },
+    {
+      "en": "Rajnandgaon",
+      "hi": "राजनांदगांव",
+      "z": "CG_PLAINS",
+      "b": "plains",
+      "lat": 21.0974,
+      "lon": 81.0302
+    },
+    {
+      "en": "Dhamtari",
+      "hi": "धमतरी",
+      "z": "CG_PLAINS",
+      "b": "plains",
+      "lat": 20.7072,
+      "lon": 81.5498
+    },
+    {
+      "en": "Janjgir-Champa",
+      "hi": "जांजगीर-चांपा",
+      "z": "CG_PLAINS",
+      "b": "plains",
+      "lat": 22.0116,
+      "lon": 82.5768
+    },
+    {
+      "en": "Bastar (Jagdalpur)",
+      "hi": "बस्तर (जगदलपुर)",
+      "z": "CG_HILLS",
+      "b": "plat",
+      "lat": 19.0748,
+      "lon": 82.0082
+    },
+    {
+      "en": "Surguja (Ambikapur)",
+      "hi": "सरगुजा (अंबिकापुर)",
+      "z": "CG_HILLS",
+      "b": "plat",
+      "lat": 23.1186,
+      "lon": 83.1957
+    }
+  ],
+  "apmc": {
+    "Raipur": {
+      "en": "Bhatapara / Raipur Grain-Veg APMC",
+      "hi": "भाटापारा / रायपुर मंडी",
+      "off": {
+        "paddy": 85,
+        "gram": 70,
+        "tomato": 130
+      }
+    },
+    "Durg": {
+      "en": "Durg Drip-Vegetable Hub",
+      "hi": "दुर्ग सब्जी मंडी",
+      "off": {
+        "tomato": 145,
+        "brinjal": 90,
+        "okra": 110,
+        "cucurbits": 85
+      }
+    },
+    "Rajnandgaon": {
+      "en": "Rajnandgaon Pulse-Soy APMC",
+      "hi": "राजनांदगांव मंडी",
+      "off": {
+        "gram": 95,
+        "soybean": 60,
+        "paddy": 75
+      }
+    }
+  }
+}

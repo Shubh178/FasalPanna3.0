@@ -1,0 +1,240 @@
+{
+  "code": "OD",
+  "name": {
+    "en": "Odisha",
+    "hi": "ओडिशा"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Odisha",
+      "hi": "संपूर्ण ओडिशा"
+    },
+    {
+      "id": "coast",
+      "en": "🍚 Coastal Delta Rice-Veg",
+      "hi": "🍚 तटीय डेल्टा बेल्ट"
+    },
+    {
+      "id": "west",
+      "en": "☁️ Western Bargarh-Kalahandi",
+      "hi": "☁️ पश्चिमी बरगढ़-कालाहांडी"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.01,
+      "en": "Decimal (100=1Ac)",
+      "hi": "डिसमिल (100=1 एकड़)"
+    },
+    {
+      "val": 0.04,
+      "en": "Guntha (OD 25=1Ac)",
+      "hi": "गुंठा (ओडिशा)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "OD_COAST": {
+      "n": "OD-4 East & SE Coastal Plains",
+      "r": "1350–1550 mm",
+      "soil": "Deltaic Alluvial & Coastal Sandy-Loam",
+      "sau": "OUAT Bhubaneswar / NRRI Cuttack Belt",
+      "c": [
+        "paddy",
+        "moong",
+        "urad",
+        "groundnut",
+        "brinjal",
+        "tomato",
+        "okra",
+        "potato",
+        "cauliflower",
+        "banana",
+        "sesame"
+      ],
+      "monthlyRainMm": [
+        12,
+        18,
+        24,
+        34,
+        75,
+        205,
+        325,
+        330,
+        245,
+        138,
+        38,
+        7
+      ],
+      "rabi": {
+        "en": "Paira/Irrigated Moong-Urad, Rabi Groundnut & Brinjal/Vegetables: watch Moong YMV whitefly, Groundnut Tikka & Brinjal Borer.",
+        "hi": "धान के बाद मूंग-उड़द, रबी मूंगफली व बैंगन-टमाटर: मूंग में पीला मोज़ेक व बैंगन छेदक ट्रैप की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Coastal Kharif Paddy belt: plant flood/submergence-tolerant varieties (Swarna Sub-1 / CR Dhan) & scout Stem Borer / BPH.",
+        "hi": "तटीय धान क्षेत्र: जलभराव सहनशील किस्में बोएं व तना छेदक तथा भूरा फुदका जांचें।"
+      },
+      "tip": {
+        "en": "Apply Gypsum at pegging in Rabi river-bed/coastal sandy-loam Groundnut for high shelling %.",
+        "hi": "रबी मूंगफली में सुई बनते समय जिप्सम देने से फली ठोस भरती है।"
+      }
+    },
+    "OD_WEST": {
+      "n": "OD-7/8 Western Undulating & Central Table",
+      "r": "1250–1450 mm",
+      "soil": "Black Cotton & Red Loam",
+      "sau": "OUAT Chiplima / Bargarh-Kalahandi Belt",
+      "c": [
+        "paddy",
+        "cotton",
+        "maize",
+        "tur",
+        "moong",
+        "groundnut",
+        "onion",
+        "tomato",
+        "turmeric",
+        "mango"
+      ],
+      "monthlyRainMm": [
+        12,
+        15,
+        18,
+        22,
+        42,
+        215,
+        365,
+        355,
+        220,
+        68,
+        14,
+        5
+      ],
+      "rabi": {
+        "en": "Hirakud Canal Dalua (Rabi) Paddy Bowl (Bargarh-Sambalpur) & Bolangir Onion/Pulses: watch Paddy BPH, Blast & Onion Thrips.",
+        "hi": "हीराकुंड नहरी रबी धान (बरगढ़-संबलपुर) व प्याज-दलहन: धान में भूरा फुदका व झोंका रोग की नियमित जांच करें।"
+      },
+      "kharif": {
+        "en": "Kalahandi-Rayagada Cotton, Maize, Tur & Kandhamal/Koraput Turmeric: install Cotton PBW traps & raised Turmeric beds.",
+        "hi": "कालाहांडी कपास, मक्का, अरहर व हल्दी क्षेत्र: कपास में गुलाबी सुंडी ट्रैप लगाएं व जल निकासी रखें।"
+      },
+      "tip": {
+        "en": "Balanced Potash splits in Hirakud irrigated Paddy stiffen straw & reduce BPH/Sheath Blight severity.",
+        "hi": "सिंचित धान में पोटाश के संतुलित प्रयोग से तना मजबूत रहता है व रोग कम लगते हैं।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Cuttack",
+      "hi": "कटक",
+      "z": "OD_COAST",
+      "b": "coast",
+      "lat": 20.4625,
+      "lon": 85.883
+    },
+    {
+      "en": "Khordha (Bhubaneswar)",
+      "hi": "खोर्धा (भुवनेश्वर)",
+      "z": "OD_COAST",
+      "b": "coast",
+      "lat": 20.2961,
+      "lon": 85.8245
+    },
+    {
+      "en": "Balasore",
+      "hi": "बालासोर",
+      "z": "OD_COAST",
+      "b": "coast",
+      "lat": 21.4934,
+      "lon": 86.9135
+    },
+    {
+      "en": "Ganjam (Berhampur)",
+      "hi": "गंजाम",
+      "z": "OD_COAST",
+      "b": "coast",
+      "lat": 19.315,
+      "lon": 84.7941
+    },
+    {
+      "en": "Puri",
+      "hi": "पुरी",
+      "z": "OD_COAST",
+      "b": "coast",
+      "lat": 19.8135,
+      "lon": 85.8312
+    },
+    {
+      "en": "Bargarh",
+      "hi": "बरगढ़",
+      "z": "OD_WEST",
+      "b": "west",
+      "lat": 21.334,
+      "lon": 83.6191
+    },
+    {
+      "en": "Sambalpur",
+      "hi": "संबलपुर",
+      "z": "OD_WEST",
+      "b": "west",
+      "lat": 21.4669,
+      "lon": 83.9812
+    },
+    {
+      "en": "Kalahandi",
+      "hi": "कालाहांडी",
+      "z": "OD_WEST",
+      "b": "west",
+      "lat": 19.9137,
+      "lon": 83.1649
+    },
+    {
+      "en": "Koraput",
+      "hi": "कोरापुट",
+      "z": "OD_WEST",
+      "b": "west",
+      "lat": 18.8135,
+      "lon": 82.7123
+    }
+  ],
+  "apmc": {
+    "Bargarh": {
+      "en": "Bargarh / Attabira Paddy Bowl RMC",
+      "hi": "बरगढ़ धान मंडी",
+      "off": {
+        "paddy": 95,
+        "groundnut": 110
+      }
+    },
+    "Kalahandi": {
+      "en": "Kesinga (Kalahandi) Cotton-Pulse RMC",
+      "hi": "केसिंगा कपास-दलहन मंडी",
+      "off": {
+        "cotton": 135,
+        "tur": 90,
+        "maize": 70
+      }
+    },
+    "Cuttack": {
+      "en": "Chhatrabazar (Cuttack) Veg-Pulse Market",
+      "hi": "कटक सब्जी मंडी",
+      "off": {
+        "brinjal": 140,
+        "tomato": 130,
+        "potato": 110,
+        "moong": 95
+      }
+    }
+  }
+}

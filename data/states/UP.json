@@ -1,0 +1,357 @@
+{
+  "code": "UP",
+  "name": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Belts",
+      "hi": "सभी क्षेत्र"
+    },
+    {
+      "id": "west",
+      "en": "🌾 West/Central UP",
+      "hi": "🌾 पश्चिमी/मध्य उ.प्र."
+    },
+    {
+      "id": "east",
+      "en": "🌿 Purvanchal/Bundel.",
+      "hi": "🌿 पूर्वांचल/बुंदेलखंड"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.625,
+      "en": "Pucca Bigha",
+      "hi": "पक्का बीघा"
+    },
+    {
+      "val": 0.208,
+      "en": "Kaccha Bigha",
+      "hi": "कच्चा बीघा"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "UP_WEST": {
+      "n": "UP-3 Western Plains",
+      "r": "750–950 mm",
+      "soil": "Deep Alluvial Loam",
+      "sau": "SVPUAT Meerut / Agra-Aligarh Belt",
+      "c": [
+        "wheat",
+        "sugarcane",
+        "potato",
+        "paddy",
+        "mustard",
+        "bajra",
+        "maize",
+        "barley",
+        "urad",
+        "moong",
+        "masoor",
+        "pea",
+        "tomato",
+        "cauliflower",
+        "onion",
+        "melon",
+        "cucurbits",
+        "okra",
+        "mango",
+        "garlic",
+        "coriander",
+        "methi"
+      ],
+      "monthlyRainMm": [
+        18,
+        16,
+        12,
+        8,
+        16,
+        78,
+        245,
+        240,
+        122,
+        18,
+        4,
+        8
+      ],
+      "rabi": {
+        "en": "Indo-Gangetic Fog Alert: high Jan–Feb risk of Wheat Yellow Rust & Mustard White Rust/Aphids—scout every 5 days.",
+        "hi": "गंगा-यमुना मैदानी कोहरा अलर्ट: गेहूं में पीला रतुआ व सरसों में माहू/सफेद रतुआ की हर 5 दिन जांच करें।"
+      },
+      "kharif": {
+        "en": "Basmati Paddy, Bajra & Maize belt: scout Paddy Blast/BPH & drain standing water during BPH build-up.",
+        "hi": "बासमती धान, बाजरा व मक्का क्षेत्र: धान में झोंका रोग व भूरा फुदका जांचें।"
+      },
+      "tip": {
+        "en": "Apply 10 kg/ac Zinc Sulphate (33%) basal in Paddy-Wheat rotations.",
+        "hi": "धान-गेहूं फसल चक्र में जिंक सल्फेट प्रति एकड़ बुवाई पर अवश्य दें।"
+      }
+    },
+    "UP_BUNDEL": {
+      "n": "UP-6 Bundelkhand",
+      "r": "700–900 mm",
+      "soil": "Mar/Kabar Black & Red",
+      "sau": "BUAT Banda / Jhansi Pulse-Oilseed Belt",
+      "c": [
+        "gram",
+        "mustard",
+        "wheat",
+        "sesame",
+        "groundnut",
+        "jowar",
+        "barley",
+        "urad",
+        "masoor",
+        "tur",
+        "moong",
+        "pea",
+        "tomato",
+        "chilli",
+        "onion",
+        "cucurbits",
+        "coriander",
+        "garlic",
+        "methi",
+        "kinnow"
+      ],
+      "monthlyRainMm": [
+        12,
+        10,
+        7,
+        4,
+        9,
+        82,
+        265,
+        260,
+        125,
+        20,
+        5,
+        5
+      ],
+      "rabi": {
+        "en": "Bundelkhand Pulse-Oilseed Hub: coat Gram & Barley seed against Wilt/Smut & install 5 Helilure traps/ac.",
+        "hi": "बुंदेलखंड दलहन-तिलहन क्षेत्र: चने व जौ में बीज उपचार करें व फूल पूर्व फेरोमोन ट्रैप लगाएं।"
+      },
+      "kharif": {
+        "en": "Sesame (Til), Groundnut & Jowar belt: prevent waterlogging in Sesame & watch Antigastra leaf webber.",
+        "hi": "तिल, मूंगफली व ज्वार क्षेत्र: तिल में जलभराव न होने दें व पत्ती लपेटक इल्ली जांचें।"
+      },
+      "tip": {
+        "en": "Line sowing with seed-cum-ferti drill conserves residual soil moisture.",
+        "hi": "सीड-ड्रिल से कतार बुवाई करने से बुंदेलखंड की मिट्टी में नमी टिकती है।"
+      }
+    },
+    "UP_EAST": {
+      "n": "UP-7/8 Central & Purvanchal",
+      "r": "900–1150 mm",
+      "soil": "Alluvial Clay-Loam",
+      "sau": "ANDUAT Ayodhya / Varanasi Belt",
+      "c": [
+        "paddy",
+        "wheat",
+        "mustard",
+        "maize",
+        "gram",
+        "barley",
+        "sugarcane",
+        "tur",
+        "masoor",
+        "moong",
+        "urad",
+        "tomato",
+        "potato",
+        "pea",
+        "cauliflower",
+        "brinjal",
+        "okra",
+        "chilli",
+        "cucurbits",
+        "melon",
+        "mango",
+        "banana",
+        "turmeric",
+        "garlic",
+        "coriander"
+      ],
+      "monthlyRainMm": [
+        16,
+        14,
+        9,
+        7,
+        22,
+        115,
+        310,
+        295,
+        165,
+        32,
+        6,
+        6
+      ],
+      "rabi": {
+        "en": "Purvanchal Rabi Watch: sow DBW-187 Wheat timely in Nov to beat March terminal heat; watch Mustard Aphids.",
+        "hi": "पूर्वांचल रबी सलाह: नवंबर में समय पर गेहूं बोएं ताकि मार्च की पछुआ हवा से बचाव रहे।"
+      },
+      "kharif": {
+        "en": "Core Purvanchal Paddy & Maize belt: use Swarna Sub-1 in flood-prone pockets & watch Stem Borer / Blast.",
+        "hi": "पूर्वांचल धान व मक्का क्षेत्र: जलभराव वाले खेतों में स्वर्णा सब-1 लगाएं व तना छेदक जांचें।"
+      },
+      "tip": {
+        "en": "Split Urea top-dressing strictly after draining standing floodwater in Paddy.",
+        "hi": "धान में यूरिया हमेशा खड़ा पानी कम करके किस्तों में दें।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Agra",
+      "hi": "आगरा",
+      "z": "UP_WEST",
+      "b": "west",
+      "lat": 27.1767,
+      "lon": 78.0081
+    },
+    {
+      "en": "Meerut",
+      "hi": "मेरठ",
+      "z": "UP_WEST",
+      "b": "west",
+      "lat": 28.9845,
+      "lon": 77.7064
+    },
+    {
+      "en": "Aligarh",
+      "hi": "अलीगढ़",
+      "z": "UP_WEST",
+      "b": "west",
+      "lat": 27.8974,
+      "lon": 78.088
+    },
+    {
+      "en": "Bareilly",
+      "hi": "बरेली",
+      "z": "UP_WEST",
+      "b": "west",
+      "lat": 28.367,
+      "lon": 79.4304
+    },
+    {
+      "en": "Lucknow",
+      "hi": "लखनऊ",
+      "z": "UP_EAST",
+      "b": "west",
+      "lat": 26.8467,
+      "lon": 80.9462
+    },
+    {
+      "en": "Kanpur",
+      "hi": "कानपुर",
+      "z": "UP_EAST",
+      "b": "west",
+      "lat": 26.4499,
+      "lon": 80.3319
+    },
+    {
+      "en": "Jhansi",
+      "hi": "झांसी",
+      "z": "UP_BUNDEL",
+      "b": "east",
+      "lat": 25.4484,
+      "lon": 78.5685
+    },
+    {
+      "en": "Banda",
+      "hi": "बांदा",
+      "z": "UP_BUNDEL",
+      "b": "east",
+      "lat": 25.4763,
+      "lon": 80.3395
+    },
+    {
+      "en": "Varanasi",
+      "hi": "वाराणसी",
+      "z": "UP_EAST",
+      "b": "east",
+      "lat": 25.3176,
+      "lon": 82.9739
+    },
+    {
+      "en": "Gorakhpur",
+      "hi": "गोरखपुर",
+      "z": "UP_EAST",
+      "b": "east",
+      "lat": 26.7606,
+      "lon": 83.3732
+    }
+  ],
+  "apmc": {
+    "Agra": {
+      "en": "Agra (Kheragarh) APMC",
+      "hi": "आगरा मंडी",
+      "off": {
+        "mustard": 150,
+        "wheat": 25,
+        "bajra": 40,
+        "moong": 60,
+        "potato": 185,
+        "pea": 95,
+        "melon": 75,
+        "garlic": 220
+      }
+    },
+    "Varanasi": {
+      "en": "Varanasi (Paharia) APMC",
+      "hi": "वाराणसी मंडी",
+      "off": {
+        "paddy": 65,
+        "wheat": 35,
+        "gram": 55,
+        "tur": 135,
+        "masoor": 80,
+        "sugarcane": 15,
+        "tomato": 180,
+        "pea": 165,
+        "cauliflower": 120,
+        "brinjal": 95,
+        "okra": 110,
+        "mango": 380,
+        "banana": 110,
+        "turmeric": 150
+      }
+    },
+    "Jhansi": {
+      "en": "Jhansi APMC",
+      "hi": "झांसी मंडी",
+      "off": {
+        "gram": 65,
+        "sesame": 180,
+        "groundnut": 50,
+        "urad": 110,
+        "masoor": 95,
+        "tur": 85,
+        "pea": 195,
+        "tomato": 90
+      }
+    },
+    "Lucknow": {
+      "en": "Malihabad / Dubagga Mango APMC",
+      "hi": "मलिहाबाद / लखनऊ आम मंडी",
+      "off": {
+        "mango": 420,
+        "banana": 95
+      }
+    }
+  }
+}

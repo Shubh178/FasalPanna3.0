@@ -1,0 +1,242 @@
+{
+  "code": "AP",
+  "name": {
+    "en": "Andhra Pradesh",
+    "hi": "आंध्र प्रदेश"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Andhra",
+      "hi": "संपूर्ण आंध्र"
+    },
+    {
+      "id": "coast",
+      "en": "🌶️ Coastal / Guntur-Delta",
+      "hi": "🌶️ तटीय गुंटूर-डेल्टा"
+    },
+    {
+      "id": "rayal",
+      "en": "🥜 Rayalaseema Horti-Dry",
+      "hi": "🥜 रायलसीमा बागवानी"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.01,
+      "en": "Cent (100=1Ac)",
+      "hi": "सेंट (100=1 एकड़)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "AP_COAST": {
+      "n": "AP-2/3 Krishna-Godavari & Coastal",
+      "r": "950–1150 mm",
+      "soil": "Deltaic Alluvial & Black Cotton",
+      "sau": "ANGRAU Lam Guntur / Dr.YSRHU Belt",
+      "c": [
+        "chilli",
+        "paddy",
+        "cotton",
+        "urad",
+        "moong",
+        "maize",
+        "mango",
+        "banana",
+        "turmeric"
+      ],
+      "monthlyRainMm": [
+        8,
+        9,
+        12,
+        22,
+        58,
+        118,
+        195,
+        190,
+        175,
+        185,
+        105,
+        25
+      ],
+      "rabi": {
+        "en": "Guntur Chilli Peak Fruiting, Rice-Fallow Urad/Moong & Rabi Maize: watch Chilli Black Thrips/Die-back & NE-monsoon cyclonic showers.",
+        "hi": "गुंटूर मिर्च, धान-परती उड़द/मूंग व रबी मक्का: लौटते मानसून की नमी में मिर्च फल सड़न व ब्लैक थ्रिप्स से बचाव करें।"
+      },
+      "kharif": {
+        "en": "Krishna-Godavari Paddy Bowl & Cotton belt: monitor Paddy BPH (Pexalon/Chess) & Blast; maintain field drains against coastal depressions.",
+        "hi": "कृष्णा-गोदावरी धान व कपास क्षेत्र: धान में भूरा फुदका (BPH) व झोंका रोग की निगरानी रखें।"
+      },
+      "tip": {
+        "en": "In Rice-fallow Blackgram (TBG-104/LBG-752), foliar 2% DAP + 13:0:45 at flowering boosts pod fill without extra irrigation.",
+        "hi": "धान के बाद बोई गई उड़द में फूल पर 13:0:45 स्प्रे से फली भराव उत्कृष्ट रहता है।"
+      }
+    },
+    "AP_RAYAL": {
+      "n": "AP-5/6 Rayalaseema Scarce-Rainfall",
+      "r": "550–720 mm",
+      "soil": "Red Loam & Black Vertisol",
+      "sau": "ANGRAU Tirupati / Anantapur-Kurnool-Chittoor Belt",
+      "c": [
+        "groundnut",
+        "tomato",
+        "banana",
+        "mango",
+        "onion",
+        "gram",
+        "chilli",
+        "pomegranate",
+        "sunflower",
+        "jowar"
+      ],
+      "monthlyRainMm": [
+        4,
+        5,
+        9,
+        22,
+        54,
+        68,
+        92,
+        105,
+        138,
+        128,
+        62,
+        18
+      ],
+      "rabi": {
+        "en": "Kurnool Bengal Gram & Onion, Madanapalle Tomato & Anantapur Drip Banana/Melon: watch Tomato Pinworm/Blight & Gram Pod Borer.",
+        "hi": "कुरनूल चना-प्याज, मदनपल्ली टमाटर व अनंतपुर ड्रिप केला: टमाटर पिनवर्म व चना फली छेदक की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Anantapur Rainfed Groundnut & Chittoor Totapuri/Benishan Mango belt: apply 100 kg Gypsum at Groundnut pegging & watch Tikka / Leaf Miner.",
+        "hi": "अनंतपुर मूंगफली व चित्तूर आम क्षेत्र: मूंगफली में सुई बनते समय जिप्सम दें व टिक्का रोग जांचें।"
+      },
+      "tip": {
+        "en": "Blue polypropylene bunch sleeves on Anantapur/Kadapa G-9 Banana prevent Rust Thrips & sunscald.",
+        "hi": "केले की घार पर नीला फ्रूट-स्लीव कवर पहनाने से निर्यात ग्रेड चमक मिलती है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Guntur",
+      "hi": "गुंटूर",
+      "z": "AP_COAST",
+      "b": "coast",
+      "lat": 16.3067,
+      "lon": 80.4365
+    },
+    {
+      "en": "Krishna (Vijayawada)",
+      "hi": "कृष्णा (विजयवाड़ा)",
+      "z": "AP_COAST",
+      "b": "coast",
+      "lat": 16.5062,
+      "lon": 80.648
+    },
+    {
+      "en": "East Godavari",
+      "hi": "पूर्वी गोदावरी",
+      "z": "AP_COAST",
+      "b": "coast",
+      "lat": 17.0005,
+      "lon": 81.804
+    },
+    {
+      "en": "West Godavari (Eluru)",
+      "hi": "पश्चिमी गोदावरी",
+      "z": "AP_COAST",
+      "b": "coast",
+      "lat": 16.7107,
+      "lon": 81.0952
+    },
+    {
+      "en": "Prakasam",
+      "hi": "प्रकाशम",
+      "z": "AP_COAST",
+      "b": "coast",
+      "lat": 15.5057,
+      "lon": 80.0499
+    },
+    {
+      "en": "Kurnool",
+      "hi": "कुरनूल",
+      "z": "AP_RAYAL",
+      "b": "rayal",
+      "lat": 15.8281,
+      "lon": 78.0373
+    },
+    {
+      "en": "Anantapur",
+      "hi": "अनंतपुर",
+      "z": "AP_RAYAL",
+      "b": "rayal",
+      "lat": 14.6819,
+      "lon": 77.6006
+    },
+    {
+      "en": "Chittoor (Madanapalle)",
+      "hi": "चित्तूर (मदनपल्ली)",
+      "z": "AP_RAYAL",
+      "b": "rayal",
+      "lat": 13.5503,
+      "lon": 78.5029
+    },
+    {
+      "en": "YSR Kadapa",
+      "hi": "वाईएसआर कडपा",
+      "z": "AP_RAYAL",
+      "b": "rayal",
+      "lat": 14.4673,
+      "lon": 78.8242
+    }
+  ],
+  "apmc": {
+    "Guntur": {
+      "en": "Guntur NTR Mirchi Yard",
+      "hi": "गुंटूर मिर्च मंडी",
+      "off": {
+        "chilli": 1450,
+        "cotton": 150,
+        "turmeric": 180,
+        "urad": 110
+      }
+    },
+    "Chittoor (Madanapalle)": {
+      "en": "Madanapalle Asia Tomato Yard",
+      "hi": "मदनपल्ली टमाटर मंडी",
+      "off": {
+        "tomato": 340,
+        "mango": 290
+      }
+    },
+    "Kurnool": {
+      "en": "Kurnool Onion-Groundnut APMC",
+      "hi": "कुरनूल प्याज-मूंगफली मंडी",
+      "off": {
+        "onion": 210,
+        "groundnut": 160,
+        "gram": 95
+      }
+    },
+    "Anantapur": {
+      "en": "Anantapur / Tadipatri Banana-Fruit Hub",
+      "hi": "अनंतपुर केला-अनार मंडी",
+      "off": {
+        "banana": 260,
+        "pomegranate": 380,
+        "melon": 130
+      }
+    }
+  }
+}

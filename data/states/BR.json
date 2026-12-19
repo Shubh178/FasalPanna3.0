@@ -1,0 +1,318 @@
+{
+  "code": "BR",
+  "name": {
+    "en": "Bihar",
+    "hi": "बिहार"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Bihar",
+      "hi": "संपूर्ण बिहार"
+    },
+    {
+      "id": "north",
+      "en": "🌽 North / Kosi Maize",
+      "hi": "🌽 उत्तर / कोसी मक्का"
+    },
+    {
+      "id": "south",
+      "en": "🌾 South / Tal Pulse-Rice",
+      "hi": "🌾 दक्षिण / टाल क्षेत्र"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.625,
+      "en": "Bihar Bigha",
+      "hi": "बीघा (बिहार)"
+    },
+    {
+      "val": 0.03125,
+      "en": "Katha (20=Bigha)",
+      "hi": "कट्ठा"
+    },
+    {
+      "val": 0.01,
+      "en": "Dismil (100=1Ac)",
+      "hi": "डिसमिल"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "BR_NW": {
+      "n": "BI-I North-West Alluvial",
+      "r": "1050–1250 mm",
+      "soil": "Calcareous Alluvial Loam",
+      "sau": "RPCAU Pusa Samastipur Belt",
+      "c": [
+        "wheat",
+        "paddy",
+        "maize",
+        "sugarcane",
+        "potato",
+        "mustard",
+        "banana",
+        "mango",
+        "cauliflower",
+        "pea"
+      ],
+      "monthlyRainMm": [
+        14,
+        12,
+        11,
+        18,
+        52,
+        175,
+        340,
+        305,
+        215,
+        58,
+        7,
+        5
+      ],
+      "rabi": {
+        "en": "Tirhut-Saran Rabi Watch: high winter Maize (P3396/DKC-9108), DBW-187/371 Wheat & Potato—watch Jan fog Late Blight & FAW.",
+        "hi": "तिरहुत-सारण रबी: रबी मक्का, गेहूं व आलू प्रमुख—जनवरी कोहरे में आलू झुलसा व मक्का फॉल आर्मीवर्म जांचें।"
+      },
+      "kharif": {
+        "en": "Paddy, Sugarcane & Vaishali Banana/Litchi-Mango belt: use Swarna Sub-1 in low pockets & monitor Paddy Stem Borer / BPH.",
+        "hi": "धान, गन्ना व केला-आम क्षेत्र: निचले खेतों में स्वर्णा सब-1 लगाएं व धान में तना छेदक और भूरा फुदका जांचें।"
+      },
+      "tip": {
+        "en": "Apply 10 kg/ac Zinc Sulphate + Borax in calcareous North Bihar alluvial soils.",
+        "hi": "चूना युक्त उत्तर बिहार की दोमट मिट्टी में जिंक सल्फेट व बोरेक्स देने से दाना भराव बेहतर होता है।"
+      }
+    },
+    "BR_NE": {
+      "n": "BI-II Kosi-Seemanchal Maize Hub",
+      "r": "1200–1450 mm",
+      "soil": "Sandy-Silt Alluvial",
+      "sau": "BAU Sabour / Purnia-Katihar Maize Hub",
+      "c": [
+        "maize",
+        "paddy",
+        "banana",
+        "wheat",
+        "mustard",
+        "potato",
+        "jowar",
+        "turmeric"
+      ],
+      "monthlyRainMm": [
+        12,
+        14,
+        18,
+        38,
+        105,
+        245,
+        385,
+        330,
+        245,
+        78,
+        9,
+        5
+      ],
+      "rabi": {
+        "en": "India's Highest-Yielding Rabi Maize Belt (Purnia-Katihar-Khagaria): apply 3 split NPK doses & scout early whorl FAW.",
+        "hi": "सीमांचल-कोसी रबी मक्का हब (पूर्णिया-कटिहार): उच्च उपज संकर मक्का में संतुलित खाद व गोभ में फॉल आर्मीवर्म जांचें।"
+      },
+      "kharif": {
+        "en": "Flood-plain Paddy & Naugachia Banana belt: ensure drainage trenches & monitor Banana Sigatoka leaf spot.",
+        "hi": "धान व नवगछिया केला क्षेत्र: जल निकासी नालियां खुली रखें व केले में सिगाटोका पत्ती धब्बा रोकें।"
+      },
+      "tip": {
+        "en": "Raised-bed planting cuts waterlogging risk & boosts Rabi Maize cob size by 15–20%.",
+        "hi": "मेड़ (रेज़्ड बेड) पर रबी मक्का बोने से सिंचाई पानी बचता है व भुट्टा बड़ा बनता है।"
+      }
+    },
+    "BR_SOUTH": {
+      "n": "BI-III South Bihar & Tal Zone",
+      "r": "950–1100 mm",
+      "soil": "Heavy Tal Clay / Old Alluvial",
+      "sau": "BAU Sabour Bhagalpur / Patna-Rohtas Belt",
+      "c": [
+        "paddy",
+        "wheat",
+        "masoor",
+        "gram",
+        "mustard",
+        "onion",
+        "tomato",
+        "brinjal",
+        "mango"
+      ],
+      "monthlyRainMm": [
+        15,
+        13,
+        10,
+        11,
+        32,
+        145,
+        310,
+        285,
+        185,
+        48,
+        7,
+        5
+      ],
+      "rabi": {
+        "en": "Mokama-Barahiya Tal Pulse Bowl & Rohtas Wheat Hub: sow wilt/rust-tolerant Masoor (HUL-57/IPL-316) & Gram on receding Tal moisture.",
+        "hi": "मोकामा टाल दलहन व रोहतास गेहूं क्षेत्र: टाल की नमी में मसूर (HUL-57) व चना बीज उपचारित कर बोएं; रतुआ व उकठा जांचें।"
+      },
+      "kharif": {
+        "en": "Rohtas-Kaimur Rice Bowl & Bhagalpur Jardalu Mango belt: scout Paddy Blast/BPH & post-harvest Mango pruning.",
+        "hi": "रोहतास-कैमूर धान कटोरा व भागलपुर जर्दालू आम क्षेत्र: धान में झोंका रोग व भूरा फुदका की निगरानी रखें।"
+      },
+      "tip": {
+        "en": "Avoid flood-irrigating Masoor/Gram in heavy Tal clay—light sprinkler or foliar 2% Urea/13:0:45 prevents root asphyxiation.",
+        "hi": "टाल की भारी मिट्टी में मसूर/चने में भराव सिंचाई न करें—इससे उकठा बढ़ता है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Patna",
+      "hi": "पटना",
+      "z": "BR_SOUTH",
+      "b": "south",
+      "lat": 25.5941,
+      "lon": 85.1376
+    },
+    {
+      "en": "Rohtas (Sasaram)",
+      "hi": "रोहतास (सासाराम)",
+      "z": "BR_SOUTH",
+      "b": "south",
+      "lat": 24.9535,
+      "lon": 84.0117
+    },
+    {
+      "en": "Bhagalpur",
+      "hi": "भागलपुर",
+      "z": "BR_SOUTH",
+      "b": "south",
+      "lat": 25.2425,
+      "lon": 86.9842
+    },
+    {
+      "en": "Nalanda",
+      "hi": "नालंदा",
+      "z": "BR_SOUTH",
+      "b": "south",
+      "lat": 25.1982,
+      "lon": 85.5149
+    },
+    {
+      "en": "Gaya",
+      "hi": "गया",
+      "z": "BR_SOUTH",
+      "b": "south",
+      "lat": 24.7914,
+      "lon": 85.0002
+    },
+    {
+      "en": "Muzaffarpur",
+      "hi": "मुजफ्फरपुर",
+      "z": "BR_NW",
+      "b": "north",
+      "lat": 26.1197,
+      "lon": 85.391
+    },
+    {
+      "en": "Samastipur",
+      "hi": "समस्तीपुर",
+      "z": "BR_NW",
+      "b": "north",
+      "lat": 25.8629,
+      "lon": 85.781
+    },
+    {
+      "en": "Vaishali (Hajipur)",
+      "hi": "वैशाली (हाजीपुर)",
+      "z": "BR_NW",
+      "b": "north",
+      "lat": 25.6892,
+      "lon": 85.214
+    },
+    {
+      "en": "East Champaran",
+      "hi": "पूर्वी चंपारण",
+      "z": "BR_NW",
+      "b": "north",
+      "lat": 26.6469,
+      "lon": 84.9089
+    },
+    {
+      "en": "Purnia",
+      "hi": "पूर्णिया",
+      "z": "BR_NE",
+      "b": "north",
+      "lat": 25.7771,
+      "lon": 87.4753
+    },
+    {
+      "en": "Katihar",
+      "hi": "कटिहार",
+      "z": "BR_NE",
+      "b": "north",
+      "lat": 25.5541,
+      "lon": 87.5593
+    },
+    {
+      "en": "Begusarai",
+      "hi": "बेगूसराय",
+      "z": "BR_NW",
+      "b": "north",
+      "lat": 25.4182,
+      "lon": 86.1272
+    }
+  ],
+  "apmc": {
+    "Purnia": {
+      "en": "Gulabbagh (Purnia) Maize Mandi",
+      "hi": "गुलाबबाग (पूर्णिया) मक्का मंडी",
+      "off": {
+        "maize": 165,
+        "paddy": 40,
+        "banana": 75
+      }
+    },
+    "Patna": {
+      "en": "Patna / Mokama Pulse Mandi",
+      "hi": "पटना / मोकामा मंडी",
+      "off": {
+        "masoor": 120,
+        "gram": 85,
+        "potato": 90,
+        "cauliflower": 80
+      }
+    },
+    "Rohtas (Sasaram)": {
+      "en": "Sasaram / Nokha Rice Mandi",
+      "hi": "सासाराम धान-गेहूं मंडी",
+      "off": {
+        "paddy": 95,
+        "wheat": 45
+      }
+    },
+    "Muzaffarpur": {
+      "en": "Muzaffarpur Bazaar Mandi",
+      "hi": "मुजफ्फरपुर मंडी",
+      "off": {
+        "mango": 210,
+        "banana": 110,
+        "potato": 75
+      }
+    }
+  }
+}

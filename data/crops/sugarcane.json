@@ -1,0 +1,285 @@
+{
+  "id": "sugarcane",
+  "icon": "🎋",
+  "category": "Cash Crops",
+  "season": {
+    "en": "Annual",
+    "hi": "वार्षिक"
+  },
+  "name": {
+    "en": "Sugarcane",
+    "hi": "गन्ना"
+  },
+  "mandi": {
+    "modal": 380,
+    "min": 355,
+    "max": 405,
+    "delta": 15,
+    "msp": 355,
+    "mspSeason": "FRP/SAP 2026-27",
+    "yldRange": [
+      320,
+      440
+    ],
+    "comm": "Sugarcane"
+  },
+  "weatherTriggers": {
+    "rhMin": 82,
+    "tempMin": 24,
+    "tempMax": 34,
+    "alertCardId": "sugarcane_red_rot",
+    "msg": {
+      "en": "Monsoon waterlogging & >82% humidity accelerate Sugarcane Red Rot & Pokkah Boeng.",
+      "hi": "मानसून जलभराव व >82% नमी में गन्ने का लाल सड़न (रेड रॉट) और पोक्का बोइंग रोग तेजी से बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "UP": {
+      "var": "Co-0118 (Karan-2), CoLk-14201, CoS-13235, Co-15023 (Replace Red-Rot sick Co-0238 plots!)",
+      "win": "Feb–Mar (Spring) & Oct (Autumn)"
+    },
+    "MH": {
+      "var": "Co-86032 (Nira), Phule-265 (CoM-0265), Phule-10001 (Suru / Pre-seasonal / Adsali)",
+      "win": "Oct–Nov, Jan–Feb & Jul–Aug"
+    },
+    "GJ": {
+      "var": "Co-86032, CoM-0265, CoN-05071 (South Gujarat / Saurashtra)",
+      "win": "Oct–Dec & Jan–Feb"
+    },
+    "PB": {
+      "var": "CoPb-95, CoPb-96, Co-0118, CoJ-85",
+      "win": "15 Feb – 30 Mar & Sep–Oct"
+    },
+    "HR": {
+      "var": "CoH-160, Co-0118, Co-05011",
+      "win": "15 Feb – 30 Mar"
+    },
+    "KA": {
+      "var": "Co-86032, CoM-0265, CoVC-18061",
+      "win": "Oct–Nov & Jan–Feb"
+    },
+    "RJ": {
+      "var": "Co-0118, Co-86032, CoPk-05191 (Ganganagar/Bundi/Chittorgarh)",
+      "win": "Feb–Mar & Oct"
+    }
+  },
+  "info": {
+    "win": "Feb–Mar (Spring) & Oct–Nov (Autumn)",
+    "seed": 2400,
+    "spc": "90–120 cm Trench Row",
+    "var": "Co-0118, Co-86032, CoLk-14201, Phule-265",
+    "yld": {
+      "en": "320–440 Q/ac",
+      "hi": "320–440 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Dip 24 Q 3-bud setts (or 6,000 single-bud pro-tray plants) 15 min in Thiophanate Methyl 1.5g/L [Roko] + Imidacloprid 0.5ml/L",
+      "hi": "24 क्विं. टुकड़ों (या 6,000 सिंगल-बड पौध) को थायोफैनेट मिथाइल 1.5g/L [Roko] + इमिडाक्लोप्रिड 0.5ml/L घोल में 15 मिनट डुबोएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP Trench Basal",
+        "hi": "DAP + पोटाश"
+      },
+      "kg": 115,
+      "bag": 50,
+      "w": {
+        "en": "75kg DAP + 40kg MOP in planting furrow",
+        "hi": "बुवाई नाली में 75kg DAP + 40kg पोटाश"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (3 Splits <120d)",
+        "hi": "यूरिया (3 किस्त)"
+      },
+      "kg": 135,
+      "bag": 45,
+      "w": {
+        "en": "45, 90 & 120 DAP before earthing-up",
+        "hi": "45, 90 व 120 दिन मिट्टी चढ़ाने से पूर्व"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "sugarcane_borers",
+      "kind": "pest",
+      "stg": "25–150 DAP",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Base & Top Spindle",
+        "hi": "तना जड़ व अगोला"
+      },
+      "phi": "30d",
+      "assetBase": "",
+      "t": {
+        "en": "Early Shoot Borer & Top Shoot Borer (Kansua)",
+        "hi": "अगेती तना छेदक (कंसुआ) व चोटी बेधक"
+      },
+      "sym": {
+        "en": "Foul-smelling pullable dead-hearts with basal pin-holes in hot Apr–Jun (Early Borer); reddish midrib tunnel, shot-hole rows & 'bunchy-top' broom shoot (Top Borer). ETL: 10% dead-hearts.",
+        "hi": "अप्रैल-जून गर्मी में बदबूदार सूखी गोभ (कंसुआ); पत्ती की मध्य नस में लाल सुरंग व झाड़ू जैसा ऊपरी गुच्छा (चोटी बेधक)। सीमा: 10% सूखी गोभ।"
+      },
+      "ipm": {
+        "en": "Give light frequent irrigations + trash mulching in May heat; earth-up rows at 90 DAP; release Trichogramma cards (50,000/ac) from 45 DAP.",
+        "hi": "मई गर्मी में हल्की सिंचाई व सूखी पत्ती मल्चिंग रखें; 90 दिन पर मिट्टी चढ़ाएं व ट्राइकोग्रामा मित्र कार्ड लगाएं।"
+      },
+      "look": {
+        "en": "Termite attack chews entire underground sett ends & fills hollow cane with mud.",
+        "hi": "दीमक जमीन के अंदर गन्ने के टुकड़े खाकर अंदर मिट्टी भर देती है।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC (Base Drench in 400L)",
+          "grp": "IRAC 28",
+          "acre": 150,
+          "unit": "ml",
+          "water": 400,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Chlorantraniliprole 0.4% GR (Soil Furrow + Irrigation)",
+          "grp": "IRAC 28",
+          "acre": 7500,
+          "unit": "g",
+          "water": 0,
+          "brands": [
+            "Ferterra (FMC)",
+            "Futur (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Fipronil 0.3% GR (Soil + Termite Shield)",
+          "grp": "IRAC 2B",
+          "acre": 10000,
+          "unit": "g",
+          "water": 0,
+          "brands": [
+            "Regent GR (Bayer)",
+            "Fax GR (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sugarcane_red_rot",
+      "kind": "disease",
+      "stg": "90–240 DAP",
+      "organ": "stem",
+      "organLbl": {
+        "en": "Internal Stalk",
+        "hi": "गन्ने का आंतरिक तना"
+      },
+      "phi": "30d",
+      "assetBase": "",
+      "t": {
+        "en": "Red Rot ('Cancer of Cane') & Pokkah Boeng",
+        "hi": "लाल सड़न (रेड रॉट) व पोक्का बोइंग"
+      },
+      "sym": {
+        "en": "3rd/4th crown leaves wither orange-yellow; splitting stalk reveals sour vinegar smell & red pith crossed by diagnostic white horizontal bands! Wrinkled twisted yellow-base top leaves in monsoon (Pokkah Boeng).",
+        "hi": "ऊपर से तीसरी-चौथी पत्ती सूखना; गन्ना चीरने पर सिरके जैसी खट्टी गंध व लाल गूदे में सफेद आड़ी पट्टियां (रेड रॉट)! मानसून में अगोला मुड़कर पीला पड़ना (पोक्का बोइंग)।"
+      },
+      "ipm": {
+        "en": "CRITICAL: Replace Red-Rot affected Co-0238 fields with Co-0118 / CoLk-14201 & avoid ratoon! Rogue infected clumps by root, dust bleaching powder (10g/pit) & block floodwater flow from sick plots.",
+        "hi": "चेतावनी: रेड-रॉट ग्रस्त खेत में पेड़ी (रटून) न लें व Co-0118 / CoLk-14201 लगाएं! रोगी थान जड़ सहित उखाड़कर गड्ढे में ब्लीचिंग पाउडर डालें।"
+      },
+      "look": {
+        "en": "Wilt shows hollow dirty-purple dry pith without horizontal white cross-bands or vinegar smell.",
+        "hi": "उकठा (विल्ट) में गन्ना अंदर से खोखला मटमैला होता है, सफेद आड़ी पट्टियां नहीं दिखतीं।"
+      },
+      "meds": [
+        {
+          "tech": "Thiophanate Methyl 70% WP (Sett Dip & Root Drench)",
+          "grp": "FRAC 1",
+          "acre": 500,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Roko (Biostadt)",
+            "Hexathio"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC (Pokkah Boeng)",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 250,
+          "brands": [
+            "Amistar Top (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Copper Oxychloride 50% WP (Pokkah Boeng Spindle)",
+          "grp": "FRAC M01",
+          "acre": 500,
+          "unit": "g",
+          "water": 250,
+          "brands": [
+            "Blitox (Tata)",
+            "Blue Copper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sugarcane_pyrilla_woolly",
+      "kind": "pest",
+      "stg": "120–240 DAP",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Lower Leaf Canopy",
+        "hi": "पत्ती निचली सतह"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Pyrilla Leafhopper & White Woolly Aphid",
+        "hi": "पायरिला फुदका व सफेद वूली माहू"
+      },
+      "sym": {
+        "en": "Straw-brown snouted hoppers leaping on disturbance & black sooty mould coating leaves (Pyrilla); or thick white cottony powder mass covering leaf undersides along midrib (Woolly Aphid).",
+        "hi": "पत्ती हिलाने पर भूरे चोंचदार फुदकों का कूदना व काली फफूंद जमना (पायरिला); या पत्ती के नीचे सफेद रुई जैसी मोटी परत (वूली माहू)।"
+      },
+      "ipm": {
+        "en": "CHECK FIRST: If small white cottony Epiricania parasite cocoons are visible on leaves, DO NOT spray chemical insecticides—the natural parasitoid wipes out Pyrilla for free!",
+        "hi": "पहले जांचें: यदि पत्तियों पर सफेद छोटे अंडाकार 'एपिरिकानिया' मित्र कोकून दिखें तो कीटनाशक स्प्रे बिल्कुल न करें—यह मित्र कीट पायरिला को स्वयं खत्म कर देता है!"
+      },
+      "look": {
+        "en": "Whitefly pupae are tiny oval black/yellow scale dots arranged in neat rows, not fluffy white wool.",
+        "hi": "सफेद मक्खी के प्यूपा कतार में काले-पीले सूक्ष्म बिंदु होते हैं, सफेद रुई जैसी परत नहीं।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG (Only if Epiricania absent)",
+          "grp": "IRAC 4A",
+          "acre": 80,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL (Woolly Aphid Spot Spray)",
+          "grp": "IRAC 4A",
+          "acre": 100,
+          "unit": "ml",
+          "water": 300,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        }
+      ]
+    }
+  ]
+}

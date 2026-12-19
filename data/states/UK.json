@@ -1,0 +1,207 @@
+{
+  "code": "UK",
+  "name": {
+    "en": "Uttarakhand",
+    "hi": "उत्तराखंड"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Uttarakhand",
+      "hi": "संपूर्ण उत्तराखंड"
+    },
+    {
+      "id": "tarai",
+      "en": "🌾 Tarai & Bhabar Plains",
+      "hi": "🌾 तराई एवं भाबर मैदानी"
+    },
+    {
+      "id": "hills",
+      "en": "🏔️ Kumaon & Garhwal Hills",
+      "hi": "🏔️ कुमाऊं व गढ़वाल पर्वतीय"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.05,
+      "en": "Nali (20=1Ac)",
+      "hi": "नाली (20=1 एकड़)"
+    },
+    {
+      "val": 0.625,
+      "en": "Pucca Bigha",
+      "hi": "पक्का बीघा (तराई)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "UK_TARAI": {
+      "n": "UK-A Tarai, Bhabar & Doon Valley",
+      "r": "1250–1550 mm",
+      "soil": "Rich Tarai Alluvial Loam",
+      "sau": "GBPUAT Pantnagar / Rudrapur-Haridwar-Dehradun Belt",
+      "c": [
+        "wheat",
+        "paddy",
+        "sugarcane",
+        "pea",
+        "mustard",
+        "soybean",
+        "mango",
+        "potato",
+        "tomato",
+        "maize"
+      ],
+      "monthlyRainMm": [
+        34,
+        38,
+        32,
+        20,
+        42,
+        165,
+        410,
+        395,
+        195,
+        28,
+        7,
+        15
+      ],
+      "rabi": {
+        "en": "Pantnagar Tarai Wheat (DBW-371/372/187), Green Pea & Sugarcane Bowl: high Dec–Feb morning fog risk for Wheat Yellow Rust & Late Blight.",
+        "hi": "पंतनगर तराई गेहूं (DBW-371/372), मटर व गन्ना क्षेत्र: कोहरे में गेहूं पीला रतुआ व झुलसा रोग की नियमित जांच करें।"
+      },
+      "kharif": {
+        "en": "Basmati/PR Paddy, Sugarcane & Pantnagar Soybean: scout Paddy Blast/BPH & Sugarcane Red Rot / Top Borer.",
+        "hi": "धान, गन्ना व सोयाबीन क्षेत्र: धान में झोंका/BPH तथा गन्ने में लाल सड़न की निगरानी रखें।"
+      },
+      "tip": {
+        "en": "Pantnagar Tarai soils respond strongly to Zinc Sulphate in Paddy-Wheat rotations.",
+        "hi": "तराई के धान-गेहूं चक्र में जिंक सल्फेट का प्रयोग उपज में विशेष लाभ देता है।"
+      }
+    },
+    "UK_HILLS": {
+      "n": "UK-B/C Mid & High Himalayan Hills",
+      "r": "1400–1800 mm",
+      "soil": "Brown Forest & Hill Terrace Loam",
+      "sau": "VPKAS Almora / UUHF Bharsar Belt",
+      "c": [
+        "pea",
+        "tomato",
+        "potato",
+        "cauliflower",
+        "chilli",
+        "garlic",
+        "wheat",
+        "barley",
+        "maize",
+        "soybean"
+      ],
+      "monthlyRainMm": [
+        48,
+        55,
+        52,
+        38,
+        65,
+        180,
+        385,
+        365,
+        178,
+        34,
+        10,
+        22
+      ],
+      "rabi": {
+        "en": "Hill Terrace Wheat/Barley, Garlic & Early Spring Off-Season Pea/Potato: protect nurseries under poly-tunnels against winter frost.",
+        "hi": "पर्वतीय सीढ़ीदार गेहूं/जौ, लहसुन व बेमौसमी मटर-आलू: पाले से बचाव हेतु पॉली-टनल नर्सरी अपनाएं।"
+      },
+      "kharif": {
+        "en": "High-Value Summer/Rainy Off-Season Tomato, Pea, Cabbage & Capsicum (Apr–Sep supplies plains at premium prices!): stake & spray preventive Blight cover.",
+        "hi": "ग्रीष्म-बरसाती बेमौसमी टमाटर, मटर व गोभी (मैदानी मंडियों में ऊंचा भाव!): स्टेकिंग रखें व झुलसा बचाव स्प्रे करें।"
+      },
+      "tip": {
+        "en": "Maintain inward-sloping terrace drainage channels to stop monsoon topsoil wash-off & root rot.",
+        "hi": "सीढ़ीदार खेतों में जल निकासी नाली रखने से मिट्टी कटाव व जड़ सड़न रुकती है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Udham Singh Nagar (Rudrapur)",
+      "hi": "उधम सिंह नगर (रुद्रपुर)",
+      "z": "UK_TARAI",
+      "b": "tarai",
+      "lat": 28.9875,
+      "lon": 79.4141
+    },
+    {
+      "en": "Haridwar",
+      "hi": "हरिद्वार",
+      "z": "UK_TARAI",
+      "b": "tarai",
+      "lat": 29.9457,
+      "lon": 78.1642
+    },
+    {
+      "en": "Dehradun",
+      "hi": "देहरादून",
+      "z": "UK_TARAI",
+      "b": "tarai",
+      "lat": 30.3165,
+      "lon": 78.0322
+    },
+    {
+      "en": "Nainital (Haldwani)",
+      "hi": "नैनीताल (हल्द्वानी)",
+      "z": "UK_HILLS",
+      "b": "hills",
+      "lat": 29.2183,
+      "lon": 79.513
+    },
+    {
+      "en": "Almora",
+      "hi": "अल्मोड़ा",
+      "z": "UK_HILLS",
+      "b": "hills",
+      "lat": 29.5892,
+      "lon": 79.6467
+    },
+    {
+      "en": "Tehri Garhwal",
+      "hi": "टिहरी गढ़वाल",
+      "z": "UK_HILLS",
+      "b": "hills",
+      "lat": 30.3773,
+      "lon": 78.4322
+    }
+  ],
+  "apmc": {
+    "Nainital (Haldwani)": {
+      "en": "Haldwani Hill-Horticulture Mandi",
+      "hi": "हल्द्वानी फल-सब्जी मंडी",
+      "off": {
+        "tomato": 310,
+        "pea": 380,
+        "potato": 195,
+        "cauliflower": 180
+      }
+    },
+    "Udham Singh Nagar (Rudrapur)": {
+      "en": "Rudrapur / Kashipur Grain APMC",
+      "hi": "रुद्रपुर अनाज मंडी",
+      "off": {
+        "paddy": 140,
+        "wheat": 55,
+        "pea": 180
+      }
+    }
+  }
+}

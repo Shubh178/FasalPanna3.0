@@ -1,0 +1,304 @@
+{
+  "id": "paddy",
+  "icon": "🍚",
+  "category": "Cereals",
+  "season": {
+    "en": "Kharif",
+    "hi": "खरीफ"
+  },
+  "name": {
+    "en": "Paddy (Rice)",
+    "hi": "धान"
+  },
+  "mandi": {
+    "modal": 2480,
+    "min": 2350,
+    "max": 3450,
+    "delta": 35,
+    "msp": 2369,
+    "mspSeason": "KMS 2026-27 (Common)",
+    "yldRange": [
+      18,
+      28
+    ],
+    "comm": "Paddy(Dhan)(Common)"
+  },
+  "weatherTriggers": {
+    "rhMin": 85,
+    "tempMin": 20,
+    "tempMax": 31,
+    "alertCardId": "paddy_blast",
+    "msg": {
+      "en": "Cloudy humid weather (>85% RH, 22–29°C) drives Paddy Leaf/Neck Blast & BPH.",
+      "hi": "अधिक नमी (>85% RH) व बादल रहने पर धान में ब्लास्ट (झोंका) व भूरा फुदका तेजी से बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "PB-1847, PB-1718, PB-1121, Pratap-1, Arize 6444 Gold (Kota/Bundi/Hanumangarh)",
+      "win": "15 Jun – 15 Jul"
+    },
+    "PB": {
+      "var": "PR-126, PR-131, Pusa Basmati-1847, PB-1718, PB-1121, Sava-7301",
+      "win": "15 Jun – 10 Jul (Transplant)"
+    },
+    "UP": {
+      "var": "Bayer Arize 6444 Gold, Pioneer 27P31 / 27P37, Kaveri 468, PB-1692, PB-1847, Swarna Sub-1",
+      "win": "20 Jun – 20 Jul"
+    },
+    "MP": {
+      "var": "JR-81, Kranti, Pusa Basmati-1121, MTU-1010",
+      "win": "25 Jun – 20 Jul"
+    },
+    "MH": {
+      "var": "Indrayani, Karjat-7, Phule Samruddhi, Ratna",
+      "win": "20 Jun – 15 Jul"
+    },
+    "WB": {
+      "var": "Arize 6444 Gold, Swarna (MTU-7029), Shatabdi (IET-4786), Pratikshya, Top-301",
+      "win": "Jun–Jul (Aman) & Jan (Boro)"
+    },
+    "HR": {
+      "var": "PB-1847, PB-1885, PB-1718, PB-1121, Arize 6444 Gold, Pioneer 28P67",
+      "win": "15 Jun – 10 Jul"
+    },
+    "BR": {
+      "var": "Bayer Arize 6444 Gold, Pioneer 27P31, Kaveri 468, Rajendra Mahsuri-1, Swarna Sub-1",
+      "win": "20 Jun – 25 Jul"
+    },
+    "CG": {
+      "var": "Arize 6444 Gold, Pioneer 27P31, Kaveri 468, Mahamaya, MTU-1010, Swarna",
+      "win": "15 Jun – 20 Jul"
+    },
+    "OD": {
+      "var": "Swarna Sub-1, Pooja, CR Dhan-307 (Maudamani), Arize 6444 Gold, MTU-1001",
+      "win": "20 Jun – 25 Jul"
+    },
+    "TG": {
+      "var": "Telangana Sona (RNR-15048), BPT-5204 (Samba Mahsuri), KNM-118, Pioneer 27P31, Kaveri 468",
+      "win": "Jun–Jul & Dec (Yasangi)"
+    },
+    "AP": {
+      "var": "BPT-5204, MTU-1061 (Indra), MTU-1121 (Sri Dhruthi), NLR-34449, Pioneer 27P31",
+      "win": "Jun–Jul & Dec"
+    },
+    "TN": {
+      "var": "ADT-43, ADT-53, CO-51, BPT-5204, ASD-16 (Kuruvai/Samba)",
+      "win": "Jun (Kuruvai) & Aug–Sep (Samba)"
+    },
+    "AS": {
+      "var": "Ranjit Sub-1, Bahadur Sub-1, Arize 6444 Gold, Bina Dhan-11",
+      "win": "Jun–Jul (Sali) & Jan (Boro)"
+    },
+    "KL": {
+      "var": "Uma (MO-16), Jyothi, Jaya, Manu Ratna (Kuttanad/Palakkad)",
+      "win": "May–Jun (Virippu) & Oct–Nov (Punja)"
+    }
+  },
+  "info": {
+    "win": "Jun – Jul (Transplant)",
+    "seed": 8,
+    "spc": "20 × 15 cm",
+    "var": "Bayer Arize 6444 Gold, Pioneer 27P31 / 27P37, Kaveri 468, PB-1847, PR-126, Swarna Sub-1",
+    "yld": {
+      "en": "18–28 Q/ac",
+      "hi": "18–28 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Soak 8 kg seed in Carbendazim 2g/kg [Bavistin] or Tricyclazole 1.5g/kg + dip roots in Pseudomonas 10g/L",
+      "hi": "8 किग्रा बीज को कार्बेंडाजिम 2g/kg या ट्राइसाइक्लाज़ोल 1.5g/kg से उपचारित करें व जड़ें स्यूडोमोनास घोल में डुबोएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + Zinc 33%",
+        "hi": "DAP + जिंक 33%"
+      },
+      "kg": 60,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 10kg Zinc basal puddling",
+        "hi": "रोपाई पूर्व 50kg DAP + 10kg जिंक"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (2 Splits) + MOP",
+        "hi": "यूरिया + पोटाश"
+      },
+      "kg": 90,
+      "bag": 45,
+      "w": {
+        "en": "45kg Urea at 21 DAT & 42 DAT + 25kg MOP",
+        "hi": "21 व 42 दिन पर यूरिया (खड़ा पानी निकालकर)"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "paddy_stem_borer",
+      "kind": "pest",
+      "stg": "25–75 DAT",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Tillers & Panicle",
+        "hi": "कल्ले व बाली"
+      },
+      "phi": "21–30d",
+      "assetBase": "",
+      "t": {
+        "en": "Yellow Stem Borer & Brown Planthopper (BPH)",
+        "hi": "तना छेदक व भूरा फुदका (BPH)"
+      },
+      "sym": {
+        "en": "Drying central shoots ('Dead-heart') or chaffy white panicles ('White-ear'); circular 'hopper-burn' drying patches at plant base from BPH. ETL: 5% dead-hearts or 10 BPH/hill.",
+        "hi": "सूखी बीच की गोभ ('डेड-हार्ट') या सफेद खाली बालियां; तने के निचले भाग पर भूरे फुदके से गोल जले जैसे पैच। सीमा: 5% डेड-हार्ट या 10 फुदके/पौधा।"
+      },
+      "ipm": {
+        "en": "Clip seedling leaf tips before transplanting; leave 30 cm alleyways every 2.5 m for airflow & drain standing water for 3–4 days when BPH appears.",
+        "hi": "रोपाई पूर्व पौध की ऊपरी नोक काटें; हर 2.5 मीटर पर 30 सेमी गली छोड़ें व फुदका दिखने पर 3–4 दिन खेत सुखाएं।"
+      },
+      "look": {
+        "en": "Not Zinc Khaira disease (rusty reddish-brown blotches on 15–25 DAT leaves without bored stems).",
+        "hi": "खैरा रोग (जिंक कमी) में पत्तियों पर कत्थई धब्बे पड़ते हैं, तना अंदर से कटा नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC (Stem Borer)",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Triflumezopyrim 10% SC (BPH Specific)",
+          "grp": "IRAC 4E",
+          "acre": 94,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Pexalon (Corteva)"
+          ]
+        },
+        {
+          "tech": "Pymetrozine 50% WG (BPH)",
+          "grp": "IRAC 9B",
+          "acre": 120,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Chess (Syngenta)",
+            "Plenum"
+          ]
+        },
+        {
+          "tech": "Isocycloseram 18.1% w/w (20% w/v) SC",
+          "grp": "IRAC 30",
+          "acre": 120,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Incipio (Syngenta) — 120ml Stem Borer / 40ml Folder"
+          ]
+        },
+        {
+          "tech": "Tetraniliprole 18.18% (200 g/L) SC",
+          "grp": "IRAC 28",
+          "acre": 110,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Vayego (Bayer)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paddy_blast",
+      "kind": "disease",
+      "stg": "30–85 DAT",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaf & Neck Node",
+        "hi": "पत्ती व बाली गर्दन"
+      },
+      "phi": "25–30d",
+      "assetBase": "",
+      "t": {
+        "en": "Leaf & Neck Blast + Sheath Blight",
+        "hi": "झोंका (ब्लास्ट) व शीथ ब्लाइट"
+      },
+      "sym": {
+        "en": "Spindle/eye-shaped spots with grey centre & brown margin on leaves; blackened panicle neck snapping easily; snake-skin lesions near water line.",
+        "hi": "पत्तियों पर आंख के आकार के धब्बे (बीच में राख जैसा, किनारे भूरे) तथा बाली की गर्दन काली पड़कर टूटना।"
+      },
+      "ipm": {
+        "en": "Grow PB-1847 / PR-126; avoid heavy single-dose Urea during cloudy humid weeks; keep bunds weed-free.",
+        "hi": "रोधी किस्में (PB-1847) लगाएं; बादल-नमी वाले सप्ताह में अधिक यूरिया न डालें व मेड़ साफ रखें।"
+      },
+      "look": {
+        "en": "Not Bacterial Leaf Blight (yellow-orange wavy drying down leaf margins from tip).",
+        "hi": "जीवाणु झुलसा (BLB) में पत्ती की नोक व दोनों किनारों से पीला-नारंगी सूखापन नीचे बढ़ता है।"
+      },
+      "meds": [
+        {
+          "tech": "Tricyclazole 75% WP (Blast Standard)",
+          "grp": "FRAC 16.1",
+          "acre": 120,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Beam (Corteva)",
+            "Baan (Indofil)",
+            "Sivic"
+          ]
+        },
+        {
+          "tech": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+          "grp": "FRAC 3+11",
+          "acre": 140,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Nativo (Bayer)"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Amistar Top (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Mefentrifluconazole + Fluxapyroxad SC (Sheath Blight)",
+          "grp": "FRAC 3+7",
+          "acre": 300,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Mibelya (BASF)"
+          ]
+        },
+        {
+          "tech": "Furametpyr SC (Sheath Blight Specific)",
+          "grp": "FRAC 7",
+          "acre": 150,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Excalia (Sumitomo)"
+          ]
+        }
+      ]
+    }
+  ]
+}

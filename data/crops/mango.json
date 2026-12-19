@@ -1,0 +1,229 @@
+{
+  "id": "mango",
+  "icon": "🥭",
+  "category": "Fruits",
+  "season": {
+    "en": "Perennial (Jan–Jul)",
+    "hi": "बागवानी (बौर–तुड़ाई)"
+  },
+  "name": {
+    "en": "Mango (Aam)",
+    "hi": "आम"
+  },
+  "mandi": {
+    "modal": 4850,
+    "min": 3200,
+    "max": 7800,
+    "delta": 150,
+    "msp": 0,
+    "mspSeason": "Orchard Wholesale Ref",
+    "yldRange": [
+      45,
+      85
+    ],
+    "comm": "Mango"
+  },
+  "weatherTriggers": {
+    "rhMin": 75,
+    "tempMin": 16,
+    "tempMax": 31,
+    "alertCardId": "mango_hopper_pm",
+    "msg": {
+      "en": "Cloudy humid Jan–Mar flowering weather spikes Mango Hoppers, Powdery Mildew & Blossom Blight.",
+      "hi": "जनवरी-मार्च बौर (फूल) अवस्था में बादल व नमी रहने से भुनगा (हॉपर) और छाछ्या रोग तेजी से भड़कता है।"
+    }
+  },
+  "stateOverrides": {
+    "UP": {
+      "var": "Dasheri, Langra, Chausa, Amrapali, Mallika (Malihabad Lucknow/Saharanpur/Varanasi GI Belt)",
+      "win": "Jan–Mar Panicle Care & Jul–Aug Planting"
+    },
+    "MH": {
+      "var": "Alphonso (Ratnagiri/Devgad Hapus), Kesar (Marathwada/Pune)",
+      "win": "Nov–Feb Panicle Care"
+    },
+    "GJ": {
+      "var": "Gir Kesar (Junagadh Talala/Amreli), Alphonso (Valsad/Navsari)",
+      "win": "Dec–Mar Panicle Care"
+    },
+    "AP": {
+      "var": "Banganapalli (Benishan), Totapuri, Rasalu (Krishna/Chittoor)",
+      "win": "Dec–Mar Panicle Care"
+    },
+    "BR": {
+      "var": "Jardalu (Bhagalpur GI), Malda/Langra, Dudhiya Malda, Amrapali",
+      "win": "Jan–Mar Panicle Care"
+    },
+    "RJ": {
+      "var": "Dasheri, Kesar, Langra, Amrapali (Banswara/Udaipur/Dungarpur/Kota)",
+      "win": "Jan–Mar Panicle Care"
+    }
+  },
+  "info": {
+    "win": "Dec–Mar (Panicle Care) & Jul–Aug (Planting)",
+    "seed": 65,
+    "seedUnit": "plants",
+    "spc": "8×8 m (or 160/ac HDP 5×5 m)",
+    "var": "Dasheri, Kesar, Alphonso, Banganapalli, Langra, Amrapali",
+    "yld": {
+      "en": "45–85 Q/ac (Mature Orchard)",
+      "hi": "45–85 क्विं./एकड़ (फलत बाग)"
+    },
+    "treat": {
+      "en": "Wrap 25 cm smooth polythene/alkathene grease band around trunk 50 cm above ground every Dec to block crawling Mealybugs! Prune dead/crowded center branches post-harvest",
+      "hi": "दिसंबर में तने पर जमीन से 50 सेमी ऊपर 25 सेमी चौड़ी चिकनी पॉलीथीन पट्टी+ग्रीस बांधें ताकि गुजिया (मिलीबग) पेड़ पर न चढ़ सके!"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + SOP Post-Harvest Ring",
+        "hi": "DAP + पोटाश (तुड़ाई बाद)"
+      },
+      "kg": 140,
+      "bag": 50,
+      "w": {
+        "en": "Jul–Aug drip-line ring trench with FYM + Zinc/Boron",
+        "hi": "जुलाई-अगस्त में छतरी घेरे की नाली में गोबर खाद सहित"
+      }
+    },
+    {
+      "n": {
+        "en": "13:0:45 + Boron Pea-Stage",
+        "hi": "13:0:45 + बोरॉन स्प्रे"
+      },
+      "kg": 15,
+      "bag": 25,
+      "w": {
+        "en": "1% KNO3 + 1g/L Boron foliar at pea/marble fruit stage against drop",
+        "hi": "मटर/गोली बराबर आम होने पर फल झड़ने से रोकने हेतु स्प्रे"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "mango_hopper_pm",
+      "kind": "pest",
+      "stg": "Panicle – Pea Stage",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Flower Panicles (Baur)",
+        "hi": "आम का बौर (मंजरी)"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Mango Hopper (Madhua / भुनगा), Powdery Mildew & Mealybug",
+        "hi": "आम का भुनगा (मधुआ), बौर का छाछ्या व गुजिया कीट"
+      },
+      "sym": {
+        "en": "Swarms of wedge-shaped hoppers making clicking noise when branches shake, coating panicles with sticky honeydew & black sooty mould; white floury mildew shedding flowers; giant white mealybugs on stalks.",
+        "hi": "शाखा हिलाने पर भुनगा कीटों का झुंड उड़ना व चिपचिपे मधु से बौर काला पड़कर झड़ना; बौर पर सफेद पाउडर (छाछ्या) व सफेद मोटी गुजिया चिपकना।"
+      },
+      "ipm": {
+        "en": "CRITICAL TIMING: Spray Stage-1 at panicle emergence (before flowers open) and Stage-2 at pea-size fruit—AVOID spraying toxic insecticides during peak 100% open bloom so pollinators set fruit! Hold flood irrigation during full bloom.",
+        "hi": "सही समय: पहला स्प्रे बौर निकलते समय (फूल खुलने से पूर्व) व दूसरा मटर बराबर फल पर करें—पूरे खिले फूल में तेज कीटनाशक व सिंचाई दोनों रोकें!"
+      },
+      "look": {
+        "en": "Mango Malformation ('Guchchha') turns panicles into compact thick green sterile bunches—prune 20 cm below & spray NAA 200ppm in Oct.",
+        "hi": "गुच्छा रोग में मंजरी मोटी हरी गांठ जैसी बनती है—इसे 20 सेमी नीचे से काटकर नष्ट करें।"
+      },
+      "meds": [
+        {
+          "tech": "Imidacloprid 17.8% SL (Pre-Bloom & Pea Stage Hopper)",
+          "grp": "IRAC 4A",
+          "acre": 100,
+          "unit": "ml",
+          "water": 350,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        },
+        {
+          "tech": "Thiamethoxam 25% WG",
+          "grp": "IRAC 4A",
+          "acre": 80,
+          "unit": "g",
+          "water": 350,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Hexaconazole 5% EC (Powdery Mildew on Baur)",
+          "grp": "FRAC 3",
+          "acre": 300,
+          "unit": "ml",
+          "water": 350,
+          "brands": [
+            "Contaf Plus (Tata)",
+            "Sitara (Indofil)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mango_fruitfly_anthracnose",
+      "kind": "disease",
+      "stg": "Marble – Harvest",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Developing & Mature Fruit",
+        "hi": "बढ़ता व पकता आम"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Fruit Fly (Bactrocera) & Anthracnose Black Spot",
+        "hi": "आम की फल मक्खी व एन्थ्रेक्नोज (काला धब्बा सड़न)"
+      },
+      "sym": {
+        "en": "Oozing pin-prick on maturing mango softening into rotten pulp full of white maggots (Fruit Fly); black sunken tear-stain spots on peel & panicles after pre-monsoon showers (Anthracnose).",
+        "hi": "पकते आम पर बारीक डंक से रस निकलना व अंदर सफेद कीड़े पड़ना (फल मक्खी); आंधी-बारिश बाद छिलके पर काले धंसे धब्बे (एन्थ्रेक्नोज)।"
+      },
+      "ipm": {
+        "en": "Hang 8–10 Methyl-Eugenol pheromone traps/ac 45–60 days BEFORE harvest (catches thousands of male fruit flies!); collect & bury fallen mangoes daily; paper-bag premium export Alphonso/Kesar fruits.",
+        "hi": "तुड़ाई से 45–60 दिन पूर्व 8–10 मिथाइल-यूजेनॉल ट्रैप/एकड़ अवश्य टांगें! गिरे आम रोज गड्ढे में दबाएं।"
+      },
+      "look": {
+        "en": "Black-Tip ('Koilari' hard black distal end) is caused by brick-kiln SO2 smoke within 1–2 km—spray Borax 6g/L twice at pea/marble stage.",
+        "hi": "कोयलारी रोग (आम का निचला सिरा पत्थर जैसा काला पड़ना) ईंट-भट्ठे के धुएं से होता है—बोरेक्स 6g/L स्प्रे करें।"
+      },
+      "meds": [
+        {
+          "tech": "Azoxystrobin 23% SC (Anthracnose Spotless Peel)",
+          "grp": "FRAC 11",
+          "acre": 250,
+          "unit": "ml",
+          "water": 300,
+          "brands": [
+            "Amistar (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Carbendazim 12% + Mancozeb 63% WP",
+          "grp": "FRAC 1+M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Saaf (UPL)",
+            "Sixer (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Deltamethrin 2.8% EC + Jaggery Bait (Trunk/Lower Branch Spot)",
+          "grp": "IRAC 3A",
+          "acre": 150,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Decis (Bayer) + 2kg Jaggery Bait"
+          ]
+        }
+      ]
+    }
+  ]
+}

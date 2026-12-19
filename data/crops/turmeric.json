@@ -1,0 +1,215 @@
+{
+  "id": "turmeric",
+  "icon": "🟡",
+  "category": "Spices",
+  "season": {
+    "en": "Kharif/Annual",
+    "hi": "खरीफ (8–9 माह)"
+  },
+  "name": {
+    "en": "Turmeric (Haldi)",
+    "hi": "हल्दी"
+  },
+  "mandi": {
+    "modal": 14200,
+    "min": 12400,
+    "max": 16800,
+    "delta": 190,
+    "msp": 0,
+    "mspSeason": "Sangli/Nizamabad Spot",
+    "yldRange": [
+      20,
+      32
+    ],
+    "comm": "Turmeric"
+  },
+  "weatherTriggers": {
+    "rhMin": 84,
+    "tempMin": 22,
+    "tempMax": 32,
+    "alertCardId": "turmeric_rhizome_rot",
+    "msg": {
+      "en": "Monsoon waterlogging & >84% humidity trigger Turmeric Rhizome Rot & Leaf Blotch.",
+      "hi": "मानसून जलभराव व >84% नमी में हल्दी कंद सड़न (राइज़ोम रॉट) और पत्ती धब्बा रोग तेजी से बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "MH": {
+      "var": "Salem, Phule Swarupa, Rajapuri, Pratibha (Sangli/Satara/Hingoli/Basmat/Nanded Hub)",
+      "win": "15 May – 25 Jun"
+    },
+    "TG": {
+      "var": "Duggirala Red, IISR Pragati, Nizamabad Local, Salem (Nizamabad/Jagtial)",
+      "win": "25 May – 30 Jun"
+    },
+    "TN": {
+      "var": "Erode Local, BSR-2, CO-2, IISR Pratibha (Erode/Salem)",
+      "win": "May – Jun"
+    },
+    "MP": {
+      "var": "IISR Pratibha, Roma, Suvarna (Rewa/Shahdol/Burhanpur)",
+      "win": "Jun"
+    },
+    "RJ": {
+      "var": "IISR Pratibha, Suguna, Jhadol Local (Udaipur Jhadol/Banswara/Dungarpur/Bundi)",
+      "win": "Jun – Early Jul"
+    }
+  },
+  "info": {
+    "win": "15 May – 30 Jun",
+    "seed": 850,
+    "spc": "45 × 20 cm Raised Bed",
+    "var": "Salem, IISR Pratibha, IISR Pragati, Rajapuri, Phule Swarupa",
+    "yld": {
+      "en": "20–32 Q Cured Dry (90–130 Q Fresh)/ac",
+      "hi": "20–32 क्विं. सूखी (90–130 क्विं. कच्ची)/एकड़"
+    },
+    "treat": {
+      "en": "Select 8.5 Q healthy mother/finger rhizomes (30–40g with 2 buds); dip 30 min in Mancozeb 2.5g/L + Chlorpyrifos 2ml/L, shade-dry & apply 2.5 kg Trichoderma + 100 kg Neem Cake in raised bed",
+      "hi": "8.5 क्विं. स्वस्थ गांठों को मैंकोजेब 2.5g/L + क्लोरपाइरीफॉस 2ml/L में 30 मिनट उपचारित कर सुखाएं व बेड में 2.5 किग्रा ट्राइकोडर्मा + नीम खली मिलाएं"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "SSP/DAP + MOP High-K Basal",
+        "hi": "DAP + पोटाश"
+      },
+      "kg": 100,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 50kg MOP in raised bed",
+        "hi": "बुवाई बेड में 50kg DAP + 50kg पोटाश"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea + MOP + FeSO4 Splits",
+        "hi": "यूरिया + पोटाश किस्त"
+      },
+      "kg": 90,
+      "bag": 45,
+      "w": {
+        "en": "Splits at 45, 90 & 120 DAP with earthing-up",
+        "hi": "45, 90 व 120 दिन मिट्टी चढ़ाते समय"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "turmeric_rhizome_rot",
+      "kind": "disease",
+      "stg": "45–160 DAP",
+      "organ": "root",
+      "organLbl": {
+        "en": "Rhizome & Leaf Blade",
+        "hi": "जड़ कंद व चौड़ी पत्ती"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Rhizome Rot (Kand Sadhan) & Leaf Spot/Blotch",
+        "hi": "कंद सड़न (राइज़ोम रॉट) व पत्ती धब्बा झुलसा"
+      },
+      "sym": {
+        "en": "Lower leaves yellow from margins & dry; central pseudostem pulls out effortlessly revealing mushy dark-brown foul-smelling rotted rhizomes (Pythium); brown yellow-halo spots on leaves.",
+        "hi": "निचली पत्तियां किनारों से पीली होकर सूखना; बीच का तना खींचने पर आसानी से निकल आना व नीचे बदबूदार सड़ी हुई गांठें मिलना।"
+      },
+      "ipm": {
+        "en": "DRAINAGE IS KING: Plant strictly on 20–25 cm high raised beds so monsoon rainwater drains out within hours; isolate first rotted clump & drench surrounding 1 m ring immediately.",
+        "hi": "जल निकासी सर्वोपरि: हमेशा 20–25 सेमी ऊंचे बेड पर ही बुवाई करें; पहला सड़ा पौधा दिखते ही उखाड़ें व आसपास 1 मीटर घेरे में तुरंत ड्रेंचिंग करें।"
+      },
+      "look": {
+        "en": "Iron chlorosis in calcareous black soil turns only youngest top leaves pale lemon-white while rhizomes remain firm.",
+        "hi": "लोहा (आयरन) कमी में केवल नई ऊपरी पत्तियां सफेद-पीली पड़ती हैं, जमीन में कंद सड़ा नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Metalaxyl 8% + Mancozeb 64% WP (Root-Zone Drench 2.5g/L)",
+          "grp": "FRAC 4+M03",
+          "acre": 750,
+          "unit": "g",
+          "water": 300,
+          "brands": [
+            "Ridomil Gold (Syngenta)",
+            "Matco (Indofil)"
+          ]
+        },
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC (Foliar Leaf Spot)",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Amistar Top (Syngenta)",
+            "Godewa Super"
+          ]
+        },
+        {
+          "tech": "Propiconazole 25% EC (Leaf Blotch)",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tilt (Crystal)",
+            "Bumper (Adama)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turmeric_shoot_borer",
+      "kind": "pest",
+      "stg": "45–150 DAP",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Pseudostem & Whorl",
+        "hi": "मध्य तना व गोभ"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Shoot Borer (Conogethes) & Rhizome Scale",
+        "hi": "तना छेदक इल्ली व कंद शल्क कीट (स्केल)"
+      },
+      "sym": {
+        "en": "Transverse rows of shot-holes on newly unfurling leaves, extruded bore frass on pseudostem & drying central whorl ('dead-heart'); tiny grey-white circular scales shrivelling stored rhizomes.",
+        "hi": "खुलती पत्तियों पर सीधी कतार में छेद, तने पर बुरादे जैसा मल व बीच की गोभ सूखना; भंडारित गांठों पर सफेद गोल पपड़ीदार कीट।"
+      },
+      "ipm": {
+        "en": "Cut open & destroy dead-heart shoots during July–Oct scouting; dip seed rhizomes before storage & planting to eliminate scale carryover.",
+        "hi": "जुलाई-अक्टूबर में सूखी गोभ वाले तनों को काटकर इल्ली नष्ट करें व बीज कंद उपचारित कर ही भंडारित करें।"
+      },
+      "look": {
+        "en": "Leaf Roller folds green leaf margins into neat tubes with white skipper larva inside.",
+        "hi": "पत्ती लपेटक में पत्ती किनारे मुड़कर नली जैसी बनती है।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Lambda-cyhalothrin 5% EC",
+          "grp": "IRAC 3A",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Karate (Syngenta)",
+            "Reeva (Rallis)"
+          ]
+        }
+      ]
+    }
+  ]
+}

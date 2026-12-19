@@ -1,0 +1,211 @@
+{
+  "id": "methi",
+  "icon": "🌿",
+  "category": "Spices",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Fenugreek (Methi)",
+    "hi": "मेथी (दाना)"
+  },
+  "mandi": {
+    "modal": 6150,
+    "min": 5650,
+    "max": 6850,
+    "delta": 55,
+    "msp": 0,
+    "mspSeason": "Sikar/Mandsaur Spot",
+    "yldRange": [
+      6,
+      9
+    ],
+    "comm": "Methi(Seeds)"
+  },
+  "weatherTriggers": {
+    "rhMin": 78,
+    "tempMin": 10,
+    "tempMax": 24,
+    "alertCardId": "methi_pm_rootrot",
+    "msg": {
+      "en": "Dewy Jan–Feb nights + warm days (>78% RH) trigger Methi Powdery & Downy Mildew.",
+      "hi": "ओस वाली रातें व फरवरी की गर्माहट मेथी में छाछ्या (पाउडरी मिल्ड्यू) व तुलासिता रोग फैलाती है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "RMt-1, RMt-305, RMt-361, Ajmer Methi-1 (AFg-1), AFg-3 (Sikar/Nagaur/Bikaner/Jodhpur/Kota/Pratapgarh — >75% Share!)",
+      "win": "20 Oct – 25 Nov"
+    },
+    "MP": {
+      "var": "AFg-1, RMt-1, Pusa Early Bunching (Mandsaur/Neemuch/Ratlam/Jaora)",
+      "win": "20 Oct – 20 Nov"
+    },
+    "GJ": {
+      "var": "Gujarat Methi-2 (GM-2), RMt-1 (Unjha/Patan/Banaskantha)",
+      "win": "1 Nov – 25 Nov"
+    },
+    "UP": {
+      "var": "Hisar Sonali, Pant Ragini, Pusa Early Bunching",
+      "win": "25 Oct – 20 Nov"
+    }
+  },
+  "info": {
+    "win": "20 Oct – 25 Nov",
+    "seed": 10.0,
+    "spc": "25–30 × 10 cm",
+    "var": "RMt-305, RMt-361, AFg-3 (Ajmer Methi-3), GM-2, Hisar Sonali",
+    "yld": {
+      "en": "6–9 Q Seed/ac",
+      "hi": "6–9 क्विं. दाना/एकड़"
+    },
+    "treat": {
+      "en": "Coat 10 kg seed with Carboxin+Thiram 2g/kg [Vitavax Power] or Trichoderma 10g/kg + Rhizobium meliloti + PSB culture",
+      "hi": "10 किग्रा बीज को जड़ गलन बचाव हेतु [Vitavax Power] 2g/kg या ट्राइकोडर्मा 10g/kg + राइजोबियम मेलिलोटी कल्चर से उपचारित करें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP (18:46:0)",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 35,
+      "bag": 50,
+      "w": {
+        "en": "Basal drill at sowing (fixes own N)",
+        "hi": "बुवाई पर कतार में"
+      }
+    },
+    {
+      "n": {
+        "en": "Gypsum / Sulphur",
+        "hi": "जिप्सम"
+      },
+      "kg": 60,
+      "bag": 50,
+      "w": {
+        "en": "Pre-sowing basal",
+        "hi": "बुवाई पूर्व"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "methi_pm_rootrot",
+      "kind": "disease",
+      "stg": "35–95 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Trifoliate Leaves & Pods",
+        "hi": "पत्तियां, फली व जड़"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Powdery Mildew (Chhachhiya), Downy Mildew & Root Rot",
+        "hi": "छाछ्या (पाउडरी मिल्ड्यू), तुलासिता व जड़ गलन"
+      },
+      "sym": {
+        "en": "White floury patches spreading over upper leaves & pods shrivelling grains (Powdery); yellow upper blotches with greyish fuzz underneath (Downy); patchy yellowing & dry rotted taproots.",
+        "hi": "पत्तियों व फलियों पर सफेद आटे जैसा पाउडर जमना (छाछ्या); पत्ती के ऊपर पीले धब्बे व नीचे भूरी फफूंद (तुलासिता); काली सड़ी जड़ से सूखना।"
+      },
+      "ipm": {
+        "en": "Sow resistant RMt-305 / AFg-3 in well-levelled plots; avoid heavy floodwater stagnation which triggers Rhizoctonia root rot.",
+        "hi": "रोधी किस्म (RMt-305 / AFg-3) समतल खेत में बोएं; भारी पानी भराव से बचें (जड़ गलन बढ़ती है)।"
+      },
+      "look": {
+        "en": "Roadside dust wipes clean leaving green leaf tissue, whereas Mildew leaves chlorotic yellow patches.",
+        "hi": "सामान्य धूल साफ करने पर नीचे पीला रोगग्रस्त निशान नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Hexaconazole 5% EC (Powdery Mildew)",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Contaf Plus (Tata)",
+            "Sitara (Indofil)"
+          ]
+        },
+        {
+          "tech": "Wettable Sulphur 80% WDG",
+          "grp": "FRAC M02",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Thiovit (Syngenta)",
+            "Sulfex (UPL)"
+          ]
+        },
+        {
+          "tech": "Carbendazim 12% + Mancozeb 63% WP (Downy & Root Rot)",
+          "grp": "FRAC 1+M03",
+          "acre": 500,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Saaf (UPL)",
+            "Sixer (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methi_aphid_miner",
+      "kind": "pest",
+      "stg": "40–85 DAS",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Shoot Tips & Pods",
+        "hi": "कोमल टहनी व फली"
+      },
+      "phi": "15d",
+      "assetBase": "",
+      "t": {
+        "en": "Black/Green Aphid (Chepa), Leaf Miner & Pod Borer",
+        "hi": "माहू (चेपा), लीफ माइनर व फली छेदक"
+      },
+      "sym": {
+        "en": "Aphid colonies coating tender shoots & white flowers causing sticky curling; white zig-zag leaf mines; green larvae boring slender pods. ETL: 15 aphids/10cm shoot.",
+        "hi": "कोमल कोंपलों व फूलों पर माहू का चिपचिपा जमाव; पत्तियों पर सफेद टेढ़ी लकीरें व फलियों में छेद।"
+      },
+      "ipm": {
+        "en": "SAFETY RULE: If cutting green leaves (Kasuri/Sag Methi) for kitchen market, DO NOT apply systemic chemicals—use only Azadirachtin 1500ppm (Neem)! For dry seed crop, spray after 3:30 PM.",
+        "hi": "सुरक्षा नियम: हरी पत्ती/कसूरी मेथी तुड़ाई वाली फसल पर रासायनिक कीटनाशक न डालें—केवल नीम तेल 1500ppm छिड़कें! दाना फसल में शाम को स्प्रे करें।"
+      },
+      "look": {
+        "en": "Cold-wave purpling of lower stems in Jan recovers with light irrigation.",
+        "hi": "जनवरी की ठंड से निचले तने का हल्का बैंगनी होना सिंचाई बाद ठीक हो जाता है।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG (Seed Crop Only)",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG (Seed Crop Pod Borer)",
+          "grp": "IRAC 6",
+          "acre": 80,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}

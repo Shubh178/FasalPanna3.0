@@ -1,0 +1,200 @@
+{
+  "id": "barley",
+  "icon": "🌾",
+  "category": "Cereals",
+  "season": {
+    "en": "Rabi",
+    "hi": "रबी"
+  },
+  "name": {
+    "en": "Barley (Jau)",
+    "hi": "जौ"
+  },
+  "mandi": {
+    "modal": 2360,
+    "min": 2180,
+    "max": 2580,
+    "delta": 30,
+    "msp": 2180,
+    "mspSeason": "RMS 2027-28",
+    "yldRange": [
+      15,
+      21
+    ],
+    "comm": "Barley (Jau)"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 9,
+    "tempMax": 21,
+    "alertCardId": "barley_rust_smut",
+    "msg": {
+      "en": "Foggy Jan–Feb conditions favour Barley Stripe Rust & Foliar Aphids.",
+      "hi": "जनवरी-फरवरी कोहरे में जौ में पीला रतुआ व माहू (चेपा) का प्रकोप बढ़ता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "RD-2794, RD-2899, RD-2907, DWRB-137 (Malt) — Jaipur/Sikar/Bhilwara/Ganganagar",
+      "win": "25 Oct – 20 Nov"
+    },
+    "UP": {
+      "var": "DWRB-137, K-1055 (Prakhar), RD-2794",
+      "win": "1 Nov – 25 Nov"
+    },
+    "MP": {
+      "var": "JB-1, RD-2786, DWRB-137",
+      "win": "1 Nov – 20 Nov"
+    },
+    "PB": {
+      "var": "PL-891, DWRB-137, DWRB-182 (Malt Grade)",
+      "win": "25 Oct – 20 Nov"
+    }
+  },
+  "info": {
+    "win": "25 Oct – 20 Nov",
+    "seed": 38,
+    "spc": "22.5 cm row",
+    "var": "RD-2794, RD-2899, DWRB-137 (Malt), RD-2907",
+    "yld": {
+      "en": "15–21 Q/ac",
+      "hi": "15–21 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Carboxin+Thiram 2g/kg [Vitavax Power] (essential against Covered/Loose Smut & Molya) + Fipronil 4ml/kg [Regent]",
+      "hi": "कंडुआ रोग बचाव हेतु [Vitavax Power] 2g/kg + दीमक हेतु [Regent] 4ml/kg बीज उपचार अनिवार्य"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP Basal",
+        "hi": "डी.ए.पी."
+      },
+      "kg": 35,
+      "bag": 50,
+      "w": {
+        "en": "Basal drill at sowing",
+        "hi": "बुवाई पर"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (1–2 Splits)",
+        "hi": "यूरिया"
+      },
+      "kg": 45,
+      "bag": 45,
+      "w": {
+        "en": "At 1st irrigation (25–30 DAS); avoid excess N in malt barley",
+        "hi": "पहली सिंचाई (25–30 दिन); गिरने से बचाने हेतु संतुलित दें"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "barley_aphid",
+      "kind": "pest",
+      "stg": "35–80 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Shoots & Flag Leaf",
+        "hi": "कोंपल व झंडा पत्ती"
+      },
+      "phi": "21d",
+      "assetBase": "",
+      "t": {
+        "en": "Corn Leaf Aphid (Chepa) & Termites",
+        "hi": "जौ का माहू (चेपा) व दीमक"
+      },
+      "sym": {
+        "en": "Dense bluish-green aphid colonies inside leaf whorls & spikes causing sticky honeydew & yellowing; patchy drying seedlings from termites. ETL: 15–20 aphids/tiller.",
+        "hi": "पत्तियों की गोभ व बालियों पर नीले-हरे माहू का घना जमाव व चिपचिपापन। स्प्रे सीमा: 15–20 माहू/कल्ला।"
+      },
+      "ipm": {
+        "en": "Barley attracts aphids earlier than Wheat—check field borders first; conserve ladybird beetles and avoid raw FYM in sandy soils.",
+        "hi": "गेहूं की तुलना में जौ पर माहू जल्दी आता है—खेत के किनारे पहले जांचें; मित्र कीट (लेडीबर्ड) बचाएं।"
+      },
+      "look": {
+        "en": "Not frost yellowing (tips turn whitish-dry across low pocket without sticky aphids).",
+        "hi": "पाला नुकसान में पत्तियों की नोक सफेद सूखती है, जीवित माहू नहीं दिखते।"
+      },
+      "meds": [
+        {
+          "tech": "Thiamethoxam 25% WG",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL",
+          "grp": "IRAC 4A",
+          "acre": 50,
+          "unit": "ml",
+          "water": 180,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barley_rust_smut",
+      "kind": "disease",
+      "stg": "45–90 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaves & Ear",
+        "hi": "पत्ती व बाली"
+      },
+      "phi": "30d",
+      "assetBase": "",
+      "t": {
+        "en": "Stripe Rust & Stripe Disease (Helminthosporium)",
+        "hi": "पीला रतुआ व धारी रोग (स्ट्राइप)"
+      },
+      "sym": {
+        "en": "Yellow powdery pustule lines rubbing off onto fingers (Rust) or long brown necrotic stripes splitting leaves into shreds (Stripe disease).",
+        "hi": "उंगली पर लगने वाली पीली पाउडर धारियां (रतुआ) या पत्ती को चीरने वाली लंबी भूरी धारियां (धारी रोग)।"
+      },
+      "ipm": {
+        "en": "Sow resistant RD-2899 / DWRB-137 with certified Vitavax-treated seed; avoid excess late nitrogen.",
+        "hi": "रोधी किस्म (RD-2899 / DWRB-137) उपचारित बीज के साथ बोएं व देर से अधिक यूरिया न डालें।"
+      },
+      "look": {
+        "en": "Not Molya cyst nematode (stunted pale patches from 25 DAS with swollen knotted roots).",
+        "hi": "मोल्या रोग (सूत्रकृमि) में पौधा बौना पीला रहता है व जड़ों में सफेद दाने दिखते हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Propiconazole 25% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Tilt (Crystal)",
+            "Bumper (Adama)"
+          ]
+        },
+        {
+          "tech": "Tebuconazole 25.9% EC",
+          "grp": "FRAC 3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Folicur (Bayer)",
+            "Orius"
+          ]
+        }
+      ]
+    }
+  ]
+}

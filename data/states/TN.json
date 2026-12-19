@@ -1,0 +1,258 @@
+{
+  "code": "TN",
+  "name": {
+    "en": "Tamil Nadu",
+    "hi": "तमिलनाडु"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Tamil Nadu",
+      "hi": "संपूर्ण तमिलनाडु"
+    },
+    {
+      "id": "west",
+      "en": "🟡 Kongu / Erode Haldi-Veg",
+      "hi": "🟡 इरोड-कोयंबटूर बेल्ट"
+    },
+    {
+      "id": "delta",
+      "en": "🍚 Cauvery Delta & South",
+      "hi": "🍚 कावेरी डेल्टा व दक्षिण"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.01,
+      "en": "Cent (100=1Ac)",
+      "hi": "सेंट (100=1 एकड़)"
+    },
+    {
+      "val": 0.33,
+      "en": "Maa (3=1Ac)",
+      "hi": "मा (Maa)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "TN_WEST_NORTH": {
+      "n": "TN-1/2/3 Western & North-Western Zone",
+      "r": "650–880 mm",
+      "soil": "Red Calcareous & Black Loam",
+      "sau": "TNAU Coimbatore / Erode-Salem-Krishnagiri Belt",
+      "c": [
+        "turmeric",
+        "banana",
+        "maize",
+        "tomato",
+        "onion",
+        "groundnut",
+        "mango",
+        "sugarcane",
+        "cotton",
+        "okra",
+        "brinjal"
+      ],
+      "monthlyRainMm": [
+        10,
+        9,
+        16,
+        46,
+        82,
+        48,
+        58,
+        78,
+        118,
+        168,
+        128,
+        46
+      ],
+      "rabi": {
+        "en": "NE-Monsoon (Oct–Dec) Rain Watch: peak rain season in Tamil Nadu! Keep raised-bed drainage clear in Erode Turmeric, Shallot Onion & Vegetables.",
+        "hi": "उत्तर-पूर्वी मानसून (अक्टूबर-दिसंबर) अलर्ट: तमिलनाडु में मुख्य वर्षा काल—हल्दी व सब्जियों से जल निकासी खुली रखें।"
+      },
+      "kharif": {
+        "en": "Drip Turmeric, Maize, Groundnut & Krishnagiri Mango belt: scout Maize FAW & Turmeric Rhizome Rot.",
+        "hi": "इरोड हल्दी, मक्का, मूंगफली व कृष्णागिरि आम क्षेत्र: मक्का फॉल आर्मीवर्म व हल्दी कंद सड़न जांचें।"
+      },
+      "tip": {
+        "en": "TNAU Banana Micronutrient / 0:0:50 bunch spray improves Nendran & Grand Naine finger grade.",
+        "hi": "केले की घार पर 0:0:50 व सूक्ष्म-तत्व स्प्रे से फल की लंबाई व वजन बढ़ता है।"
+      }
+    },
+    "TN_DELTA_SOUTH": {
+      "n": "TN-4/5 Cauvery Delta & Southern Zone",
+      "r": "850–1050 mm",
+      "soil": "Cauvery Alluvial & Coastal Black",
+      "sau": "TNAU TRRI Aduthurai / AC&RI Madurai Belt",
+      "c": [
+        "paddy",
+        "banana",
+        "urad",
+        "moong",
+        "sugarcane",
+        "sesame",
+        "cotton",
+        "chilli",
+        "groundnut",
+        "jowar"
+      ],
+      "monthlyRainMm": [
+        24,
+        15,
+        18,
+        36,
+        54,
+        42,
+        58,
+        86,
+        112,
+        198,
+        225,
+        118
+      ],
+      "rabi": {
+        "en": "Samba/Thaladi Paddy & Jan Rice-Fallow Urad/Moong + Theni/Trichy Banana: watch NE-monsoon Paddy Blast, BPH & bacterial blight.",
+        "hi": "सांबा धान, धान-परती उड़द/मूंग व थेनी-त्रिची केला: उत्तर-पूर्वी मानसून की नमी में धान झोंका व BPH की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Kuruvai Paddy, Sesame & Irrigated Cotton/Vegetables: ensure clean bund sanitation & stem-borer traps.",
+        "hi": "कुरुवई धान, तिल व सब्जी क्षेत्र: मेड़ साफ रखें व फेरोमोन ट्रैप लगाएं।"
+      },
+      "tip": {
+        "en": "Broadcast Rice-fallow Blackgram/Greengram 7 days before Samba Paddy harvest to capture residual clay moisture.",
+        "hi": "सांबा धान कटाई के बाद बची नमी में उड़द/मूंग बोने से बिना अतिरिक्त सिंचाई अच्छी उपज मिलती है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Coimbatore",
+      "hi": "कोयंबटूर",
+      "z": "TN_WEST_NORTH",
+      "b": "west",
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    {
+      "en": "Erode",
+      "hi": "इरोड",
+      "z": "TN_WEST_NORTH",
+      "b": "west",
+      "lat": 11.341,
+      "lon": 77.7172
+    },
+    {
+      "en": "Salem",
+      "hi": "सेलम",
+      "z": "TN_WEST_NORTH",
+      "b": "west",
+      "lat": 11.6643,
+      "lon": 78.146
+    },
+    {
+      "en": "Dindigul (Oddanchatram)",
+      "hi": "डिंडीगुल",
+      "z": "TN_WEST_NORTH",
+      "b": "west",
+      "lat": 10.4875,
+      "lon": 77.7518
+    },
+    {
+      "en": "Krishnagiri",
+      "hi": "कृष्णागिरि",
+      "z": "TN_WEST_NORTH",
+      "b": "west",
+      "lat": 12.5186,
+      "lon": 78.2137
+    },
+    {
+      "en": "Villupuram",
+      "hi": "विल्लुपुरम",
+      "z": "TN_WEST_NORTH",
+      "b": "west",
+      "lat": 11.9401,
+      "lon": 79.4861
+    },
+    {
+      "en": "Thanjavur",
+      "hi": "तंजावुर",
+      "z": "TN_DELTA_SOUTH",
+      "b": "delta",
+      "lat": 10.787,
+      "lon": 79.1378
+    },
+    {
+      "en": "Tiruchirappalli",
+      "hi": "तिरुचिरापल्ली",
+      "z": "TN_DELTA_SOUTH",
+      "b": "delta",
+      "lat": 10.7905,
+      "lon": 78.7047
+    },
+    {
+      "en": "Theni",
+      "hi": "थेनी",
+      "z": "TN_DELTA_SOUTH",
+      "b": "delta",
+      "lat": 10.0104,
+      "lon": 77.4768
+    },
+    {
+      "en": "Madurai",
+      "hi": "मदुरै",
+      "z": "TN_DELTA_SOUTH",
+      "b": "delta",
+      "lat": 9.9252,
+      "lon": 78.1198
+    }
+  ],
+  "apmc": {
+    "Erode": {
+      "en": "Erode GI Turmeric Regulated Market",
+      "hi": "इरोड हल्दी मंडी",
+      "off": {
+        "turmeric": 650,
+        "banana": 150,
+        "maize": 85
+      }
+    },
+    "Dindigul (Oddanchatram)": {
+      "en": "Oddanchatram Vegetable Hub",
+      "hi": "ओड्डनचत्रम सब्जी मंडी",
+      "off": {
+        "tomato": 230,
+        "onion": 210,
+        "okra": 140,
+        "chilli": 260,
+        "brinjal": 120
+      }
+    },
+    "Theni": {
+      "en": "Theni / Trichy Banana Market",
+      "hi": "थेनी / त्रिची केला मंडी",
+      "off": {
+        "banana": 290,
+        "paddy": 70
+      }
+    },
+    "Thanjavur": {
+      "en": "Thanjavur Cauvery Paddy Market",
+      "hi": "तंजावुर धान मंडी",
+      "off": {
+        "paddy": 90,
+        "urad": 110,
+        "sesame": 190
+      }
+    }
+  }
+}

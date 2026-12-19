@@ -1,0 +1,1177 @@
+{
+  "code": "RJ",
+  "name": {
+    "en": "Rajasthan",
+    "hi": "राजस्थान"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All (41)",
+      "hi": "सभी (41)"
+    },
+    {
+      "id": "ms",
+      "en": "🏜️ Marwar/Shekh.",
+      "hi": "🏜️ मारवाड़/शेखावाटी"
+    },
+    {
+      "id": "hm",
+      "en": "🌿 Hadoti/Mewar",
+      "hi": "🌿 हाड़ौती/मेवाड़"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.625,
+      "en": "Pucca Bigha",
+      "hi": "पक्का बीघा"
+    },
+    {
+      "val": 0.4,
+      "en": "Kaccha Bigha",
+      "hi": "कच्चा बीघा"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "IA": {
+      "n": "I-A Arid West",
+      "r": "200–370 mm",
+      "soil": "Desert Sandy",
+      "sau": "AU Jodhpur / ICAR-CAZRI Belt",
+      "c": [
+        "bajra",
+        "guar",
+        "jeera",
+        "isabgol",
+        "pomegranate",
+        "mustard",
+        "wheat",
+        "sesame",
+        "castor",
+        "moong",
+        "chilli",
+        "onion",
+        "melon",
+        "methi"
+      ],
+      "rabi": {
+        "en": "Arid sandy soils lose moisture fast: prioritise Mustard & timely irrigated Wheat; coat seed with Regent/Fipronil against termites.",
+        "hi": "रेतीली मिट्टी में नमी जल्दी घटती है: सरसों व सिंचित गेहूं प्राथमिकता दें; दीमक बचाव हेतु Regent बीज उपचार अवश्य करें।"
+      },
+      "kharif": {
+        "en": "Monsoon pearl-millet & guar belt: use Metalaxyl-treated hybrid Bajra seed against Green Ear (Jogiya) & watch early Shoot Fly.",
+        "hi": "बाजरा व ग्वार मुख्य क्षेत्र: जोगिया रोग से बचाव हेतु मेटालैक्सिल उपचारित संकर बाजरा बोएं व तना मक्खी की निगरानी रखें।"
+      },
+      "tip": {
+        "en": "Apply 60–80 kg Gypsum basal in light sandy fields; avoid raw FYM which attracts termites.",
+        "hi": "रेतीली जमीन में बुवाई पूर्व 60–80 किग्रा जिप्सम दें; कच्चा गोबर न डालें (दीमक बढ़ती है)।"
+      },
+      "monthlyRainMm": [
+        3,
+        4,
+        4,
+        3,
+        9,
+        27,
+        92,
+        86,
+        36,
+        5,
+        2,
+        2
+      ]
+    },
+    "IB": {
+      "n": "I-B Canal NW",
+      "r": "100–350 mm",
+      "soil": "Alluvial Canal",
+      "sau": "SKRAU Bikaner / Sriganganagar Belt",
+      "c": [
+        "wheat",
+        "mustard",
+        "gram",
+        "kinnow",
+        "guar",
+        "paddy",
+        "barley",
+        "sunflower",
+        "cotton",
+        "moong",
+        "sugarcane",
+        "potato",
+        "tomato",
+        "pea",
+        "cauliflower",
+        "methi"
+      ],
+      "rabi": {
+        "en": "Cool canal-belt fog Alert: high risk of Wheat Yellow Rust & Mustard White Rust/Aphid in Jan–Feb—scout tree/canal borders every 5 days.",
+        "hi": "नहरी कोहरा अलर्ट: जनवरी-फरवरी में गेहूं पीला रतुआ व सरसों माहू/सफेद रतुआ का उच्च जोखिम—नहर व पेड़ों की छांव हर 5 दिन जांचें।"
+      },
+      "kharif": {
+        "en": "Irrigated Kharif Guar & Moong/Bajra belt: avoid water stagnation in Guar to prevent Bacterial Leaf Blight.",
+        "hi": "सिंचित ग्वार क्षेत्र: जीवाणु झुलसा से बचाव हेतु खेत में पानी जमा न होने दें व प्रमाणित बीज बोएं।"
+      },
+      "tip": {
+        "en": "Split Urea strictly after canal irrigation turns; keep Propiconazole / Nativo ready for first Yellow Rust foci.",
+        "hi": "नहरी बारी के बाद ही यूरिया किस्तों में दें; पीले रतुआ के पहले धब्बे हेतु Propiconazole / Nativo तैयार रखें।"
+      },
+      "monthlyRainMm": [
+        6,
+        7,
+        7,
+        5,
+        10,
+        28,
+        82,
+        74,
+        32,
+        4,
+        2,
+        3
+      ]
+    },
+    "IC": {
+      "n": "I-C Hyper-Arid",
+      "r": "100–350 mm",
+      "soil": "Aeolian Sandy",
+      "sau": "SKRAU Bikaner / Jaisalmer-Churu Belt",
+      "c": [
+        "bajra",
+        "guar",
+        "groundnut",
+        "gram",
+        "wheat",
+        "sesame",
+        "moong",
+        "melon",
+        "onion",
+        "jeera",
+        "isabgol",
+        "methi"
+      ],
+      "rabi": {
+        "en": "Chana & Mustard priority zone: sow wilt-tolerant Gram (GNG-1581/2171) with Trichoderma/Vitavax seed coat; watch pod borer at bloom.",
+        "hi": "चना व सरसों प्रमुख क्षेत्र: उकठा रोधी चना (GNG-1581/2171) बीज उपचारित कर बोएं व फूल अवस्था में फली छेदक जांचें।"
+      },
+      "kharif": {
+        "en": "Tube-well Groundnut & rainfed Bajra/Guar hub: Gaucho (Imidacloprid 600 FS) seed treatment is critical against Safed Lat (White Grub).",
+        "hi": "मूंगफली व बाजरा-ग्वार क्षेत्र: सफेद लट (White Grub) से बचाव हेतु Gaucho बीज उपचार व पहली बारिश पर प्रकाश पाश अनिवार्य।"
+      },
+      "tip": {
+        "en": "In tube-well Groundnut, apply 100 kg Gypsum at pegging (35–40 DAS) for bold pod filling.",
+        "hi": "मूंगफली में सुई बनते समय (35–40 दिन) 100 किग्रा जिप्सम देने से दाना ठोस व भारी बनता है।"
+      },
+      "monthlyRainMm": [
+        3,
+        3,
+        4,
+        3,
+        8,
+        22,
+        76,
+        68,
+        28,
+        3,
+        1,
+        2
+      ]
+    },
+    "IIA": {
+      "n": "II-A Shekhawati",
+      "r": "300–500 mm",
+      "soil": "Sandy Loam",
+      "sau": "SKNAU Jobner / Sikar-Nagaur Belt",
+      "c": [
+        "bajra",
+        "moong",
+        "groundnut",
+        "onion",
+        "guar",
+        "mustard",
+        "wheat",
+        "barley",
+        "sesame",
+        "pea",
+        "tomato",
+        "cauliflower",
+        "melon",
+        "methi",
+        "jeera",
+        "isabgol"
+      ],
+      "rabi": {
+        "en": "Shekhawati Rabi Watch: frost & fog pockets trigger Mustard Aphid and Wheat Termites—use light irrigation on frost nights.",
+        "hi": "शेखावाटी रबी सलाह: पाला व कोहरे में सरसों माहू और गेहूं में दीमक का ध्यान रखें; पाले की आशंका पर हल्की सिंचाई करें।"
+      },
+      "kharif": {
+        "en": "High White Grub (Safed Lat) & Downy Mildew belt in Groundnut/Bajra: treat seed pre-sowing & set Anisole traps on Khejri trees.",
+        "hi": "सफेद लट व बाजरा जोगिया संवेदनशील क्षेत्र: बुवाई पूर्व बीज उपचार करें व मानसून की पहली बारिश पर खेजड़ी पर ट्रैप लगाएं।"
+      },
+      "tip": {
+        "en": "Basal Zinc Sulphate (5 kg/ac) + Sulphur boosts yield significantly in Shekhawati sandy loams.",
+        "hi": "शेखावाटी की रेतीली दोमट मिट्टी में 5 किग्रा जिंक सल्फेट व सल्फर बुवाई पर देने से उपज बढ़ती है।"
+      },
+      "monthlyRainMm": [
+        6,
+        7,
+        6,
+        5,
+        14,
+        42,
+        138,
+        126,
+        52,
+        7,
+        2,
+        3
+      ]
+    },
+    "IIB": {
+      "n": "II-B Luni Basin",
+      "r": "300–500 mm",
+      "soil": "Red Desertic",
+      "sau": "AU Jodhpur / Pali-Jalore-Sirohi Belt",
+      "c": [
+        "bajra",
+        "guar",
+        "jeera",
+        "isabgol",
+        "pomegranate",
+        "mustard",
+        "wheat",
+        "sesame",
+        "castor",
+        "jowar",
+        "moong",
+        "tomato",
+        "chilli",
+        "cucurbits",
+        "methi"
+      ],
+      "rabi": {
+        "en": "Luni Basin Rabi: check irrigation water salinity; Mustard & Gram perform well on conserved moisture—watch Aphid after 50 DAS.",
+        "hi": "लूणी बेसिन रबी: सिंचाई जल की लवणता जांचें; कम पानी में सरसों व चना उपयुक्त—50 दिन बाद माहू की निगरानी करें।"
+      },
+      "kharif": {
+        "en": "Bajra & Guar belt: watch Bajra Ergot during cloudy Sept bloom & Guar Powdery Mildew in dry warm spells.",
+        "hi": "बाजरा व ग्वार क्षेत्र: सितंबर में बादल रहने पर बाजरा अरगट व सूखे मौसम में ग्वार छाछ्या रोग जांचें।"
+      },
+      "tip": {
+        "en": "Gypsum soil amendment improves infiltration in saline/alkaline well-irrigated pockets.",
+        "hi": "खारे कुओं वाले खेतों में जिप्सम के प्रयोग से मिट्टी भुरभुरी रहती है व जल सोखने की क्षमता बढ़ती है।"
+      },
+      "monthlyRainMm": [
+        3,
+        3,
+        3,
+        3,
+        10,
+        38,
+        148,
+        136,
+        56,
+        7,
+        2,
+        2
+      ]
+    },
+    "IIIA": {
+      "n": "III-A Semi-Arid East",
+      "r": "500–700 mm",
+      "soil": "Sierozem Loam",
+      "sau": "SKNAU Jobner / RARI Durgapura Jaipur Belt",
+      "c": [
+        "wheat",
+        "mustard",
+        "gram",
+        "tomato",
+        "bajra",
+        "groundnut",
+        "barley",
+        "jowar",
+        "sesame",
+        "moong",
+        "urad",
+        "pea",
+        "onion",
+        "cauliflower",
+        "melon",
+        "chilli",
+        "brinjal",
+        "okra",
+        "cucurbits",
+        "methi",
+        "coriander",
+        "kinnow"
+      ],
+      "rabi": {
+        "en": "Jaipur-Ajmer-Tonk-Dausa Rabi Watch: scout Wheat Yellow Rust in Jan fog, Mustard Aphid on 10cm shoots & Gram Pod Borer at flowering.",
+        "hi": "जयपुर-अजमेर-टोंक-दौसा रबी अलर्ट: जनवरी कोहरे में गेहूं पीला रतुआ, सरसों माहू (चेपा) व चने में फली छेदक की नियमित जांच करें।"
+      },
+      "kharif": {
+        "en": "Groundnut White Grub & Bajra/Maize belt: use Gaucho seed coat in Groundnut (Chomu/Dausa sandy pockets) & watch Tikka leaf spot.",
+        "hi": "मूंगफली सफेद लट व टिक्का रोग अलर्ट: रेतीली दोमट मिट्टी में मूंगफली बीज उपचार (Gaucho + Raxil) जरूर करें।"
+      },
+      "tip": {
+        "en": "Balanced DAP + Sulphur in Mustard/Groundnut and 21-day CRI irrigation in Wheat maximise Zone III-A returns.",
+        "hi": "तिलहन में सल्फर/SSP तथा गेहूं में 21 दिन (CRI अवस्था) पर पहली सिंचाई व यूरिया सर्वोत्तम उपज देते हैं।"
+      },
+      "monthlyRainMm": [
+        7,
+        8,
+        6,
+        5,
+        15,
+        54,
+        196,
+        188,
+        76,
+        11,
+        3,
+        4
+      ]
+    },
+    "IIIB": {
+      "n": "III-B Flood-Prone East",
+      "r": "500–700 mm",
+      "soil": "Alluvial Loam",
+      "sau": "ICAR-DRMR Bharatpur / Alwar-Karauli Belt",
+      "c": [
+        "mustard",
+        "wheat",
+        "gram",
+        "maize",
+        "bajra",
+        "sesame",
+        "barley",
+        "paddy",
+        "tur",
+        "masoor",
+        "cotton",
+        "onion",
+        "potato",
+        "tomato",
+        "cauliflower",
+        "brinjal",
+        "okra",
+        "chilli",
+        "coriander",
+        "garlic",
+        "kinnow"
+      ],
+      "rabi": {
+        "en": "Rajasthan Mustard Bowl Alert: high morning fog drives Mustard White Rust, Alternaria & Aphids—spray strictly after 3:30 PM for bees.",
+        "hi": "सरसों प्रमुख क्षेत्र अलर्ट: घने कोहरे में सफेद रतुआ, अल्टरनेरिया झुलसा व माहू का प्रकोप—मधुमक्खी सुरक्षा हेतु शाम 3:30 बाद स्प्रे करें।"
+      },
+      "kharif": {
+        "en": "Bajra & Maize Kharif belt: ensure field drainage after heavy eastern monsoon spells; scout Maize Fall Armyworm at 15–35 DAS.",
+        "hi": "पूर्वी मानसून में खेत से जल निकासी रखें; मक्का में 15–35 दिन पर फॉल आर्मीवर्म व बाजरा में अरगट/जोगिया जांचें।"
+      },
+      "tip": {
+        "en": "Prefer SSP (100 kg/ac) or Bentonite Sulphur in Mustard to boost oil content by 1.5–2%.",
+        "hi": "सरसों में तेल की मात्रा बढ़ाने हेतु DAP की जगह SSP (100 किग्रा/एकड़) या सल्फर का प्रयोग करें।"
+      },
+      "monthlyRainMm": [
+        9,
+        10,
+        7,
+        5,
+        14,
+        58,
+        215,
+        210,
+        88,
+        14,
+        3,
+        5
+      ]
+    },
+    "IVA": {
+      "n": "IV-A Mewar Sub-Humid",
+      "r": "500–900 mm",
+      "soil": "Red-Yellow Loam",
+      "sau": "MPUAT Udaipur / Bhilwara-Chittorgarh Belt",
+      "c": [
+        "maize",
+        "soybean",
+        "wheat",
+        "gram",
+        "mustard",
+        "jowar",
+        "barley",
+        "cotton",
+        "urad",
+        "moong",
+        "masoor",
+        "sugarcane",
+        "tomato",
+        "chilli",
+        "okra",
+        "cauliflower",
+        "pea",
+        "cucurbits",
+        "garlic",
+        "isabgol",
+        "methi",
+        "coriander",
+        "turmeric"
+      ],
+      "rabi": {
+        "en": "Mewar Rabi Pulse: Wheat, Gram & Mustard on medium loams—watch Gram Pod Borer (install 5 pheromone traps/ac) & Wheat Rust.",
+        "hi": "मेवाड़ रबी सलाह: गेहूं व चने में फली छेदक हेतु 5 फेरोमोन ट्रैप/एकड़ लगाएं तथा जनवरी में रतुआ की निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "Core Rajasthan Maize & Soybean belt: scout central whorls at 15–40 DAS for Fall Armyworm sawdust frass; drain low-lying pockets.",
+        "hi": "मक्का व सोयाबीन मुख्य क्षेत्र: 15–40 दिन की मक्का गोभ में फॉल आर्मीवर्म (बुरादा मल) जांचें व नोजल सीधा गोभ में रखें।"
+      },
+      "tip": {
+        "en": "Fortenza Duo seed coat in Maize protects seedlings during the critical first 2–3 monsoon weeks.",
+        "hi": "मक्का में Fortenza Duo बीज उपचार शुरुआती 2–3 सप्ताह फॉल आर्मीवर्म से मजबूत सुरक्षा देता है।"
+      },
+      "monthlyRainMm": [
+        4,
+        4,
+        4,
+        4,
+        13,
+        72,
+        245,
+        238,
+        102,
+        14,
+        5,
+        3
+      ]
+    },
+    "IVB": {
+      "n": "IV-B Humid South",
+      "r": "700–1000 mm",
+      "soil": "Medium Black / Red Loam",
+      "sau": "MPUAT Udaipur / Banswara-Dungarpur-Pratapgarh",
+      "c": [
+        "maize",
+        "soybean",
+        "wheat",
+        "gram",
+        "paddy",
+        "tur",
+        "urad",
+        "cotton",
+        "tomato",
+        "chilli",
+        "okra",
+        "cucurbits",
+        "mango",
+        "turmeric",
+        "garlic",
+        "banana"
+      ],
+      "rabi": {
+        "en": "Humid Southern Rabi: timely Nov Wheat & Oct-end Gram; monitor pod borer & foliar fungal blights during winter dew.",
+        "hi": "दक्षिणी राजस्थान रबी: चने में उकठा बचाव हेतु ट्राइकोडर्मा बीज उपचार व फली छेदक निगरानी रखें।"
+      },
+      "kharif": {
+        "en": "High-rainfall Maize & Soybean zone: high humidity favours Maize Maydis/Turcicum Leaf Blight & FAW—keep ridge-furrow drainage open.",
+        "hi": "अधिक वर्षा वाला मक्का-सोयाबीन क्षेत्र: नमी से मक्का पत्ती झुलसा व सोयाबीन फली रोग बढ़ता है—जल निकासी नालियां खुली रखें।"
+      },
+      "tip": {
+        "en": "Strip bottom 2 blighted Maize leaves touching wet soil to slow upward fungal spread.",
+        "hi": "गीली मिट्टी छूने वाली मक्का की निचली 2 रोगग्रस्त पत्तियां हटाने से झुलसा रोग ऊपर नहीं चढ़ता।"
+      },
+      "monthlyRainMm": [
+        3,
+        2,
+        3,
+        3,
+        12,
+        98,
+        310,
+        298,
+        128,
+        18,
+        6,
+        2
+      ]
+    },
+    "V": {
+      "n": "V Hadoti Clay",
+      "r": "650–1000 mm",
+      "soil": "Black Vertisol",
+      "sau": "AU Kota / Kota-Baran-Bundi-Jhalawar Belt",
+      "c": [
+        "soybean",
+        "maize",
+        "mustard",
+        "coriander",
+        "garlic",
+        "wheat",
+        "gram",
+        "paddy",
+        "jowar",
+        "urad",
+        "masoor",
+        "moong",
+        "tur",
+        "sugarcane",
+        "potato",
+        "tomato",
+        "pea",
+        "chilli",
+        "onion",
+        "cauliflower",
+        "okra",
+        "kinnow",
+        "methi"
+      ],
+      "rabi": {
+        "en": "Hadoti Rabi Watch: heavy black Vertisols hold moisture—avoid over-irrigating Gram (causes Wilt) & scout Mustard Aphid / Wheat Rust.",
+        "hi": "हाड़ौती रबी सलाह: काली मिट्टी नमी सोखकर रखती है—चने में अधिक पानी न लगाएं (उकठा बढ़ता है); सरसों माहू व गेहूं रतुआ जांचें।"
+      },
+      "kharif": {
+        "en": "Rajasthan Soybean Hub: sow on Broad-Bed Furrow (BBF) to prevent waterlogging; watch Girdle Beetle rings & R3 Pod Blight (Anthracnose).",
+        "hi": "सोयाबीन प्रमुख क्षेत्र: जलभराव रोकने हेतु BBF (चौड़ी क्यारी-नाली) विधि से बुवाई करें; गर्डल बीटल छल्ले व फली झुलसा जांचें।"
+      },
+      "tip": {
+        "en": "Pinch freshly girdled drooping Soybean petioles weekly and add 8–10 kg Bentonite Sulphur basal in black clay.",
+        "hi": "सोयाबीन में गर्डल बीटल से लटकी डंठलें हर सप्ताह तोड़कर नष्ट करें व बुवाई पर सल्फर अवश्य दें।"
+      },
+      "monthlyRainMm": [
+        6,
+        5,
+        4,
+        3,
+        10,
+        88,
+        292,
+        288,
+        118,
+        16,
+        5,
+        4
+      ]
+    }
+  },
+  "districts": [
+    {
+      "en": "Ajmer",
+      "hi": "अजमेर",
+      "z": "IIIA",
+      "b": "other",
+      "lat": 26.4499,
+      "lon": 74.6399
+    },
+    {
+      "en": "Alwar",
+      "hi": "अलवर",
+      "z": "IIIB",
+      "b": "other",
+      "lat": 27.553,
+      "lon": 76.6346
+    },
+    {
+      "en": "Balotra",
+      "hi": "बालोतरा",
+      "z": "IA",
+      "b": "ms",
+      "lat": 25.8307,
+      "lon": 72.24
+    },
+    {
+      "en": "Banswara",
+      "hi": "बांसवाड़ा",
+      "z": "IVB",
+      "b": "hm",
+      "lat": 23.5461,
+      "lon": 74.435
+    },
+    {
+      "en": "Baran",
+      "hi": "बारां",
+      "z": "V",
+      "b": "hm",
+      "lat": 25.1011,
+      "lon": 76.5132
+    },
+    {
+      "en": "Barmer",
+      "hi": "बाड़मेर",
+      "z": "IA",
+      "b": "ms",
+      "lat": 25.7521,
+      "lon": 71.3967
+    },
+    {
+      "en": "Beawar",
+      "hi": "ब्यावर",
+      "z": "IIIA",
+      "b": "other",
+      "lat": 26.1012,
+      "lon": 74.3188
+    },
+    {
+      "en": "Bharatpur",
+      "hi": "भरतपुर",
+      "z": "IIIB",
+      "b": "other",
+      "lat": 27.2152,
+      "lon": 77.503
+    },
+    {
+      "en": "Bhilwara",
+      "hi": "भीलवाड़ा",
+      "z": "IVA",
+      "b": "hm",
+      "lat": 25.3407,
+      "lon": 74.6313
+    },
+    {
+      "en": "Bikaner",
+      "hi": "बीकानेर",
+      "z": "IC",
+      "b": "ms",
+      "lat": 28.0229,
+      "lon": 73.3119
+    },
+    {
+      "en": "Bundi",
+      "hi": "बूंदी",
+      "z": "V",
+      "b": "hm",
+      "lat": 25.4305,
+      "lon": 75.6499
+    },
+    {
+      "en": "Chittorgarh",
+      "hi": "चित्तौड़गढ़",
+      "z": "IVA",
+      "b": "hm",
+      "lat": 24.8887,
+      "lon": 74.6269
+    },
+    {
+      "en": "Churu",
+      "hi": "चूरू",
+      "z": "IC",
+      "b": "ms",
+      "lat": 28.2925,
+      "lon": 74.9672
+    },
+    {
+      "en": "Dausa",
+      "hi": "दौसा",
+      "z": "IIIA",
+      "b": "other",
+      "lat": 26.8932,
+      "lon": 76.3375
+    },
+    {
+      "en": "Deeg",
+      "hi": "डीग",
+      "z": "IIIB",
+      "b": "other",
+      "lat": 27.4722,
+      "lon": 77.3268
+    },
+    {
+      "en": "Dholpur",
+      "hi": "धौलपुर",
+      "z": "IIIB",
+      "b": "other",
+      "lat": 26.7025,
+      "lon": 77.8934
+    },
+    {
+      "en": "Didwana-Kuchaman",
+      "hi": "डीडवाना-कुचामन",
+      "z": "IIA",
+      "b": "ms",
+      "lat": 27.4006,
+      "lon": 74.5764
+    },
+    {
+      "en": "Dungarpur",
+      "hi": "डूंगरपुर",
+      "z": "IVB",
+      "b": "hm",
+      "lat": 23.8417,
+      "lon": 73.7147
+    },
+    {
+      "en": "Hanumangarh",
+      "hi": "हनुमानगढ़",
+      "z": "IB",
+      "b": "other",
+      "lat": 29.5815,
+      "lon": 74.3294
+    },
+    {
+      "en": "Jaipur",
+      "hi": "जयपुर",
+      "z": "IIIA",
+      "b": "other",
+      "lat": 26.9124,
+      "lon": 75.7873
+    },
+    {
+      "en": "Jaisalmer",
+      "hi": "जैसलमेर",
+      "z": "IC",
+      "b": "ms",
+      "lat": 26.9157,
+      "lon": 70.9083
+    },
+    {
+      "en": "Jalore",
+      "hi": "जालोर",
+      "z": "IIB",
+      "b": "ms",
+      "lat": 25.345,
+      "lon": 72.6155
+    },
+    {
+      "en": "Jhalawar",
+      "hi": "झालावाड़",
+      "z": "V",
+      "b": "hm",
+      "lat": 24.5967,
+      "lon": 76.161
+    },
+    {
+      "en": "Jhunjhunu",
+      "hi": "झुंझुनू",
+      "z": "IIA",
+      "b": "ms",
+      "lat": 28.1289,
+      "lon": 75.3995
+    },
+    {
+      "en": "Jodhpur",
+      "hi": "जोधपुर",
+      "z": "IA",
+      "b": "ms",
+      "lat": 26.2389,
+      "lon": 73.0243
+    },
+    {
+      "en": "Karauli",
+      "hi": "करौली",
+      "z": "IIIB",
+      "b": "other",
+      "lat": 26.498,
+      "lon": 77.015
+    },
+    {
+      "en": "Khairthal-Tijara",
+      "hi": "खैरथल-तिजारा",
+      "z": "IIIB",
+      "b": "other",
+      "lat": 27.8045,
+      "lon": 76.6366
+    },
+    {
+      "en": "Kota",
+      "hi": "कोटा",
+      "z": "V",
+      "b": "hm",
+      "lat": 25.2138,
+      "lon": 75.8648
+    },
+    {
+      "en": "Kotputli-Behror",
+      "hi": "कोटपूतली-बहरोड़",
+      "z": "IIIB",
+      "b": "other",
+      "lat": 27.7058,
+      "lon": 76.1991
+    },
+    {
+      "en": "Nagaur",
+      "hi": "नागौर",
+      "z": "IIA",
+      "b": "ms",
+      "lat": 27.202,
+      "lon": 73.7339
+    },
+    {
+      "en": "Pali",
+      "hi": "पाली",
+      "z": "IIB",
+      "b": "ms",
+      "lat": 25.7711,
+      "lon": 73.3234
+    },
+    {
+      "en": "Phalodi",
+      "hi": "फलौदी",
+      "z": "IA",
+      "b": "ms",
+      "lat": 27.131,
+      "lon": 72.3683
+    },
+    {
+      "en": "Pratapgarh",
+      "hi": "प्रतापगढ़",
+      "z": "IVB",
+      "b": "hm",
+      "lat": 24.0322,
+      "lon": 74.7816
+    },
+    {
+      "en": "Rajsamand",
+      "hi": "राजसमंद",
+      "z": "IVA",
+      "b": "hm",
+      "lat": 25.068,
+      "lon": 73.8831
+    },
+    {
+      "en": "Salumbar",
+      "hi": "सलूंबर",
+      "z": "IVA",
+      "b": "hm",
+      "lat": 24.1355,
+      "lon": 74.0442
+    },
+    {
+      "en": "Sawai Madhopur",
+      "hi": "सवाई माधोपुर",
+      "z": "IIIB",
+      "b": "other",
+      "lat": 26.0173,
+      "lon": 76.3426
+    },
+    {
+      "en": "Sikar",
+      "hi": "सीकर",
+      "z": "IIA",
+      "b": "ms",
+      "lat": 27.6094,
+      "lon": 75.1399
+    },
+    {
+      "en": "Sirohi",
+      "hi": "सिरोही",
+      "z": "IIB",
+      "b": "ms",
+      "lat": 24.8826,
+      "lon": 72.8589
+    },
+    {
+      "en": "Sri Ganganagar",
+      "hi": "श्रीगंगानगर",
+      "z": "IB",
+      "b": "other",
+      "lat": 29.9038,
+      "lon": 73.8772
+    },
+    {
+      "en": "Tonk",
+      "hi": "टोंक",
+      "z": "IIIA",
+      "b": "other",
+      "lat": 26.1664,
+      "lon": 75.7885
+    },
+    {
+      "en": "Udaipur",
+      "hi": "उदयपुर",
+      "z": "IVA",
+      "b": "hm",
+      "lat": 24.5854,
+      "lon": 73.7125
+    }
+  ],
+  "apmc": {
+    "Jaipur": {
+      "en": "Jaipur (Kukarkheda/Bassi) APMC",
+      "hi": "जयपुर (कूकरखेड़ा/बस्सी) मंडी",
+      "off": {
+        "bajra": 0,
+        "mustard": 25,
+        "wheat": 16,
+        "tomato": 120,
+        "pea": 180,
+        "cauliflower": 95,
+        "melon": 80,
+        "okra": 110
+      }
+    },
+    "Alwar": {
+      "en": "Alwar APMC",
+      "hi": "अलवर मंडी",
+      "off": {
+        "mustard": 205,
+        "wheat": 15,
+        "bajra": 35,
+        "onion": 265,
+        "tomato": 95,
+        "potato": 60
+      }
+    },
+    "Khairthal-Tijara": {
+      "en": "Khairthal APMC",
+      "hi": "खैरथल मंडी",
+      "off": {
+        "mustard": 215,
+        "wheat": 18
+      }
+    },
+    "Bharatpur": {
+      "en": "Bharatpur APMC",
+      "hi": "भरतपुर मंडी",
+      "off": {
+        "mustard": 190,
+        "wheat": 10
+      }
+    },
+    "Deeg": {
+      "en": "Deeg / Sikri APMC",
+      "hi": "डीग / सीकरी मंडी",
+      "off": {
+        "mustard": 165,
+        "bajra": -135
+      }
+    },
+    "Sri Ganganagar": {
+      "en": "Sri Ganganagar / Suratgarh APMC",
+      "hi": "श्रीगंगानगर / सूरतगढ़ मंडी",
+      "off": {
+        "mustard": 415,
+        "guar": -50,
+        "bajra": 165,
+        "gram": 60,
+        "cotton": 125,
+        "moong": 95,
+        "kinnow": 240
+      }
+    },
+    "Hanumangarh": {
+      "en": "Bhadra / Hanumangarh APMC",
+      "hi": "भादरा / हनुमानगढ़ मंडी",
+      "off": {
+        "guar": 70,
+        "wheat": -130,
+        "mustard": 240,
+        "cotton": 115
+      }
+    },
+    "Bikaner": {
+      "en": "Bikaner / Nokha APMC",
+      "hi": "बीकानेर / नोखा मंडी",
+      "off": {
+        "guar": 60,
+        "groundnut": 160,
+        "gram": 55
+      }
+    },
+    "Churu": {
+      "en": "Sadulpur / Churu APMC",
+      "hi": "सादुलपुर / चूरू मंडी",
+      "off": {
+        "bajra": -345,
+        "guar": 20,
+        "gram": 35
+      }
+    },
+    "Jodhpur": {
+      "en": "Jodhpur (Mandore) APMC",
+      "hi": "जोधपुर (मंडोर) मंडी",
+      "off": {
+        "guar": 260,
+        "bajra": 55,
+        "groundnut": 70,
+        "moong": 140,
+        "chilli": 650,
+        "onion": 160,
+        "jeera": 450,
+        "isabgol": 220,
+        "pomegranate": 180,
+        "methi": 95
+      }
+    },
+    "Nagaur": {
+      "en": "Merta City / Nagaur APMC",
+      "hi": "मेड़ता सिटी / नागौर मंडी",
+      "off": {
+        "guar": 95,
+        "gram": 70,
+        "mustard": 60,
+        "moong": 185,
+        "jeera": 520,
+        "isabgol": 280,
+        "methi": 160
+      }
+    },
+    "Sikar": {
+      "en": "Sikar / Sri Madhopur APMC",
+      "hi": "सीकर / श्रीमाधोपुर मंडी",
+      "off": {
+        "groundnut": 90,
+        "bajra": 110,
+        "onion": 210,
+        "pea": 140,
+        "tomato": 85,
+        "methi": 185
+      }
+    },
+    "Jhunjhunu": {
+      "en": "Surajgarh / Jhunjhunu APMC",
+      "hi": "सूरजगढ़ / झुंझुनू मंडी",
+      "off": {
+        "bajra": 205,
+        "gram": 30
+      }
+    },
+    "Kota": {
+      "en": "Kota (Bhamashah) APMC",
+      "hi": "कोटा (भामाशाह) मंडी",
+      "off": {
+        "soybean": 23,
+        "wheat": 26,
+        "mustard": 45,
+        "maize": 40,
+        "urad": 85,
+        "masoor": 70,
+        "potato": 75,
+        "pea": 110,
+        "tomato": 90,
+        "coriander": 360,
+        "garlic": 280
+      }
+    },
+    "Baran": {
+      "en": "Baran APMC",
+      "hi": "बारां मंडी",
+      "off": {
+        "soybean": 35,
+        "mustard": 55,
+        "guar": -250,
+        "garlic": 420,
+        "coriander": 320
+      }
+    },
+    "Bundi": {
+      "en": "Bundi APMC",
+      "hi": "बूंदी मंडी",
+      "off": {
+        "wheat": 20,
+        "soybean": 15,
+        "sugarcane": 10,
+        "urad": 65
+      }
+    },
+    "Jhalawar": {
+      "en": "Jhalrapatan / Bhawanimandi APMC",
+      "hi": "झालरापाटन / भवानीमंडी",
+      "off": {
+        "soybean": 30,
+        "maize": 25,
+        "kinnow": 310,
+        "coriander": 290,
+        "garlic": 240
+      }
+    },
+    "Udaipur": {
+      "en": "Udaipur APMC",
+      "hi": "उदयपुर मंडी",
+      "off": {
+        "maize": 65,
+        "soybean": 10
+      }
+    },
+    "Chittorgarh": {
+      "en": "Nimbahera / Chittorgarh APMC",
+      "hi": "निम्बाहेड़ा / चित्तौड़गढ़ मंडी",
+      "off": {
+        "maize": 85,
+        "wheat": 35,
+        "soybean": 20,
+        "garlic": 310,
+        "isabgol": 190,
+        "methi": 120
+      }
+    },
+    "Bhilwara": {
+      "en": "Bhilwara / Bijaynagar APMC",
+      "hi": "भीलवाड़ा मंडी",
+      "off": {
+        "maize": 55,
+        "gram": 20
+      }
+    },
+    "Dausa": {
+      "en": "Dausa / Mandawar APMC",
+      "hi": "दौसा / मंडावर मंडी",
+      "off": {
+        "guar": -350,
+        "mustard": 80,
+        "wheat": 10
+      }
+    },
+    "Karauli": {
+      "en": "Hindaun / Karauli APMC",
+      "hi": "हिंडौन / करौली मंडी",
+      "off": {
+        "mustard": 130,
+        "bajra": 20
+      }
+    },
+    "Sawai Madhopur": {
+      "en": "Gangapur City / Sawai Madhopur APMC",
+      "hi": "गंगापुर सिटी / सवाई माधोपुर मंडी",
+      "off": {
+        "mustard": 145,
+        "wheat": 18,
+        "bajra": 30,
+        "chilli": 320,
+        "tomato": 110
+      }
+    },
+    "Pali": {
+      "en": "Sumerpur APMC",
+      "hi": "सुमेरपुर मंडी",
+      "off": {
+        "guar": -345,
+        "mustard": 75
+      }
+    },
+    "Beawar": {
+      "en": "Beawar / Jaitaran APMC",
+      "hi": "ब्यावर / जैतारण मंडी",
+      "off": {
+        "bajra": 80,
+        "guar": -115
+      }
+    },
+    "Barmer": {
+      "en": "Barmer / Balotra Jeera-Anar APMC",
+      "hi": "बाड़मेर / बालोतरा जीरा-अनार मंडी",
+      "off": {
+        "jeera": 490,
+        "isabgol": 310,
+        "pomegranate": 420
+      }
+    },
+    "Jalore": {
+      "en": "Jivana / Bhinmal Anar-Isabgol APMC",
+      "hi": "जीवाणा / भीनमाल अनार-ईसबगोल मंडी",
+      "off": {
+        "pomegranate": 480,
+        "isabgol": 350,
+        "jeera": 460
+      }
+    }
+  }
+}

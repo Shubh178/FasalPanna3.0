@@ -1,0 +1,249 @@
+{
+  "id": "okra",
+  "icon": "🟢",
+  "category": "Vegetables",
+  "season": {
+    "en": "Zaid/Kharif",
+    "hi": "जायद/खरीफ"
+  },
+  "name": {
+    "en": "Okra (Bhindi)",
+    "hi": "भिंडी"
+  },
+  "mandi": {
+    "modal": 2750,
+    "min": 2100,
+    "max": 3600,
+    "delta": 95,
+    "msp": 0,
+    "mspSeason": "Horticulture Spot",
+    "yldRange": [
+      45,
+      75
+    ],
+    "comm": "Bhindi(Ladies Finger)"
+  },
+  "weatherTriggers": {
+    "rhMin": 72,
+    "tempMin": 25,
+    "tempMax": 37,
+    "alertCardId": "okra_yvmv_whitefly",
+    "msg": {
+      "en": "Hot humid weather multiplies Whitefly & Jassids spreading Okra Yellow Vein Mosaic (YVMV).",
+      "hi": "गर्म व उमस वाले मौसम में सफेद मक्खी व तेला बढ़कर भिंडी में पीला शिरा मोज़ेक फैलाते हैं।"
+    }
+  },
+  "stateOverrides": {
+    "UP": {
+      "var": "Advanta Radhika, VNR Super Green, Nunhems Venus Plus, Kashi Kranti (IIVR)",
+      "win": "Feb–Mar & Jun–Jul"
+    },
+    "RJ": {
+      "var": "Advanta Radhika, Nunhems Samrat, Syngenta OH-102, Arka Nikita, Kashi Kranti",
+      "win": "Feb–Mar & Jun–Jul"
+    },
+    "MP": {
+      "var": "Radhika, Samrat, Kashi Kranti, VNR-Super Green",
+      "win": "Feb–Mar & Jun–Jul"
+    },
+    "MH": {
+      "var": "Advanta Radhika, Syngenta OH-102, Mahyco No. 10, Phule Vimukta",
+      "win": "Jan–Feb & Jun–Jul"
+    },
+    "GJ": {
+      "var": "Advanta Radhika, Nunhems Venus Plus, GAO-5 (Surat/Tapi)",
+      "win": "Jan–Mar & Jun–Jul"
+    },
+    "WB": {
+      "var": "Advanta Radhika, Syngenta OH-102, East-West Avantika, Arka Anamika",
+      "win": "Feb–Mar & Jun"
+    }
+  },
+  "info": {
+    "win": "Feb–Mar (Zaid) & Jun–Jul (Kharif)",
+    "seed": 4.0,
+    "spc": "45 × 15–20 cm (Zaid: 30×15)",
+    "var": "Advanta Radhika / Navya, Nunhems Venus Plus / Samrat, Syngenta OH-102, VNR Super Green, Kashi Kranti",
+    "yld": {
+      "en": "45–75 Q/ac",
+      "hi": "45–75 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Coat 4 kg seed with Imidacloprid 600 FS 5ml/kg [Gaucho] (protects first 3 weeks from YVMV Whitefly!) + Trichoderma 10g/kg",
+      "hi": "4 किग्रा बीज को पीला मोज़ेक वाहक सफेद मक्खी से बचाव हेतु [Gaucho] 5ml/kg + ट्राइकोडर्मा से उपचारित करें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP Basal",
+        "hi": "DAP + पोटाश"
+      },
+      "kg": 65,
+      "bag": 50,
+      "w": {
+        "en": "40kg DAP + 25kg MOP at sowing",
+        "hi": "बुवाई पर 40kg DAP + 25kg पोटाश"
+      }
+    },
+    {
+      "n": {
+        "en": "Urea (2 Splits)",
+        "hi": "यूरिया (2 किस्त)"
+      },
+      "kg": 45,
+      "bag": 45,
+      "w": {
+        "en": "25 DAS & 45 DAS after pickings",
+        "hi": "25 व 45 दिन पर सिंचाई के साथ"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "okra_yvmv_whitefly",
+      "kind": "pest",
+      "stg": "15–70 DAS",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Leaf Veins & Underside",
+        "hi": "पत्ती की नसें"
+      },
+      "phi": "5–7d",
+      "assetBase": "",
+      "t": {
+        "en": "Yellow Vein Mosaic (YVMV), Leaf Curl & Whitefly/Jassid",
+        "hi": "पीला शिरा मोज़ेक (YVMV), मरोड़िया व सफेद मक्खी/तेला"
+      },
+      "sym": {
+        "en": "Bright yellow network of veins with green islands turning whole leaves & pods creamy-yellow (YVMV); upward twisting enations (ELCV); hoppers & whiteflies under leaves.",
+        "hi": "पत्ती की नसों का चमकीला पीला जाल बनना जिससे फल भी पीले-कठोर पड़ जाते हैं; नीचे सफेद मक्खी व हरा तेला उड़ना।"
+      },
+      "ipm": {
+        "en": "Sow YVMV-tolerant hybrids (Radhika / Kashi Kranti) with Gaucho coat; install 12 yellow sticky traps/ac & uproot early yellow plants <25 DAS.",
+        "hi": "रोधी संकर किस्म (राधिका / काशी क्रांति) बोएं; 12 पीले चिपचिपे ट्रैप लगाएं व शुरुआती पीले पौधे तुरंत उखाड़ें।"
+      },
+      "look": {
+        "en": "Powdery Mildew leaves white floury dust on green veins that rubs off onto fingers.",
+        "hi": "छाछ्या रोग में हरी पत्ती पर सफेद आटे जैसा पाउडर जमा होता है।"
+      },
+      "meds": [
+        {
+          "tech": "Flonicamid 50% WG (Whitefly & Jassid)",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Ulala (UPL)",
+            "Panama"
+          ]
+        },
+        {
+          "tech": "Diafenthiuron 50% WP",
+          "grp": "IRAC 12A",
+          "acre": 240,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Polo (Syngenta)",
+            "Pegasus"
+          ]
+        },
+        {
+          "tech": "Thiamethoxam 25% WG (Pre-flowering)",
+          "grp": "IRAC 4A",
+          "acre": 40,
+          "unit": "g",
+          "water": 180,
+          "brands": [
+            "Actara (Syngenta)",
+            "Areva (Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "okra_borer_mite",
+      "kind": "pest",
+      "stg": "30–85 DAS",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Shoots & Tender Pods",
+        "hi": "कोंपल व कोमल भिंडी"
+      },
+      "phi": "3–5d",
+      "assetBase": "",
+      "t": {
+        "en": "Shoot & Fruit Borer (Earias) & Red Spider Mite",
+        "hi": "भिंडी फल छेदक (चित्तीदार इल्ली) व लाल मकड़ी"
+      },
+      "sym": {
+        "en": "Drooping central shoot before bloom, then curved deformed bored okra pods; rusty bronzing & fine silk webbing under leaves in hot dry May–June (Red Mite).",
+        "hi": "फूल से पहले ऊपरी कोंपल झुकना व बाद में टेढ़ी-मेढ़ी छेद वाली भिंडी; मई-जून गर्मी में पत्ती नीचे लाल मकड़ी का जाला।"
+      },
+      "ipm": {
+        "en": "HARVEST SAFETY: Okra is picked every 2–3 days—always complete picking BEFORE spraying and choose short-PHI / Neem 1500ppm sprays! Install 5 Ervitlure traps/ac.",
+        "hi": "तुड़ाई सुरक्षा: भिंडी हर 2–3 दिन तुड़ती है—हमेशा तुड़ाई के तुरंत बाद ही कम PHI वाली दवा या नीम तेल छिड़कें! 5 फेरोमोन ट्रैप लगाएं।"
+      },
+      "look": {
+        "en": "Blister Beetle (large black-red striped beetle) eats yellow flower petals—hand-collect with net in morning.",
+        "hi": "काली-लाल धारी वाला भृंग केवल फूलों की पंखुड़ियां खाता है।"
+      },
+      "meds": [
+        {
+          "tech": "Emamectin Benzoate 5% SG (Pod Borer)",
+          "grp": "IRAC 6",
+          "acre": 80,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 50,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Spiromesifen 22.9% SC (Red Spider Mite)",
+          "grp": "IRAC 23",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Oberon (Bayer)"
+          ]
+        },
+        {
+          "tech": "Broflanilide 20% SC (1d PHI — Borer & Jassid/Thrips)",
+          "grp": "IRAC 30",
+          "acre": 50,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Brofreya (PI Industries)"
+          ]
+        },
+        {
+          "tech": "Fluxametamide 10% w/w EC",
+          "grp": "IRAC 30",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Gracia (Godrej Agrovet)"
+          ]
+        }
+      ]
+    }
+  ]
+}

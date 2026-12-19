@@ -1,0 +1,344 @@
+{
+  "id": "tomato",
+  "icon": "🍅",
+  "category": "Vegetables",
+  "season": {
+    "en": "Rabi/Kharif",
+    "hi": "रबी/खरीफ"
+  },
+  "name": {
+    "en": "Tomato",
+    "hi": "टमाटर"
+  },
+  "mandi": {
+    "modal": 2150,
+    "min": 1550,
+    "max": 2780,
+    "delta": 140,
+    "msp": 0,
+    "mspSeason": "Horticulture Spot",
+    "yldRange": [
+      110,
+      190
+    ],
+    "comm": "Tomato"
+  },
+  "weatherTriggers": {
+    "rhMin": 80,
+    "tempMin": 11,
+    "tempMax": 24,
+    "alertCardId": "tomato_blight",
+    "msg": {
+      "en": "Cool wet/foggy nights (RH >80%) trigger Tomato Late & Early Blight.",
+      "hi": "कोहरे व अधिक नमी (>80% RH) में टमाटर का पछेती व अगेती झुलसा तेजी से फैलता है।"
+    }
+  },
+  "stateOverrides": {
+    "RJ": {
+      "var": "Syngenta Saaho (TO-3251), Seminis Abhilash, Nunhems US-440, Arka Rakshak, Kashi Aman",
+      "win": "Jul–Aug & Nov–Jan"
+    },
+    "MH": {
+      "var": "Syngenta Saaho (TO-3251), Seminis Aryaman / Abhilash, Nunhems Lakshmi, Arka Rakshak",
+      "win": "Jun–Jul & Oct–Dec"
+    },
+    "MP": {
+      "var": "Seminis Abhilash, Syngenta Saaho (TO-3251) / Himsona, Nunhems Lakshmi, Arka Rakshak",
+      "win": "Jul–Aug & Oct–Nov"
+    },
+    "UP": {
+      "var": "Seminis Abhilash, Syngenta Himsona / Abhinav, Kashi Aman, Arka Rakshak",
+      "win": "Aug–Sep & Nov–Dec"
+    },
+    "GJ": {
+      "var": "Gujarat Tomato-2, Arka Rakshak, Abhilash",
+      "win": "Aug–Sep & Oct–Nov"
+    },
+    "KA": {
+      "var": "Syngenta Saaho (TO-3251), Arka Rakshak, Arka Samrat, Namdhari NS-4266 (Kolar Hub)",
+      "win": "Jun–Jul & Oct–Dec"
+    },
+    "PB": {
+      "var": "Punjab Ratta, Punjab Sartaj (PAU), Himsona",
+      "win": "Nov–Feb (Low Tunnel / Spring)"
+    },
+    "AP": {
+      "var": "Syngenta Saaho (TO-3251), Nunhems US-440, Namdhari NS-501, Arka Samrat (Madanapalle)",
+      "win": "Jun–Aug & Nov–Dec"
+    },
+    "HP": {
+      "var": "Syngenta Himsona / Heemsohna, Naveen 2000+, Seminis Abhilash (Solan Off-Season)",
+      "win": "Mar–May (Summer/Rainy)"
+    }
+  },
+  "info": {
+    "win": "Jul–Aug & Oct–Jan (Transplant)",
+    "seed": 0.12,
+    "spc": "90–120 × 45 cm (Mulch Drip)",
+    "var": "Syngenta Saaho (TO-3251) / Himsona, Seminis Abhilash, Nunhems US-440, Namdhari NS-4266, Arka Rakshak",
+    "yld": {
+      "en": "110–190 Q/ac",
+      "hi": "110–190 क्विं./एकड़"
+    },
+    "treat": {
+      "en": "Raise 98-cavity pro-tray cocopeat nursery; coat seed with Trichoderma 10g/kg + Imidacloprid 70% WS 3g/kg [Gaucho]; root-dip in Imidacloprid 0.5ml/L before transplanting",
+      "hi": "98-कैविटी कोकोपीट प्रोट्रे में नर्सरी तैयार करें; बीज को ट्राइकोडर्मा 10g/kg + [Gaucho] 3g/kg से उपचारित करें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + MOP Bed Basal",
+        "hi": "DAP + पोटाश"
+      },
+      "kg": 80,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 30kg MOP in raised mulch bed",
+        "hi": "बेड तैयारी में 50kg DAP + 30kg पोटाश"
+      }
+    },
+    {
+      "n": {
+        "en": "19:19:19 + CaNO3 + 0:52:34",
+        "hi": "ड्रिप घुलनशील खाद + कैल्शियम"
+      },
+      "kg": 35,
+      "bag": 25,
+      "w": {
+        "en": "Weekly drip splits 15–80 DAT for fruit firmness",
+        "hi": "रोपाई के 15–80 दिन साप्ताहिक ड्रिप से"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "tomato_blight",
+      "kind": "disease",
+      "stg": "25–85 DAT",
+      "organ": "leaf",
+      "organLbl": {
+        "en": "Lower Leaves & Stem",
+        "hi": "पत्ती व तना"
+      },
+      "phi": "5–7d",
+      "assetBase": "",
+      "t": {
+        "en": "Early & Late Blight (Jhulsa)",
+        "hi": "अगेती व पछेती झुलसा (ब्लाइट)"
+      },
+      "sym": {
+        "en": "Concentric brown target-board rings on lower leaves (Early Blight); dark water-soaked blotches with white fungal fuzz in fog/rain collapsing vines within days (Late Blight).",
+        "hi": "निचली पत्तियों पर गोल छल्लेदार भूरे धब्बे (अगेती) या कोहरे/बारिश में काले पानी भरे धब्बे व सफेद फफूंद (पछेती झुलसा)।"
+      },
+      "ipm": {
+        "en": "Stake plants onto bamboo/wire trellis at 25 DAT; prune lower 15 cm leaves touching soil; run drip in morning so canopy dries before dusk.",
+        "hi": "25 दिन पर बांस-तार से स्टेकिंग (बांधना) करें; जमीन छूती निचली 15 सेमी पत्तियां हटाएं व सुबह ही ड्रिप चलाएं।"
+      },
+      "look": {
+        "en": "Not Leaf Miner (silvery serpentine white winding tunnels inside green leaf).",
+        "hi": "लीफ माइनर से अलग (उसमें पत्ती पर सांप जैसी सफेद टेढ़ी-मेढ़ी लकीरें दिखती हैं)।"
+      },
+      "meds": [
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Amistar Top (Syngenta)",
+            "Godewa Super (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Famoxadone 16.6% + Cymoxanil 22.1% SC",
+          "grp": "FRAC 11+27",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Equation Pro (Corteva)"
+          ]
+        },
+        {
+          "tech": "Mancozeb 75% WP (Preventive)",
+          "grp": "FRAC M03",
+          "acre": 600,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Indofil M-45",
+            "Dhanuka M-45"
+          ]
+        },
+        {
+          "tech": "Oxathiapiprolin + Mandipropamid (Severe Late Blight)",
+          "grp": "FRAC 49+40",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Orondis Ultra (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Mefentrifluconazole + Fluxapyroxad (Early Blight)",
+          "grp": "FRAC 3+7",
+          "acre": 300,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Mibelya (BASF)"
+          ]
+        },
+        {
+          "tech": "Iprovalicarb 5.5% + Propineb 61.25% WP",
+          "grp": "FRAC 40+M03",
+          "acre": 350,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Melody Duo (Bayer/Dhanuka)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tomato_fruit_borer",
+      "kind": "pest",
+      "stg": "35–95 DAT",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Green & Ripe Fruits",
+        "hi": "हरे व पकते फल"
+      },
+      "phi": "3–5d",
+      "assetBase": "",
+      "t": {
+        "en": "Fruit Borer (Helicoverpa) & Pinworm (Tuta)",
+        "hi": "फल छेदक इल्ली व टुटा पिनवर्म"
+      },
+      "sym": {
+        "en": "Clean circular bore holes with caterpillar half inside fruit (Helicoverpa); irregular papery blotch mines on leaves & pin-sized holes under calyx (Tuta absoluta). ETL: 1 larva/5 plants.",
+        "hi": "टमाटर फलों में गोल छेद (फल छेदक) तथा पत्तियों पर झिल्लीदार धब्बे व डंठल के पास बारीक सुई छेद (पिनवर्म)। सीमा: 5 पौधों पर 1 इल्ली।"
+      },
+      "ipm": {
+        "en": "Plant 1 tall Marigold trap row every 16 Tomato rows; install 8 Helilure + 8 Tuta delta light/pheromone traps/ac; bury bored fruits deep.",
+        "hi": "हर 16 कतार टमाटर पर 1 कतार गेंदा लगाएं; 8 हेलील्योर व 8 टुटा ट्रैप/एकड़ लगाएं तथा छेद वाले फल जमीन में दबाएं।"
+      },
+      "look": {
+        "en": "Not Blossom-End Rot (leathery black sunken bottom patch caused by Calcium deficiency/uneven watering, no worm hole).",
+        "hi": "कैल्शियम कमी (Blossom-End Rot) में फल की तली काली धंसी होती है, इल्ली का छेद नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)",
+            "Voliam (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Spinetoram 11.7% SC",
+          "grp": "IRAC 5",
+          "acre": 180,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Novaluron 5.25% + Indoxacarb 4.5% SC",
+          "grp": "IRAC 15+22A",
+          "acre": 330,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Plethora (Adama)"
+          ]
+        },
+        {
+          "tech": "Fluxametamide 10% w/w EC (Borer, Tuta & Thrips)",
+          "grp": "IRAC 30",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Gracia (Godrej Agrovet)",
+            "Shinwa (IIL)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tomato_leaf_curl",
+      "kind": "pest",
+      "stg": "10–65 DAT",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Top Shoot Canopy",
+        "hi": "ऊपरी कोंपल"
+      },
+      "phi": "5–7d",
+      "assetBase": "",
+      "t": {
+        "en": "Whitefly & Leaf Curl Virus (ToLCV / Marodiya)",
+        "hi": "सफेद मक्खी व मरोड़िया (लीफ कर्ल वायरस)"
+      },
+      "sym": {
+        "en": "Upward cupping, puckering & stunted yellow-margined bushy top leaves with flower drop, transmitted by tiny whiteflies under leaves. ETL: 2–3 whiteflies/leaf.",
+        "hi": "ऊपरी पत्तियों का ऊपर मुड़कर सिकुड़ना, पौधा बौना रहना व फूल झड़ना; पत्ती के नीचे सफेद मक्खी उड़ना।"
+      },
+      "ipm": {
+        "en": "Grow nursery under 40-mesh insect-proof net; sow triple-resistant Arka Rakshak; set 15 yellow sticky traps/ac & uproot virus-stunted plants <25 DAT.",
+        "hi": "40-मेश नेट में नर्सरी उगाएं; रोगरोधी अर्का रक्षक चुनें; 15 पीले चिपचिपे ट्रैप लगाएं व शुरुआती रोगी पौधे उखाड़ें।"
+      },
+      "look": {
+        "en": "Not 2,4-D herbicide drift (narrow strap/shoe-string deformed leaves across field border).",
+        "hi": "खरपतवारनाशी हवा असर (2,4-D drift) में पत्तियां धागे जैसी लंबी पतली हो जाती हैं।"
+      },
+      "meds": [
+        {
+          "tech": "Cyantraniliprole 10.26% OD",
+          "grp": "IRAC 28",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Benevia (FMC)"
+          ]
+        },
+        {
+          "tech": "Flonicamid 50% WG",
+          "grp": "IRAC 29",
+          "acre": 60,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Ulala (UPL)",
+            "Panama"
+          ]
+        },
+        {
+          "tech": "Imidacloprid 17.8% SL (Early Vegetative)",
+          "grp": "IRAC 4A",
+          "acre": 70,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Confidor (Bayer)",
+            "Mida (Tata)"
+          ]
+        }
+      ]
+    }
+  ]
+}

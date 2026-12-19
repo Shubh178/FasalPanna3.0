@@ -1,0 +1,180 @@
+{
+  "code": "AS",
+  "name": {
+    "en": "Assam",
+    "hi": "असम"
+  },
+  "belts": [
+    {
+      "id": "all",
+      "en": "All Assam",
+      "hi": "संपूर्ण असम"
+    },
+    {
+      "id": "brahm",
+      "en": "🌧️ Brahmaputra Valley",
+      "hi": "🌧️ ब्रह्मपुत्र घाटी"
+    },
+    {
+      "id": "barak",
+      "en": "🌿 Barak & Upper Assam",
+      "hi": "🌿 बराक व ऊपरी असम"
+    }
+  ],
+  "landUnits": [
+    {
+      "val": 1,
+      "en": "Acre",
+      "hi": "एकड़"
+    },
+    {
+      "val": 0.3306,
+      "en": "Assam Bigha",
+      "hi": "बीघा (असम)"
+    },
+    {
+      "val": 0.0661,
+      "en": "Katha (5=Bigha)",
+      "hi": "कट्ठा (असम)"
+    },
+    {
+      "val": 2.471,
+      "en": "Hectare",
+      "hi": "हेक्टेयर"
+    }
+  ],
+  "zones": {
+    "AS_VALLEY": {
+      "n": "AS-2/3/4 Brahmaputra & Barak Valley",
+      "r": "2000–2600 mm",
+      "soil": "Acidic Riverine Alluvial",
+      "sau": "AAU Jorhat / Nagaon-Kamrup-Barpeta Belt",
+      "c": [
+        "paddy",
+        "mustard",
+        "potato",
+        "tomato",
+        "cauliflower",
+        "brinjal",
+        "banana",
+        "turmeric",
+        "maize",
+        "pea",
+        "chilli"
+      ],
+      "monthlyRainMm": [
+        16,
+        28,
+        68,
+        165,
+        285,
+        395,
+        415,
+        345,
+        245,
+        115,
+        20,
+        10
+      ],
+      "rabi": {
+        "en": "Post-Flood Rabi Tori/Mustard, Boro Paddy, Kharupetia Vegetables & Potato: watch dense riverine fog for Late Blight & Mustard Aphids.",
+        "hi": "बाढ़ पश्चात रबी सरसों (तोरिया), बोरो धान, आलू व सब्जी: ब्रह्मपुत्र कोहरे में आलू-टमाटर झुलसा व सरसों माहू जांचें।"
+      },
+      "kharif": {
+        "en": "Sali (Winter-harvested Kharif) Paddy, Malbhog/Jahaji Banana & Lakadong/Local Turmeric: use Ranjit Sub-1 / Bahadur Sub-1 in flood pockets.",
+        "hi": "साली धान, केला व हल्दी क्षेत्र: बाढ़ प्रवण खेतों में रंजीत सब-1 / बहादुर सब-1 धान लगाएं व तना छेदक जांचें।"
+      },
+      "tip": {
+        "en": "Apply Borax + Lime in acidic Assam alluvial soils to boost Mustard siliqua set & Cauliflower curds.",
+        "hi": "अम्लीय मिट्टी में बोरेक्स व चूना सुधार से सरसों व गोभी में दाना-फूल भराव बहुत सुधरता है।"
+      }
+    }
+  },
+  "districts": [
+    {
+      "en": "Kamrup (Guwahati)",
+      "hi": "कामरूप (गुवाहाटी)",
+      "z": "AS_VALLEY",
+      "b": "brahm",
+      "lat": 26.1445,
+      "lon": 91.7362
+    },
+    {
+      "en": "Nagaon",
+      "hi": "नगांव",
+      "z": "AS_VALLEY",
+      "b": "brahm",
+      "lat": 26.3464,
+      "lon": 92.684
+    },
+    {
+      "en": "Darrang (Kharupetia)",
+      "hi": "दरांग (खारुपेटिया)",
+      "z": "AS_VALLEY",
+      "b": "brahm",
+      "lat": 26.5136,
+      "lon": 92.1381
+    },
+    {
+      "en": "Barpeta",
+      "hi": "बरपेटा",
+      "z": "AS_VALLEY",
+      "b": "brahm",
+      "lat": 26.3216,
+      "lon": 91.0041
+    },
+    {
+      "en": "Sonitpur (Tezpur)",
+      "hi": "सोनितपुर",
+      "z": "AS_VALLEY",
+      "b": "brahm",
+      "lat": 26.6528,
+      "lon": 92.7926
+    },
+    {
+      "en": "Jorhat",
+      "hi": "जोरहाट",
+      "z": "AS_VALLEY",
+      "b": "barak",
+      "lat": 26.7509,
+      "lon": 94.2037
+    },
+    {
+      "en": "Dibrugarh",
+      "hi": "डिब्रूगढ़",
+      "z": "AS_VALLEY",
+      "b": "barak",
+      "lat": 27.4728,
+      "lon": 94.912
+    },
+    {
+      "en": "Cachar (Silchar)",
+      "hi": "कछार (सिलचर)",
+      "z": "AS_VALLEY",
+      "b": "barak",
+      "lat": 24.8333,
+      "lon": 92.7789
+    }
+  ],
+  "apmc": {
+    "Darrang (Kharupetia)": {
+      "en": "Kharupetia Wholesale Vegetable Mandi",
+      "hi": "खारुपेटिया सब्जी मंडी",
+      "off": {
+        "tomato": 190,
+        "cauliflower": 160,
+        "potato": 145,
+        "chilli": 240
+      }
+    },
+    "Kamrup (Guwahati)": {
+      "en": "Pamohi (Guwahati) Fruit-Grain Market",
+      "hi": "पामोही (गुवाहाटी) मंडी",
+      "off": {
+        "banana": 220,
+        "paddy": 65,
+        "mustard": 110
+      }
+    }
+  }
+}

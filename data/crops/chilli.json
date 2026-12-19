@@ -1,0 +1,349 @@
+{
+  "id": "chilli",
+  "icon": "🌶️",
+  "category": "Vegetables",
+  "season": {
+    "en": "Kharif/Rabi",
+    "hi": "खरीफ/रबी"
+  },
+  "name": {
+    "en": "Chilli",
+    "hi": "मिर्च"
+  },
+  "mandi": {
+    "modal": 13800,
+    "min": 10500,
+    "max": 17500,
+    "delta": 220,
+    "msp": 0,
+    "mspSeason": "Dry/Green Spot",
+    "yldRange": [
+      18,
+      32
+    ],
+    "comm": "Dry Chillies / Green Chilli"
+  },
+  "weatherTriggers": {
+    "rhMin": 78,
+    "tempMin": 20,
+    "tempMax": 33,
+    "alertCardId": "chilli_dieback_rot",
+    "msg": {
+      "en": "Rain splashes & high dew (>78% RH) spread Chilli Anthracnose Fruit Rot; dry warm spells trigger Thrips/Mites.",
+      "hi": "बारिश व ओस (>78% RH) से मिर्च फल सड़न (डाई-बैक) फैलती है व शुष्क गर्मी में थ्रिप्स-माइट बढ़ते हैं।"
+    }
+  },
+  "stateOverrides": {
+    "AP": {
+      "var": "Mahyco Teja (S-17), Nunhems Armour, Syngenta HPH-5531, Seminis SHP-4884, LCA-625 (Guntur)",
+      "win": "Jul–Aug"
+    },
+    "TG": {
+      "var": "Teja (S-17), Nunhems US-341 / Armour, Wonder Hot, Syngenta 5531 (Khammam/Warangal)",
+      "win": "Jul–Aug"
+    },
+    "KA": {
+      "var": "Byadgi Dabbi / Kaddi, Syngenta HPH-5531, Arka Meghana, Arka Harita, Sitara",
+      "win": "Jun–Jul"
+    },
+    "MP": {
+      "var": "Seminis Sitara, VNR-332 / VNR-305, Syngenta 5531, Mahyco Tejaswini (Nimar Belt)",
+      "win": "Jun–Jul & Feb"
+    },
+    "MH": {
+      "var": "Seminis Sitara, Mahyco Tejaswini, Nunhems Armour, Phule Jyoti",
+      "win": "Jun–Jul & Jan–Feb"
+    },
+    "RJ": {
+      "var": "VNR-332, Seminis Sitara, East-West Gauri, Mathania Long, RCH-1, Kashi Anmol",
+      "win": "Jul–Aug & Feb–Mar"
+    },
+    "UP": {
+      "var": "Kashi Anmol (IIVR), Pusa Sadabahar, Navtej",
+      "win": "Jul–Aug & Feb"
+    },
+    "WB": {
+      "var": "VNR-305 (Bullet), East-West Tejaswini, Suryamukhi, Beldanga Local",
+      "win": "Aug–Oct & Jan"
+    }
+  },
+  "info": {
+    "win": "Jun–Aug & Jan–Feb (Transplant)",
+    "seed": 0.12,
+    "spc": "60–75 × 45 cm",
+    "var": "Syngenta HPH-5531, Seminis Sitara / SHP-4884, Nunhems Armour / US-341, VNR-332, Teja (S-17), Byadgi",
+    "yld": {
+      "en": "18–32 Q Dry (80–120 Q Green)/ac",
+      "hi": "18–32 क्विं. सूखी (80–120 क्विं. हरी)/एकड़"
+    },
+    "treat": {
+      "en": "Coat 120g hybrid seed with Imidacloprid 70% WS 5g/kg [Gaucho] + Trichoderma 10g/kg; grow pro-tray seedlings under 40-mesh insect net for 30–35 days",
+      "hi": "120g संकर बीज को [Gaucho] 5g/kg + ट्राइकोडर्मा 10g/kg से उपचारित कर 40-मेश नेट के नीचे प्रोट्रे नर्सरी तैयार करें"
+    }
+  },
+  "ferts": [
+    {
+      "n": {
+        "en": "DAP + SOP/MOP + Neem Cake",
+        "hi": "DAP + पोटाश + नीम खली"
+      },
+      "kg": 85,
+      "bag": 50,
+      "w": {
+        "en": "50kg DAP + 35kg SOP/MOP + 100kg Neem Cake basal",
+        "hi": "बेड में DAP, पोटाश व नीम खली"
+      }
+    },
+    {
+      "n": {
+        "en": "19:19:19 + Ca-Boron Drip",
+        "hi": "घुलनशील खाद + कैल्शियम-बोरॉन"
+      },
+      "kg": 30,
+      "bag": 25,
+      "w": {
+        "en": "Split fertigation 20–90 DAT to prevent flower drop",
+        "hi": "फूल झड़ने से रोकने हेतु 20–90 दिन ड्रिप से"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "chilli_thrips_mite",
+      "kind": "pest",
+      "stg": "15–110 DAT",
+      "organ": "whorl",
+      "organLbl": {
+        "en": "Young Shoot Leaves",
+        "hi": "नई पत्तियां व कोंपल"
+      },
+      "phi": "5–7d",
+      "assetBase": "",
+      "t": {
+        "en": "Thrips, Yellow Mite & Leaf Curl ('Churda-Murda')",
+        "hi": "थ्रिप्स (काला/पीला), माइट व मरोड़िया (चुरदा-मुरदा)"
+      },
+      "sym": {
+        "en": "KEY CHECK: Upward boat-like curling & bronzing = Thrips (including Black Thrips inside flowers!); Downward inverted-boat curling with long brittle petioles = Yellow Mite!",
+        "hi": "सटीक पहचान: पत्तियां ऊपर नाव जैसी मुड़ें = थ्रिप्स (फूलों के अंदर ब्लैक थ्रिप्स भी जांचें!); पत्तियां नीचे उल्टी नाव जैसी मुड़कर डंठल लंबा हो = पीली माइट!"
+      },
+      "ipm": {
+        "en": "Plant 2 border barrier rows of tall Maize; install 15 blue + 10 yellow sticky traps/ac; rotate IRAC groups & never tank-mix pyrethroids (triggers severe mite resurgence!).",
+        "hi": "खेत चारों ओर 2 कतार मक्का बॉर्डर बोएं; 15 नीले व 10 पीले ट्रैप लगाएं; पाइरेथ्रॉइड दवा न छिड़कें (इससे माइट भड़कती है)।"
+      },
+      "look": {
+        "en": "Viral Leaf Curl shows vein clearing & bushy stunted internodes that don't uncurl after miticide spray—rogue early.",
+        "hi": "वायरस मरोड़िया में नसें पीली-मोटी होकर पौधा झाड़ीदार बौना रह जाता है—शुरुआत में ही उखाड़ें।"
+      },
+      "meds": [
+        {
+          "tech": "Spinetoram 11.7% SC (Thrips & Black Thrips)",
+          "grp": "IRAC 5",
+          "acre": 180,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Delegate (Corteva)",
+            "Largo (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Spiromesifen 22.9% SC (Yellow Mite Specific)",
+          "grp": "IRAC 23",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Oberon (Bayer)",
+            "Voltage"
+          ]
+        },
+        {
+          "tech": "Diafenthiuron 50% WP (Mite + Whitefly)",
+          "grp": "IRAC 12A",
+          "acre": 240,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Polo (Syngenta)",
+            "Pegasus"
+          ]
+        },
+        {
+          "tech": "Broflanilide 300 g/L SC (Black Thrips & Borer)",
+          "grp": "IRAC 30",
+          "acre": 17,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Exponus (BASF) — Do not confuse with 50ml Brofreya!"
+          ]
+        },
+        {
+          "tech": "Broflanilide 20% SC (1d PHI — Thrips & Borer)",
+          "grp": "IRAC 30",
+          "acre": 50,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Brofreya (PI Industries)"
+          ]
+        },
+        {
+          "tech": "Fluxametamide 10% w/w EC (Thrips & Borer)",
+          "grp": "IRAC 30",
+          "acre": 160,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Gracia (Godrej Agrovet)",
+            "Shinwa (IIL)"
+          ]
+        },
+        {
+          "tech": "Isocycloseram 9.2% w/w DC (Mites, Thrips & Borer)",
+          "grp": "IRAC 30",
+          "acre": 240,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Simodis (Syngenta) — 80ml Mites / 240ml Thrips"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chilli_dieback_rot",
+      "kind": "disease",
+      "stg": "50–130 DAT",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Pods & Twigs",
+        "hi": "मिर्च फल व टहनी"
+      },
+      "phi": "7d",
+      "assetBase": "",
+      "t": {
+        "en": "Anthracnose Fruit Rot (Die-Back) & Powdery Mildew",
+        "hi": "फल सड़न (एन्थ्रेक्नोज / डाई-बैक) व छाछ्या"
+      },
+      "sym": {
+        "en": "Sunken straw-white circular blotches with concentric black pin-dot rings on ripening chillies; twigs drying top-down from tip (Die-back); white powder under leaves causing leaf drop.",
+        "hi": "पकती मिर्च पर धंसे भूरे-सफेद धब्बे जिनमें काले बिंदुओं के गोल छल्ले दिखते हैं; टहनियों का ऊपर से नीचे सूखना (डाई-बैक)।"
+      },
+      "ipm": {
+        "en": "Pick & destroy infected pods before overhead rain splashes spores; maintain wide airflow spacing & avoid saving seed from blotched fruits.",
+        "hi": "सड़े फल तोड़कर खेत से बाहर नष्ट करें; जलभराव न होने दें व रोगग्रस्त फलों से बीज न बचाएं।"
+      },
+      "look": {
+        "en": "Sunscald creates dry papery white patch only on sun-facing side without black fungal dots.",
+        "hi": "तेज धूप जलन (Sunscald) में सफेद सूखे निशान पर काले फफूंद बिंदु नहीं होते।"
+      },
+      "meds": [
+        {
+          "tech": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+          "grp": "FRAC 11+3",
+          "acre": 200,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Amistar Top (Syngenta)",
+            "Godewa Super (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+          "grp": "FRAC 3+11",
+          "acre": 120,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Nativo (Bayer)"
+          ]
+        },
+        {
+          "tech": "Captan 70% + Hexaconazole 5% WP",
+          "grp": "FRAC M04+3",
+          "acre": 300,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Taqat (Tata Rallis)"
+          ]
+        },
+        {
+          "tech": "Pydiflumetofen + Difenoconazole (Powdery & Die-Back)",
+          "grp": "FRAC 7+3",
+          "acre": 300,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Miravis Duo (Syngenta)"
+          ]
+        },
+        {
+          "tech": "Mefentrifluconazole + Fluxapyroxad",
+          "grp": "FRAC 3+7",
+          "acre": 300,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Mibelya (BASF)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chilli_fruit_borer",
+      "kind": "pest",
+      "stg": "45–120 DAT",
+      "organ": "pod",
+      "organLbl": {
+        "en": "Pod Calyx Base",
+        "hi": "मिर्च डंठल जोड़"
+      },
+      "phi": "5d",
+      "assetBase": "",
+      "t": {
+        "en": "Fruit Borer (Helicoverpa & Spodoptera)",
+        "hi": "मिर्च फल छेदक व तंबाकू इल्ली"
+      },
+      "sym": {
+        "en": "Round entry hole near pod cap (calyx), hollowed seeds inside & premature bleached white/red fruit drop. ETL: 1 larva/5 plants.",
+        "hi": "मिर्च की टोपी (डंठल) के पास गोल छेद, अंदर से खोखली मिर्च व असमय सफेद पड़कर फल गिरना।"
+      },
+      "ipm": {
+        "en": "Set 5 Helilure + 5 Spodolure traps/ac; plant 1 row Marigold per 16 Chilli rows to trap egg-laying moths.",
+        "hi": "5 हेलील्योर व 5 स्पॉडोल्योर फेरोमोन ट्रैप लगाएं; हर 16 कतार पर 1 कतार गेंदा लगाएं।"
+      },
+      "look": {
+        "en": "Physiological blossom drop shows clean abscission at flower stalk without bore hole on pod.",
+        "hi": "पोषक/गर्मी से फूल झड़ने में फल पर छेद नहीं होता।"
+      },
+      "meds": [
+        {
+          "tech": "Chlorantraniliprole 18.5% SC",
+          "grp": "IRAC 28",
+          "acre": 60,
+          "unit": "ml",
+          "water": 200,
+          "brands": [
+            "Coragen (FMC)",
+            "Cover (Dhanuka)"
+          ]
+        },
+        {
+          "tech": "Emamectin Benzoate 5% SG",
+          "grp": "IRAC 6",
+          "acre": 80,
+          "unit": "g",
+          "water": 200,
+          "brands": [
+            "Proclaim (Syngenta)",
+            "EM-1 (Dhanuka)"
+          ]
+        }
+      ]
+    }
+  ]
+}
